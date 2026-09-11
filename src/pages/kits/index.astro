@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { kits } from '../../data/kits.js';
+import { bySlug } from '../../data/rigs/index.js';
+---
+<Base title="Fishing Rig Kits" description="Shopping lists for every rig on RigMe — the exact hooks, weights, floats and plastics — with links to buy in Canada and the US." current="kits">
+  <Crumbs items={[['Rig Kits']]} />
+  <div class="wrap page-title">
+    <h1>Rig kits</h1>
+    <p>Each kit is the parts list for one rig, in the sizes that actually work, with search links to Amazon.ca, Amazon.com and Cabela's Canada. Buy once, fish all season.</p>
+    <p class="small muted">RigMe earns a commission on qualifying Amazon purchases at no extra cost to you. <a href="/disclosure/">Disclosure</a>.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:3rem">
+    <div class="grid">
+      {kits.map((k) => (
+        <a class="card" href={`/kits/${k.slug}/`}>
+          <h3>{k.name}</h3>
+          <p>{k.intro}</p>
+          <div class="tags"><span class="tag lure">{k.price}</span><span class="tag lake">{bySlug[k.rig]?.name}</span><span class="tag">{k.items.length} items</span></div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

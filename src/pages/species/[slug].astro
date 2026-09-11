@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import RigCard from '../../components/RigCard.astro';
+import { species, speciesAlias } from '../../data/species.js';
+import { rigs } from '../../data/rigs/index.js';
+import { listings } from '../../data/directory.js';
+
+export function getStaticPaths() {
+  return species.map((s) => ({ params: { slug: s.slug }, props: { s } }));
+}
+const { s } = Astro.props;
+const aliasSlugs = Object.entries(speciesAlias).filter(([, v]) => v === s.slug).map(([k]) => k);
+const matches = rigs.filter((r) => r.species.includes(s.slug) || r.species.some((x) => aliasSlugs.includes(x)));
+const guides = listings.filter((l) => l.species.includes(s.slug) || l.species.some((x) => aliasSlugs.includes(x)));
+const title = `${s.name} Fishing Rigs, Seasons & Tips (Canada)`;
+---
+<Base title={title} description={`The best rigs for ${s.name.toLowerCase()} in Canada, by season, with gear, bait and regulation notes. ${s.blurb}`} current="species">
+  <Crumbs items={[['Species', '/species/'], [s.name]]} />
+  <div class="wrap page-title">
+    <h1>{s.name}</h1>
+    <p class="small muted"><em>{s.latin}</em>{s.aka?.length ? ` · also: ${s.aka.join(', ')}` : ''}</p>
+    <p>{s.blurb}</p>
+  </div>
+  <div class="wrap two-col" style="padding-top:0">
+    <article class="prose">
+      <h2>Where to find them</h2>
+      <p>{s.where}</p>
+      <h2>Rigs by season</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Season</th><th>Where and what to tie</th></tr></thead>
+        <tbody>{s.seasons.map(([k, v]) => <tr><td><strong>{k}</strong></td><td>{v}</td></tr>)}</tbody>
+      </table></div>
+      <h2>Gear</h2>
+      <p>{s.gear}</p>
+      <h2>Bait and lures</h2>
+      <p>{s.bait}</p>
+      <h2>Tips</h2>
+      <ul>{s.tips.map((t) => <li>{t}</li>)}</ul>
+    </article>
+    <aside class="side">
+      <div class="callout warm"><p><strong>Regulations.</strong> {s.regs}</p></div>
+      {guides.length > 0 && (
+        <div class="card">
+          <h3>Guides for {s.name.toLowerCase()}</h3>
+          <ul style="padding-left:1.1rem;margin:0">{guides.slice(0, 6).map((g) => <li><a href={g.url} rel="nofollow noopener" target="_blank">{g.name}</a> <span class="small muted">({g.province})</span></li>)}</ul>
+          <a href="/guides/" class="small">All guides &amp; charters →</a>
+        </div>
+      )}
+    </aside>
+  </div>
+  <section class="block" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="section-head"><h2>Rigs for {s.name.toLowerCase()}</h2><p>{matches.length} rigs</p></div>
+      <div class="grid">{matches.map((r) => <RigCard rig={r} />)}</div>
+    </div>
+  </section>
+</Base>

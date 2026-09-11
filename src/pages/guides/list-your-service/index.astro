@@ -1,0 +1,22 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+---
+<Base title="List Your Guide or Charter Service" description="Add your fishing guide, charter or outfitting business to the RigMe directory." current="guides">
+  <Crumbs items={[['Guides & Charters', '/guides/'], ['List your service']]} />
+  <div class="narrow page-title">
+    <h1>List your service</h1>
+    <p>Run a guide service, charter boat, outfitter or ice-fishing operation in Canada? A basic listing is free. Send the details below and we'll add you within a few days.</p>
+    <div class="card">
+      <p><strong>Email <a href="mailto:hello@rigme.com?subject=Directory%20listing">hello@rigme.com</a></strong> with:</p>
+      <ul>
+        <li>Business name and website</li>
+        <li>Province, home port or town, and the waters you fish</li>
+        <li>Target species and season</li>
+        <li>Type of service (guide, charter, lodge, outfitter, ice hut operator)</li>
+        <li>Proof of licensing/insurance if you'd like a verified badge</li>
+      </ul>
+      <p class="small muted">Featured placements and species-page sponsorships are available; ask for the rate sheet.</p>
+    </div>
+  </div>
+</Base>

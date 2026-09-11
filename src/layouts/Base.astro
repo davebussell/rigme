@@ -1,0 +1,101 @@
+---
+import '../styles/global.css';
+const {
+  title,
+  description = 'Step-by-step fishing rig diagrams, species and region guides, and pre-built rig kits for Canadian freshwater anglers.',
+  current = '',
+  jsonLd = null,
+} = Astro.props;
+const fullTitle = title ? `${title} | RigMe` : 'RigMe — Fishing Rig Diagrams, Guides & Kits';
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const nav = [
+  ['rigs', '/rigs/', 'Rigs'],
+  ['species', '/species/', 'Species'],
+  ['regions', '/regions/', 'Regions'],
+  ['kits', '/kits/', 'Rig Kits'],
+  ['guides', '/guides/', 'Guides & Charters'],
+];
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="RigMe" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a href="/" class="brand" aria-label="RigMe home">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M6 3v10a8 8 0 0 0 16 0V3" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="22" cy="6" r="2.5" fill="#e0642a"/>
+            <path d="M14 21v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          rig<span class="dot">me</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          {nav.map(([key, href, label]) => (
+            <a href={href} aria-current={current === key ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <h4>RigMe</h4>
+            <p>Clear, step-by-step fishing rig diagrams and guides, written for Canadian freshwater anglers. Tie it right the first time.</p>
+          </div>
+          <div>
+            <h4>Learn</h4>
+            <ul>
+              <li><a href="/rigs/">All rigs</a></li>
+              <li><a href="/species/">By species</a></li>
+              <li><a href="/regions/">By region</a></li>
+              <li><a href="/knots/">Essential knots</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Gear</h4>
+            <ul>
+              <li><a href="/kits/">Rig kits</a></li>
+              <li><a href="/guides/">Guides &amp; charters</a></li>
+              <li><a href="/guides/list-your-service/">List your service</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Site</h4>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/disclosure/">Affiliate disclosure</a></li>
+              <li><a href="/contact/">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="legal">
+          <p>© {new Date().getFullYear()} RigMe. As an Amazon Associate, RigMe earns from qualifying purchases. Always check your provincial fishing regulations before you head out.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

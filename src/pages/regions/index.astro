@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { regions } from '../../data/regions.js';
+---
+<Base title="Fishing Rigs by Region in Canada" description="Ontario, Quebec, BC, the Prairies, Atlantic Canada and the North — the waters, seasons, bait rules and rigs that work in each." current="regions">
+  <Crumbs items={[['Regions']]} />
+  <div class="wrap page-title">
+    <h1>Fishing by region</h1>
+    <p>Every province runs its own seasons, zones and bait rules. Start here, then read the official regulations summary for your exact water.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:3rem">
+    <div class="grid">
+      {regions.map((r) => (
+        <a class="card" href={`/regions/${r.slug}/`}>
+          <h3>{r.name}</h3>
+          <p>{r.blurb}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

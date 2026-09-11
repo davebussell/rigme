@@ -1,0 +1,15 @@
+---
+import RigDiagram from './RigDiagram.astro';
+import { speciesName } from '../data/species.js';
+const { rig, showDiagram = true } = Astro.props;
+---
+<a class="card" href={`/rigs/${rig.slug}/`}>
+  {showDiagram && <div class="diagram" style="max-height:170px;overflow:hidden;display:flex;justify-content:center"><div style="width:180px"><RigDiagram rig={rig} /></div></div>}
+  <h3>{rig.name}</h3>
+  <p>{rig.summary}</p>
+  <div class="tags">
+    <span class={`tag ${rig.category === 'bass' ? 'moss' : 'lake'}`}>{rig.category}</span>
+    <span class="tag">{rig.difficultyShort || rig.difficulty}</span>
+    {rig.species.slice(0, 2).map((s) => <span class="tag">{speciesName(s)}</span>)}
+  </div>
+</a>

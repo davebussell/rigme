@@ -1,0 +1,7 @@
+---
+const { items } = Astro.props; // [[label, href], ..., [label]]
+---
+<nav class="crumbs wrap" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  {items.map(([label, href]) => (<Fragment> › {href ? <a href={href}>{label}</a> : <span>{label}</span>}</Fragment>))}
+</nav>

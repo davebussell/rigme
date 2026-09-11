@@ -1,0 +1,122 @@
+---
+import Base from '../../layouts/Base.astro';
+import RigDiagram from '../../components/RigDiagram.astro';
+import RigCard from '../../components/RigCard.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { rigs, bySlug } from '../../data/rigs/index.js';
+import { speciesName, speciesHref } from '../../data/species.js';
+import { kitBySlug } from '../../data/kits.js';
+
+export function getStaticPaths() {
+  return rigs.map((rig) => ({ params: { slug: rig.slug }, props: { rig } }));
+}
+const { rig } = Astro.props;
+const related = (rig.related || []).map((s) => bySlug[s]).filter(Boolean);
+const kit = kitBySlug[rig.kit];
+const title = `${rig.name}: How to Tie It, Diagram & How to Fish It`;
+const description = `${rig.summary} Parts list, step-by-step tying instructions, when to use it and common mistakes.`;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: `How to tie a ${rig.name}`,
+    description: rig.summary,
+    supply: rig.components.map(([name, spec]) => ({ '@type': 'HowToSupply', name: `${name} — ${spec}` })),
+    step: rig.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: s })),
+  },
+  rig.faq && rig.faq.length ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: rig.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  } : null,
+].filter(Boolean);
+---
+<Base title={title} description={description} current="rigs" jsonLd={jsonLd}>
+  <Crumbs items={[['Rigs', '/rigs/'], [rig.name]]} />
+  <div class="wrap rig-hero">
+    <div>
+      <div class="tags" style="margin-bottom:0.75rem">
+        <span class="tag lake">{rig.category}</span>
+        <span class="tag">{rig.difficultyShort || rig.difficulty}</span>
+        {rig.technique.map((t) => <span class="tag">{t}</span>)}
+      </div>
+      <h1>{rig.name}</h1>
+      {rig.aka?.length > 0 && <p class="muted small">Also called: {rig.aka.join(', ')}</p>}
+      <p style="font-size:1.1rem">{rig.summary}</p>
+      <div class="facts">
+        <div class="fact"><div class="k">Best for</div><div class="v">{rig.species.slice(0, 3).map(speciesName).join(', ')}</div></div>
+        <div class="fact"><div class="k">Depth</div><div class="v">{rig.depth}</div></div>
+        <div class="fact"><div class="k">Water</div><div class="v" style="text-transform:capitalize">{rig.water.slice(0, 3).join(', ').replace(/-/g, ' ')}</div></div>
+        <div class="fact"><div class="k">Season</div><div class="v small">{rig.season}</div></div>
+      </div>
+      {kit && <a class="btn dark" href={`/kits/${kit.slug}/`}>Get the {kit.name} →</a>}
+    </div>
+    <div class="diagram-wrap">
+      <RigDiagram rig={rig} />
+      <div class="diagram-legend">Rod at top, terminal end at bottom. Solid line = main line, dashed = leader. Not to scale.</div>
+    </div>
+  </div>
+
+  <div class="wrap two-col">
+    <article class="prose">
+      <p>{rig.intro}</p>
+
+      <h2>What you need</h2>
+      <ul class="parts">
+        {rig.components.map(([name, spec]) => <li><span><strong>{name}</strong></span><span>{spec}</span></li>)}
+      </ul>
+
+      <h2>How to tie the {rig.name.toLowerCase()}</h2>
+      <ol class="steps">
+        {rig.steps.map((s) => <li>{s}</li>)}
+      </ol>
+
+      <h2>How to fish it</h2>
+      <p>{rig.howToFish}</p>
+
+      <h2>Tips</h2>
+      <ul>{rig.tips.map((t) => <li>{t}</li>)}</ul>
+
+      <h2>Common mistakes</h2>
+      <ul>{rig.mistakes.map((t) => <li>{t}</li>)}</ul>
+
+      {rig.faq?.length > 0 && (
+        <>
+          <h2>FAQ</h2>
+          {rig.faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+        </>
+      )}
+    </article>
+
+    <aside class="side">
+      <div class="callout warm">
+        <p><strong>Regulations note.</strong> {rig.regulations}</p>
+      </div>
+      <div class="card">
+        <h3>Species</h3>
+        <div class="tags">{rig.species.map((s) => <a class="tag lake" href={speciesHref(s)}>{speciesName(s)}</a>)}</div>
+      </div>
+      {kit && (
+        <div class="card">
+          <h3>{kit.name}</h3>
+          <p>{kit.intro}</p>
+          <p class="small muted">Typical cost: {kit.price}</p>
+          <a class="btn" href={`/kits/${kit.slug}/`}>See the kit</a>
+        </div>
+      )}
+      <div class="card">
+        <h3>Knots you'll use</h3>
+        <p><a href="/knots/#palomar">Palomar</a>, <a href="/knots/#improved-clinch">improved clinch</a>, <a href="/knots/#snell">snell</a>, <a href="/knots/#fg">FG</a> and more on the <a href="/knots/">knots page</a>.</p>
+      </div>
+    </aside>
+  </div>
+
+  {related.length > 0 && (
+    <section class="block" style="background:var(--bg-2)">
+      <div class="wrap">
+        <div class="section-head"><h2>Related rigs</h2></div>
+        <div class="grid">{related.map((r) => <RigCard rig={r} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>

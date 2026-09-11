@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import RigCard from '../../components/RigCard.astro';
+import { regions } from '../../data/regions.js';
+import { bySlug } from '../../data/rigs/index.js';
+import { listings } from '../../data/directory.js';
+
+export function getStaticPaths() {
+  return regions.map((r) => ({ params: { slug: r.slug }, props: { r } }));
+}
+const { r } = Astro.props;
+const highlights = r.highlights.map((s) => bySlug[s]).filter(Boolean);
+const guides = listings.filter((l) => r.directoryRegions.includes(l.province));
+---
+<Base title={`${r.name} Fishing: Waters, Seasons, Bait Rules & Rigs`} description={`${r.blurb} Key waters, what to tie, licence and bait rules for ${r.name}.`} current="regions">
+  <Crumbs items={[['Regions', '/regions/'], [r.name]]} />
+  <div class="wrap page-title">
+    <h1>{r.name}</h1>
+    <p>{r.blurb}</p>
+  </div>
+  <div class="wrap two-col" style="padding-top:0">
+    <article class="prose">
+      <p>{r.intro}</p>
+      <h2>Key waters and what to tie</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Water</th><th>Species</th><th>Rigs that work</th></tr></thead>
+        <tbody>{r.waters.map(([w, sp, rg]) => <tr><td><strong>{w}</strong></td><td>{sp}</td><td>{rg}</td></tr>)}</tbody>
+      </table></div>
+      <h2>Seasons</h2>
+      <p>{r.seasons}</p>
+      <h2>Bait rules</h2>
+      <p>{r.bait}</p>
+      <div class="callout"><p>Seasons, zones and limits change yearly. Always confirm with the current provincial regulations summary before fishing.</p></div>
+    </article>
+    <aside class="side">
+      <div class="card">
+        <h3>Licence</h3>
+        <p>{r.licence}</p>
+      </div>
+      {guides.length > 0 && (
+        <div class="card">
+          <h3>Guides &amp; charters in {r.name}</h3>
+          <ul style="padding-left:1.1rem;margin:0">{guides.slice(0, 8).map((g) => <li><a href={g.url} rel="nofollow noopener" target="_blank">{g.name}</a> <span class="small muted">— {g.water}</span></li>)}</ul>
+          <a href={`/guides/#${r.directoryRegions[0].toLowerCase().replace(/\s+/g, '-')}`} class="small">See all →</a>
+        </div>
+      )}
+    </aside>
+  </div>
+  <section class="block" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="section-head"><h2>Rigs that work in {r.name}</h2></div>
+      <div class="grid">{highlights.map((rig) => <RigCard rig={rig} />)}</div>
+    </div>
+  </section>
+</Base>

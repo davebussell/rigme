@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import RigCard from '../../components/RigCard.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { rigs, categories } from '../../data/rigs/index.js';
+---
+<Base title="All Fishing Rigs" description={`Diagrams and step-by-step instructions for ${rigs.length} freshwater fishing rigs: bass, walleye, pike, trout, steelhead, panfish, catfish and ice fishing.`} current="rigs">
+  <Crumbs items={[['Rigs']]} />
+  <div class="wrap page-title">
+    <h1>All fishing rigs</h1>
+    <p>{rigs.length} rigs, each with a diagram, a parts list, tying steps and how to fish it. Filter by category or scroll.</p>
+    <div class="filter-bar" id="filters">
+      <a href="#" class="active" data-cat="all">All</a>
+      {categories.map((c) => <a href="#" data-cat={c.slug}>{c.name}</a>)}
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:3rem">
+    <div class="grid" id="rig-grid">
+      {rigs.map((rig) => <div data-cat={rig.category}><RigCard rig={rig} /></div>)}
+    </div>
+  </div>
+  <script>
+    const bar = document.getElementById('filters');
+    const cards = [...document.querySelectorAll('#rig-grid > [data-cat]')];
+    function apply(cat) {
+      bar.querySelectorAll('a').forEach((a) => a.classList.toggle('active', a.dataset.cat === cat));
+      cards.forEach((c) => { c.style.display = cat === 'all' || c.dataset.cat === cat ? '' : 'none'; });
+    }
+    bar.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-cat]'); if (!a) return; e.preventDefault();
+      apply(a.dataset.cat); history.replaceState(null, '', a.dataset.cat === 'all' ? '/rigs/' : `/rigs/?cat=${a.dataset.cat}`);
+    });
+    const initial = new URLSearchParams(location.search).get('cat');
+    if (initial && bar.querySelector(`a[data-cat="${initial}"]`)) apply(initial);
+  </script>
+</Base>

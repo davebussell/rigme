@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rigme.com/sitemap.xml

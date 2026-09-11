@@ -1,0 +1,6 @@
+---
+import { renderRigSvg } from '../lib/diagram.js';
+const { rig, bg } = Astro.props;
+const svg = renderRigSvg(rig.diagram, { title: rig.name, bg });
+---
+<Fragment set:html={svg} />

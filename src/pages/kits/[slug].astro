@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import RigDiagram from '../../components/RigDiagram.astro';
+import { kits, amazonCA, amazonUS, cabelas } from '../../data/kits.js';
+import { bySlug } from '../../data/rigs/index.js';
+
+export function getStaticPaths() {
+  return kits.map((k) => ({ params: { slug: k.slug }, props: { k } }));
+}
+const { k } = Astro.props;
+const rig = bySlug[k.rig];
+---
+<Base title={`${k.name} — What to Buy`} description={`${k.intro} Parts list for the ${rig?.name} with links to buy in Canada and the US.`} current="kits">
+  <Crumbs items={[['Rig Kits', '/kits/'], [k.name]]} />
+  <div class="wrap rig-hero">
+    <div>
+      <h1>{k.name}</h1>
+      <p style="font-size:1.1rem">{k.intro}</p>
+      <div class="facts">
+        <div class="fact"><div class="k">Typical cost</div><div class="v">{k.price}</div></div>
+        <div class="fact"><div class="k">Items</div><div class="v">{k.items.length}</div></div>
+        <div class="fact"><div class="k">For the</div><div class="v"><a href={`/rigs/${rig.slug}/`}>{rig.name}</a></div></div>
+      </div>
+      <p class="small muted">Links open a search on each store so you can pick brand and quantity. RigMe earns a commission on qualifying Amazon purchases. <a href="/disclosure/">Disclosure</a>.</p>
+    </div>
+    <div class="diagram-wrap">
+      <RigDiagram rig={rig} />
+      <div class="diagram-legend"><a href={`/rigs/${rig.slug}/`}>How to tie the {rig.name} →</a></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding:1rem 0 3rem">
+    <h2>Shopping list</h2>
+    <ul class="kit-list">
+      {k.items.map((it) => (
+        <li class="kit-item">
+          <div>
+            <div class="name">{it.name}</div>
+            <div class="why">{it.why}</div>
+          </div>
+          <div class="buy">
+            <a href={amazonCA(it.q)} rel="nofollow sponsored noopener" target="_blank">Amazon.ca</a>
+            <a href={amazonUS(it.q)} rel="nofollow sponsored noopener" target="_blank">Amazon.com</a>
+            <a href={cabelas(it.q)} rel="nofollow noopener" target="_blank">Cabela's CA</a>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

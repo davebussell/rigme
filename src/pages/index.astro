@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import RigCard from '../components/RigCard.astro';
+import { rigs, categories } from '../data/rigs/index.js';
+import { species } from '../data/species.js';
+import { regions } from '../data/regions.js';
+const featured = ['drop-shot-rig', 'slip-bobber-rig', 'texas-rig', 'jig-and-minnow', 'steelhead-float-rig', 'wire-leader-spoon-rig'].map((s) => rigs.find((r) => r.slug === s));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'RigMe',
+  url: 'https://rigme.com/',
+  description: 'Step-by-step fishing rig diagrams, species and region guides, and rig kits for Canadian freshwater anglers.',
+};
+---
+<Base current="" jsonLd={jsonLd}>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Fishing rigs, explained</div>
+      <h1>Tie the right rig. Catch more fish.</h1>
+      <p>Clear diagrams and step-by-step instructions for {rigs.length} freshwater fishing rigs, written for Canadian lakes and rivers — from the drop shot to the slip bobber to the steelhead float rig.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/rigs/">Browse all rigs</a>
+        <a class="btn ghost" href="/species/">Find rigs by species</a>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 600 300" aria-hidden="true"><path d="M0 150 C100 50 200 250 300 150 S500 50 600 150 V300 H0 Z" fill="#fff"/></svg>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Start with these</h2>
+        <p>The six rigs that cover most Canadian fishing.</p>
+      </div>
+      <div class="grid">
+        {featured.map((rig) => <RigCard rig={rig} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>By species</h2>
+        <p>What to tie for the fish you\'re after.</p>
+      </div>
+      <div class="grid tight">
+        {species.map((s) => (
+          <a class="card" href={`/species/${s.slug}/`}>
+            <h3>{s.name}</h3>
+            <p>{s.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>By region</h2>
+        <p>Waters, seasons, bait rules and the rigs that work locally.</p>
+      </div>
+      <div class="grid tight">
+        {regions.map((r) => (
+          <a class="card" href={`/regions/${r.slug}/`}>
+            <h3>{r.name}</h3>
+            <p>{r.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="background:var(--lake);color:#fff">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center">
+      <div>
+        <h2 style="color:#fff">Rig kits: everything in one order</h2>
+        <p style="color:rgba(255,255,255,0.85)">Each rig has a matching kit — the exact hooks, weights, floats and plastics — with links to buy in Canada or the US. No guessing at the tackle wall.</p>
+        <a class="btn" href="/kits/">See the kits</a>
+      </div>
+      <div>
+        <h2 style="color:#fff">Guides &amp; charters</h2>
+        <p style="color:rgba(255,255,255,0.85)">A directory of Ontario and Quebec fishing guides, charters and outfitters, organized by water and species. More provinces coming.</p>
+        <a class="btn ghost" href="/guides/">Find a guide</a>
+      </div>
+    </div>
+    <style>@media (max-width: 720px) { .wrap[style*="grid"] { grid-template-columns: 1fr !important; } }</style>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head"><h2>Browse by category</h2></div>
+      <div class="filter-bar">
+        {categories.map((c) => <a href={`/rigs/?cat=${c.slug}`}>{c.name}</a>)}
+      </div>
+      <p class="muted">All rigs are drawn to the same convention: rod at the top, terminal tackle at the bottom, dashed line for the leader. Every page includes components, step-by-step tying, how to fish it, common mistakes and the regulation notes that matter in Canada.</p>
+    </div>
+  </section>
+</Base>

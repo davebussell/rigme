@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { species } from '../../data/species.js';
+import { rigsFor } from '../../data/rigs/index.js';
+---
+<Base title="Fishing Rigs by Species" description="Which fishing rig to use for walleye, bass, pike, trout, steelhead, perch, crappie and catfish in Canada — with seasons, gear and bait." current="species">
+  <Crumbs items={[['Species']]} />
+  <div class="wrap page-title">
+    <h1>Rigs by species</h1>
+    <p>Pick the fish, get the rigs, seasons, gear and bait that work for it in Canadian water.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:3rem">
+    <div class="grid">
+      {species.map((s) => (
+        <a class="card" href={`/species/${s.slug}/`}>
+          <h3>{s.name}</h3>
+          <p class="small muted"><em>{s.latin}</em></p>
+          <p>{s.blurb}</p>
+          <div class="tags">{rigsFor(s.slug).slice(0, 3).map((r) => <span class="tag lake">{r.name}</span>)}</div>
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { knots } from '../../data/knots.js';
+---
+<Base title="Essential Fishing Knots" description="The ten knots that tie every rig on RigMe: Palomar, improved clinch, uni, snell, dropper loop, FG, double uni, surgeon's, non-slip loop and bobber stop." current="rigs">
+  <Crumbs items={[['Knots']]} />
+  <div class="wrap page-title">
+    <h1>Essential knots</h1>
+    <p>Ten knots cover every rig on this site. Learn the Palomar and improved clinch first; add the rest as the rigs call for them. Always wet a knot before cinching it.</p>
+    <div class="filter-bar">{knots.map((k) => <a href={`#${k.slug}`}>{k.name}</a>)}</div>
+  </div>
+  <div class="narrow" style="padding-bottom:3rem">
+    {knots.map((k) => (
+      <section id={k.slug} class="card" style="margin-bottom:1.25rem;scroll-margin-top:90px">
+        <h2 style="font-size:1.35rem">{k.name}</h2>
+        <p class="muted">{k.use}</p>
+        <ol class="steps">{k.steps.map((s) => <li>{s}</li>)}</ol>
+      </section>
+    ))}
+  </div>
+</Base>

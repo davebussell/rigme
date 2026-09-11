@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { listings, directoryResources, provinces } from '../../data/directory.js';
+import { speciesName } from '../../data/species.js';
+const slug = (s) => s.toLowerCase().replace(/\s+/g, '-');
+---
+<Base title="Fishing Guides & Charters in Canada" description="Directory of fishing guides, charters and outfitters in Ontario and Quebec by water and species — Bay of Quinte, Niagara, Lake Simcoe, Ottawa River, St. Lawrence and more." current="guides">
+  <Crumbs items={[['Guides & Charters']]} />
+  <div class="wrap page-title">
+    <h1>Guides &amp; charters</h1>
+    <p>Hiring a guide is the fastest way to learn a new water. This directory lists guide services, charter boats and outfitters by province, water and species. Listings are compiled from operators' public sites; confirm rates, seasons and licensing directly with them.</p>
+    <div class="filter-bar">
+      {provinces.map((p) => <a href={`#${slug(p)}`}>{p} ({listings.filter((l) => l.province === p).length})</a>)}
+      <a href="/guides/list-your-service/" style="border-color:var(--lure);color:var(--lure)">+ List your service</a>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:3rem">
+    {provinces.map((p) => (
+      <section id={slug(p)} style="margin-bottom:2.5rem">
+        <h2>{p}</h2>
+        <div class="grid">
+          {listings.filter((l) => l.province === p).map((l) => (
+            <div class="dir-item">
+              <h3><a href={l.url} rel="nofollow noopener" target="_blank">{l.name}</a></h3>
+              <div class="meta">{l.type} · {l.base} · {l.season}</div>
+              <p class="small" style="margin:0 0 0.5rem"><strong>Water:</strong> {l.water}</p>
+              <p class="small" style="margin:0 0 0.5rem">{l.notes}</p>
+              <div class="tags">{l.species.slice(0, 5).map((s) => <span class="tag lake">{speciesName(s)}</span>)}</div>
+              <div class="links" style="margin-top:0.6rem"><a href={l.url} rel="nofollow noopener" target="_blank">Website →</a></div>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    <section>
+      <h2>More directories</h2>
+      <div class="grid tight">
+        {directoryResources.map((d) => (
+          <a class="card" href={d.url} rel="nofollow noopener" target="_blank"><h3>{d.name}</h3><p>{d.blurb}</p></a>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>
