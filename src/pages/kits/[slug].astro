@@ -3,13 +3,15 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import RigDiagram from '../../components/RigDiagram.astro';
 import { kits, amazonCA, amazonUS, cabelas } from '../../data/kits.js';
-import { bySlug } from '../../data/rigs/index.js';
+import { bySlug, rigInSentence } from '../../data/rigs/index.js';
+import { RIG } from '../../game/data/tackle.js';
 
 export function getStaticPaths() {
   return kits.map((k) => ({ params: { slug: k.slug }, props: { k } }));
 }
 const { k } = Astro.props;
 const rig = bySlug[k.rig];
+const inGame = Boolean(RIG[k.rig]);
 ---
 <Base title={`${k.name} — What to Buy`} description={`${k.intro} Parts list for the ${rig?.name} with links to buy in Canada and the US.`} current="kits">
   <Crumbs items={[['Rig Kits', '/kits/'], [k.name]]} />
@@ -46,5 +48,10 @@ const rig = bySlug[k.rig];
         </li>
       ))}
     </ul>
+    {inGame && (
+      <div class="callout" style="margin-top:1.5rem">
+        <p><strong>Try it before you buy.</strong> Fish the {rigInSentence(rig.name)} free on a real lake in the <a href="/play/">RigMe fishing game</a>: set your depth, watch fish come to it, and learn when to set the hook.</p>
+      </div>
+    )}
   </div>
 </Base>

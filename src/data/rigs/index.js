@@ -19,3 +19,5 @@ export const categories = [
 export const bySlug = Object.fromEntries(rigs.map((r) => [r.slug, r]));
 export const rigsFor = (speciesSlug) => rigs.filter((r) => r.species.includes(speciesSlug));
 export const rigsIn = (cat) => rigs.filter((r) => r.category === cat);
+// A rig's name for use mid-sentence: lower case, proper nouns kept, the "(also called)" part dropped.
+export const rigInSentence = (name) => name.replace(/\s*\(.*\)$/, '').toLowerCase().replace(/\b(texas|carolina|ned|tokyo|lindy)\b/g, (w) => w[0].toUpperCase() + w.slice(1));

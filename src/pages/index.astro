@@ -14,16 +14,22 @@ const jsonLd = {
   description: 'A free fishing game on ten real lakes, plus step-by-step fishing rig diagrams, species and region guides, and rig kits.',
 };
 ---
-<Base title="Free Fishing Game on Real Lakes, Plus Rig Diagrams" description="Fish ten real North American lakes free in your browser and learn why every fish bites. Plus step-by-step diagrams for every rig, species and region guides, and rig kits." current="" jsonLd={jsonLd}>
+<Base title="Free Fishing Game on Real Lakes, Plus Rig Diagrams" description="Fish ten real North American lakes free in your browser and learn why every fish bites. Plus step-by-step diagrams for every rig, species and region guides, and rig kits." current="" jsonLd={jsonLd} image="/img/og-game.jpg">
   <section class="hero">
-    <div class="wrap">
-      <h1>Fish real lakes. Tie the right rig.</h1>
-      <p>A free fishing game on ten real North American lakes, rebuilt from the map, plus step-by-step diagrams for {rigs.length} rigs. Back the boat in, read the fish finder, pick your rig and depth, and learn why every fish bites.</p>
-      <div class="hero-actions">
-        <a class="btn" href="/play/">Play free</a>
-        <a class="btn ghost" href="/rigs/">Browse all rigs</a>
+    <div class="wrap hero-split">
+      <div>
+        <h1>Fish real lakes. Tie the right rig.</h1>
+        <p>A free fishing game on ten real North American lakes, rebuilt from the map, plus step-by-step diagrams for {rigs.length} rigs. Back the boat in, read the fish finder, pick your rig and depth, and learn why every fish bites.</p>
+        <div class="hero-actions">
+          <a class="btn" href="/play/">Play free</a>
+          <a class="btn ghost" href="/rigs/">Browse all rigs</a>
+        </div>
+        <div class="hero-lakes">{lakes.map((l) => <a href={`/lakes/${l.slug}/`}>{l.name}</a>)}</div>
       </div>
-      <div class="hero-lakes">{lakes.map((l) => <a href={`/lakes/${l.slug}/`}>{l.name}</a>)}</div>
+      <figure class="hero-shot">
+        <a href="/play/?lake=mille-lacs-lake&species=walleye"><img src="/img/game-preview.webp" width="720" height="763" alt="The RigMe game's fish finder showing a walleye arch at the bait, above an underwater view of a slip bobber going under" /></a>
+        <figcaption>In the game: a walleye takes a slip bobber on Mille Lacs Lake on a summer evening.</figcaption>
+      </figure>
     </div>
     <svg class="wave" viewBox="0 0 600 300" aria-hidden="true"><path d="M0 150 C100 50 200 250 300 150 S500 50 600 150 V300 H0 Z" fill="#fff"/></svg>
   </section>

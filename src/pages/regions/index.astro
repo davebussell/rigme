@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { regions } from '../../data/regions.js';
+import { lakes } from '../../data/lakes.js';
+const lakesIn = (slug) => lakes.filter((l) => l.regions?.includes(slug));
 ---
 <Base title="Fishing Rigs by Region in Canada" description="Ontario, Quebec, BC, the Prairies, Atlantic Canada and the North — the waters, seasons, bait rules and rigs that work in each." current="regions">
   <Crumbs items={[['Regions']]} />
@@ -15,6 +17,7 @@ import { regions } from '../../data/regions.js';
         <a class="card" href={`/regions/${r.slug}/`}>
           <h3>{r.name}</h3>
           <p>{r.blurb}</p>
+          {lakesIn(r.slug).length > 0 && <div class="tags">{lakesIn(r.slug).map((l) => <span class="tag lure plain">Game lake: {l.name}</span>)}</div>}
         </a>
       ))}
     </div>

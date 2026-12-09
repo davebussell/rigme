@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import RigDiagram from '../../components/RigDiagram.astro';
 import RigCard from '../../components/RigCard.astro';
 import Crumbs from '../../components/Crumbs.astro';
-import { rigs, bySlug } from '../../data/rigs/index.js';
+import { rigs, bySlug, rigInSentence } from '../../data/rigs/index.js';
 import { speciesName, speciesHref } from '../../data/species.js';
 import { kitBySlug } from '../../data/kits.js';
 import { RIGS } from '../../game/data/tackle.js';
@@ -97,7 +97,7 @@ const jsonLd = [
       {inGame && (
         <div class="card">
           <h3>Practise it on a real lake</h3>
-          <p>Fish the {rig.name.toLowerCase()} in the free RigMe game: set your depth, watch fish come to it on the underwater view, and learn when to set the hook.</p>
+          <p>Fish the {rigInSentence(rig.name)} in the free RigMe game: set your depth, watch fish come to it on the underwater view, and learn when to set the hook.</p>
           <a class="btn" href="/play/">Play free</a>
         </div>
       )}

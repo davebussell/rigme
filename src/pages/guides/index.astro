@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { listings, directoryResources, provinces } from '../../data/directory.js';
 import { speciesName } from '../../data/species.js';
+import { lakes } from '../../data/lakes.js';
+const gameLakes = (water) => lakes.filter((lk) => water.includes(lk.name));
 const slug = (s) => s.toLowerCase().replace(/\s+/g, '-');
 ---
 <Base title="Fishing Guides & Charters in Canada" description="Directory of fishing guides, charters and outfitters in Ontario and Quebec by water and species — Bay of Quinte, Niagara, Lake Simcoe, Ottawa River, St. Lawrence and more." current="guides">
@@ -27,7 +29,7 @@ const slug = (s) => s.toLowerCase().replace(/\s+/g, '-');
               <p class="small" style="margin:0 0 0.5rem"><strong>Water:</strong> {l.water}</p>
               <p class="small" style="margin:0 0 0.5rem">{l.notes}</p>
               <div class="tags">{l.species.slice(0, 5).map((s) => <span class="tag lake">{speciesName(s)}</span>)}</div>
-              <div class="links" style="margin-top:0.6rem"><a href={l.url} rel="nofollow noopener" target="_blank">Website →</a></div>
+              <div class="links" style="margin-top:0.6rem"><a href={l.url} rel="nofollow noopener" target="_blank">Website →</a>{gameLakes(l.water).map((lk) => <> · <a href={`/lakes/${lk.slug}/`}>{lk.name} guide</a></>)}</div>
             </div>
           ))}
         </div>
