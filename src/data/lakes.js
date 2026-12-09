@@ -363,7 +363,7 @@ export const lakes = [
       ['Crappie', 'They suspend around standing timber. Small minnows or jigs on a slip bobber at the depth the sonar shows them.'],
       ['Catfish', 'Cut bait or crawlers on a slip-sinker rig along the channels, best after dark.'],
     ],
-    playNote: 'Launch from West Fork Landing and the public ramps around Yantis, Salem and Gunter, mapped from OpenStreetMap.',
+    playNote: 'Launch from West Fork Landing and the ramps around Yantis, Salem and Gunter, mapped from OpenStreetMap.',
   },
   {
     slug: 'lake-okeechobee',

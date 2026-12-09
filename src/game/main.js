@@ -82,7 +82,7 @@ function showPicker() {
     h('div', { class: 'pick-how' },
       h('h2', null, 'How a trip works'),
       h('ol', null,
-        h('li', null, h('strong', null, 'Launch. '), 'Back the trailer down a real public ramp, or skip it.'),
+        h('li', null, h('strong', null, 'Launch. '), 'Back the trailer down a real boat ramp, or skip it.'),
         h('li', null, h('strong', null, 'Find fish. '), 'Read the contours on the chart and run to drop-offs, humps and weed edges. The sonar shows what is under you.'),
         h('li', null, h('strong', null, 'Present it. '), 'Pick a rig and bait, set your depth, and fish. Watch the underwater view: fish come in, look, nibble, and take or refuse.'),
         h('li', null, h('strong', null, 'Hook, fight, land. '), 'Time the hookset, play the fish on your drag, and net it. Then the coach tells you why it bit.')),

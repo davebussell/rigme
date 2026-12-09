@@ -156,8 +156,8 @@ a.card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0
 .parts { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
 .parts li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0.8rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 .parts li span:last-child { color: var(--ink-2); font-size: 0.9rem; text-align: right; }
-.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem; padding: 1.5rem 0 3rem; }
-@media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+.two-col { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2.5rem; padding: 1.5rem 0 3rem; }
+@media (max-width: 860px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
 .side { position: sticky; top: 84px; display: grid; gap: 1.25rem; align-self: start; }
 .callout { background: var(--lake-soft); border-left: 4px solid var(--lake-2); padding: 0.9rem 1.1rem; border-radius: 6px; }
 .callout.warm { background: var(--lure-soft); border-color: var(--lure); }
