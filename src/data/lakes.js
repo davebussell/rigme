@@ -151,7 +151,7 @@ export const lakes = [
     ice: { months: [1, 2, 3], note: 'Québec opens winter fishing on the lake from December 20 to March 31 (2026 rules).' },
     waterTempF: T_NORTH,
     about: [
-      'Lac Saint-Jean is big (over 1,000 km²) and mostly shallow for its size: it averages 11.4 m deep, with a maximum of 63.1 m. A fishing bulletin filed with Québec\'s environmental review board (BAPE) calls rainbow smelt the ouananiche\'s preferred prey and a prey of varying importance for doré, burbot and perch.',
+      'Lac Saint-Jean is big (over 1,000 km²) and mostly shallow for its size: it averages 11.4 m deep, with a maximum of 63.1 m. A fishing brochure filed with Québec\'s environmental review board (BAPE) calls rainbow smelt the ouananiche\'s preferred prey and a prey of varying importance for doré, burbot and perch.',
       'Québec loosened the 2026 ouananiche rules because the population is in good health: the season now opens May 1 and closes September 15, and it is also open in winter on the lake itself, December 20 to March 31.',
     ],
     aboutSrc: ['wStJean', 'bapeBerges', 'bapeAshuap', 'qcStJean2026'],
