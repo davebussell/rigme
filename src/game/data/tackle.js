@@ -101,6 +101,8 @@ export const RIGS = [
     tip: 'A live minnow set at a depth under a flag. When the flag pops, walk over and let the fish run, then set.' },
 ];
 export const RIG = Object.fromEntries(RIGS.map((r) => [r.id, r]));
+// Rigs that have a diagram page on rigme.com (/rigs/<id>/).
+export const RIG_PAGE_IDS = new Set(['slip-bobber-rig', 'fixed-bobber-rig', 'jig-and-minnow', 'split-shot-rig', 'hi-lo-rig', 'lindy-rig', 'slip-sinker-rig', 'bottom-bouncer-rig', 'three-way-rig', 'drop-shot-rig', 'texas-rig', 'carolina-rig', 'ned-rig', 'wacky-rig', 'wire-leader-spoon-rig', 'quick-strike-rig', 'flatline-trolling-rig', 'ice-jigging-rig', 'tip-up-rig']);
 
 export const RODS = {
   'rod-ul': { name: 'Ultralight spinning, 5\'6"', power: 1, line: [2, 6], sens: 0.9, price: 60, desc: 'Panfish and trout. Fun, but horses nothing.' },
@@ -141,7 +143,7 @@ export const GEAR = {
   'sonar-di': { name: 'Down imaging', price: 250, kind: 'electronics', desc: 'A clearer picture under the boat: rock, weeds and timber in detail, fish as sharp marks.' },
   'side-imaging': { name: 'Side imaging', price: 450, kind: 'electronics', desc: 'Paints fish and cover on your map in a band either side of the boat as you drive.' },
   spotlock: { name: 'GPS trolling motor (spot-lock)', price: 350, kind: 'boat', desc: 'Holds you on a spot without an anchor. No drifting off the fish.' },
-  downrigger: { name: 'Downrigger', price: 400, kind: 'boat', desc: 'Puts a lure at an exact depth down to 180 ft. Unlocks downrigger trolling.' },
+  downrigger: { name: 'Downrigger', price: 400, kind: 'boat', desc: 'Puts a lure at an exact depth down to 180 ft, for the downrigger trolling rig.' },
   'ice-kit': { name: 'Ice kit (auger, flasher, ice rod, tip-ups)', price: 0, start: true, kind: 'ice', desc: 'Everything for hard water: drill holes, watch the flasher, set tip-ups.' },
 };
 

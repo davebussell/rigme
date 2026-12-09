@@ -7,7 +7,7 @@ import { drawFish } from './fishart.js';
 import { FishingSession, densityAt, sonarMarks, rigBaitDepth, clamp } from '../core/fishsim.js';
 import { spotReport, whyItBit, MISS, DROP, FIGHT_END, EVENT_TIPS, idleTip, bestRigs } from '../core/coach.js';
 import { SPECIES } from '../data/species.js';
-import { RIG, RIGS, BAITS, RODS, LINES, LEADERS } from '../data/tackle.js';
+import { RIG, RIGS, BAITS, RODS, LINES, LEADERS, RIG_PAGE_IDS } from '../data/tackle.js';
 import { load, save, logCatch, addCoins, addWaypoint } from '../core/store.js';
 import { sfx, vibrate, flashTitle, notify } from '../core/alerts.js';
 import { postCatch } from '../core/api.js';
@@ -43,6 +43,7 @@ export function playLake(root, { lake, lakeCfg, cond, launch, target, openShop, 
     h('button', { type: 'button', class: 'g-icon', 'aria-label': 'Follow the boat', onclick: () => { mv.follow = true; mv.zoomTo(boat.x, boat.y, Math.max(mv.s, mv.minS * 6)); } }, '◎'));
   const cond0 = h('div', { class: 'pv-cond' });
   const view = h('div', { class: 'pv', 'data-view': 'map' },
+    h('h1', { class: 'sr-only' }, `Fishing ${lakeCfg.name}`),
     h('div', { class: 'pv-left' }, mapC, zoomBtns, cond0),
     h('div', { class: 'pv-right' }, h('div', { class: 'pv-screen' }, sonC, hud, sonLabel), h('div', { class: 'pv-screen' }, uwC, uwLabel, promptEl)),
     h('div', { class: 'pv-bottom' }, tabs, spotLine, controls));
@@ -332,7 +333,7 @@ export function playLake(root, { lake, lakeCfg, cond, launch, target, openShop, 
     const baits = rig ? ownedBaits(rig) : [];
     if (!baits.includes(pick.bait)) pick.bait = baits[0] || null;
     pick.depth = null;
-    const tip = rig ? h('p', { class: 'pv-rigtip small' }, rig.tip, ' ', h('a', { href: `/rigs/${rig.id}/`, target: '_blank', rel: 'noopener' }, 'How to tie it')) : null;
+    const tip = rig ? h('p', { class: 'pv-rigtip small' }, rig.tip, RIG_PAGE_IDS.has(rig.id) ? [' ', h('a', { href: `/rigs/${rig.id}/`, target: '_blank', rel: 'noopener' }, 'How to tie it')] : null) : null;
     const rs = h('select', { class: 'g-select', 'aria-label': 'Rig', onchange: (e) => { pick.rig = e.target.value; renderControls(); } }, rigs.map((r) => h('option', { value: r.id, selected: r.id === pick.rig ? true : null }, r.name)));
     const bs = h('select', { class: 'g-select', 'aria-label': 'Bait', onchange: (e) => { pick.bait = e.target.value; } }, baits.map((b) => h('option', { value: b, selected: b === pick.bait ? true : null }, BAITS[b].name)));
     const best = target && target !== 'any' ? bestRigs(target, cond, lake, S.equip, 2) : null;

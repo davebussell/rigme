@@ -5,12 +5,14 @@ import LakeChart from '../../components/LakeChart.astro';
 import { lakes, SOURCES } from '../../data/lakes.js';
 import { SPECIES } from '../../game/data/species.js';
 import maps from '../../data/lakeMaps.json';
+import { regions } from '../../data/regions.js';
 
 export function getStaticPaths() {
   return lakes.map((l) => ({ params: { slug: l.slug }, props: { l } }));
 }
 const { l } = Astro.props;
 const m = maps[l.slug];
+const regs = (l.regions || []).map((r) => regions.find((x) => x.slug === r)).filter(Boolean);
 const used = [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, ...(l.ice ? [] : []), 'osm'])];
 const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
 const title = `${l.name} Fishing Guide: Facts, Species and How to Fish It`;
@@ -67,6 +69,13 @@ const jsonLd = [
         <p class="small muted" style="margin-top:0.5rem">{l.playArea}. Orange dots are launches; lines are modelled depth contours.</p>
         <a class="btn" href={`/play/?lake=${l.slug}`}>Play this lake</a>
       </div>
+      {regs.length > 0 && (
+        <div class="card">
+          <h3>Regional guide</h3>
+          <p>Licences, seasons, bait rules and other waters nearby.</p>
+          <ul style="padding-left:1.1rem;margin:0">{regs.map((r) => <li><a href={`/regions/${r.slug}/`}>{r.name}</a></li>)}</ul>
+        </div>
+      )}
       <div class="card">
         <h3>Learn the rigs first</h3>
         <p>Every rig in the game has a diagram and step-by-step tying on RigMe.</p>

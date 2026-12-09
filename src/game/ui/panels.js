@@ -1,6 +1,6 @@
 // Shop, leaderboards, learn, settings.
 import { h, clear, modal, toast, fmtLb, fmtIn, chips } from './dom.js';
-import { RIGS, RIG, BAITS, RODS, LINES, LINE_TYPES, LEADERS, GEAR } from '../data/tackle.js';
+import { RIGS, RIG, BAITS, RODS, LINES, LINE_TYPES, LEADERS, GEAR, RIG_PAGE_IDS as RIG_PAGES } from '../data/tackle.js';
 import { SPECIES } from '../data/species.js';
 import { lakes, lakeBySlug, SOURCES } from '../../data/lakes.js';
 import { load, save, buy, reset } from '../core/store.js';
@@ -9,7 +9,6 @@ import { speciesPattern, bestRigs } from '../core/coach.js';
 import { enableNotifications, setSound } from '../core/alerts.js';
 
 const KIT_PAGE = (k) => (k ? `/kits/${k}/` : null);
-const RIG_PAGES = new Set(['slip-bobber-rig', 'fixed-bobber-rig', 'jig-and-minnow', 'split-shot-rig', 'hi-lo-rig', 'lindy-rig', 'slip-sinker-rig', 'bottom-bouncer-rig', 'three-way-rig', 'drop-shot-rig', 'texas-rig', 'carolina-rig', 'ned-rig', 'wacky-rig', 'wire-leader-spoon-rig', 'quick-strike-rig', 'flatline-trolling-rig', 'ice-jigging-rig', 'tip-up-rig']);
 
 export function openShop(onChange) {
   const S = load();
