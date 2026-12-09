@@ -22,20 +22,21 @@ let lakeName = null;
 
 const coinsEl = h('button', { type: 'button', class: 'g-coins', onclick: () => openShop(refreshAll), 'aria-label': 'Coins, open the tackle shop' });
 const where = h('span', { class: 'g-where' });
-const leaveBtn = h('button', { type: 'button', class: 'g-btn ghost small', hidden: true, onclick: () => leaveLake() }, 'Leave lake');
+const two = (long, short) => [h('span', { class: 'long' }, long), h('span', { class: 'short', 'aria-hidden': 'true' }, short)];
+const leaveBtn = h('button', { type: 'button', class: 'g-btn ghost small', hidden: true, 'aria-label': 'Leave lake', onclick: () => leaveLake() }, two('Leave lake', 'Exit'));
 const bar = h('header', { class: 'g-bar' },
   h('a', { class: 'g-brand', href: '/', 'aria-label': 'RigMe home' }, 'rig', h('span', null, 'me')),
   where,
   h('nav', { class: 'g-nav', 'aria-label': 'Game' },
     leaveBtn,
     h('button', { type: 'button', class: 'g-btn ghost small', onclick: () => openShop(refreshAll) }, 'Shop'),
-    h('button', { type: 'button', class: 'g-btn ghost small', onclick: () => openBoards(lakeName) }, 'Leaderboards'),
+    h('button', { type: 'button', class: 'g-btn ghost small', 'aria-label': 'Leaderboards', onclick: () => openBoards(lakeName) }, two('Leaderboards', 'Boards')),
     h('button', { type: 'button', class: 'g-btn ghost small', onclick: () => (current && current.learn ? current.learn() : openLearn(lakeName ? lakeBySlug[lakeName] : null)) }, 'Learn'),
-    h('button', { type: 'button', class: 'g-btn ghost small', onclick: () => openSettings(refreshAll) }, 'Settings'),
+    h('button', { type: 'button', class: 'g-btn ghost small', 'aria-label': 'Settings', onclick: () => openSettings(refreshAll) }, two('Settings', '⚙')),
     coinsEl));
 const stage = h('main', { class: 'g-stage', id: 'g-stage' });
 clear(root).append(bar, stage);
-function refreshAll() { coinsEl.textContent = `${S.coins} coins`; setSound(S.settings.sound); current && current.refresh && current.refresh(); }
+function refreshAll() { coinsEl.textContent = ''; coinsEl.append(...two(`${S.coins} coins`, `${S.coins}`)); setSound(S.settings.sound); current && current.refresh && current.refresh(); }
 refreshAll();
 document.addEventListener('pointerdown', unlockAudio, { once: true });
 
