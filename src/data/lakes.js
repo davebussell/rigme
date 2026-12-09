@@ -1,7 +1,7 @@
 // The ten lakes in the RigMe fishing game, and the guide pages at /lakes/<slug>/.
 // Every published number or claim carries a source key from SOURCES below.
 // Shorelines, islands, launches and place names come from OpenStreetMap.
-// Depth maps in the game are modelled from the published depths; they are not charts.
+// Depth maps in the game are modelled, not surveyed; they are not charts.
 
 export const SOURCES = {
   wSimcoe: { title: 'Lake Simcoe, Wikipedia', url: 'https://en.wikipedia.org/wiki/Lake_Simcoe' },
