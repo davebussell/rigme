@@ -26,3 +26,4 @@ Static Astro site (rig diagrams, species and region guides, kits, guides directo
 
 ## Deploy log
 
+- 2026-12-09: deploy `6b19a6b12c7b5fc03001bdb2` from `8ae46a1` (PR #1, merged on Dave's yes in chat): fishing game at /play/, ten lake guides at /lakes/, new home page. Live check: /, /play/, /lakes/, lake pages, sitemap (90 URLs), /api/leaderboard 200; game played at 375 and 1280 px with no errors.
