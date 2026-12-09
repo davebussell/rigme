@@ -2,9 +2,12 @@
 
 Shorelines, islands, launches and named features come from OpenStreetMap
 (ODbL). Depths are MODELLED: a distance-to-shore profile with shelves,
-breaklines, reefs and flats, calibrated so the play area matches the lake's
-published maximum depth (and its published or estimated average depth).
-They teach how structure works; they are not a navigation chart.
+breaklines, reefs and flats, calibrated to the maxD and meanD targets in P
+below. Those targets follow published figures where they fit the play area,
+and are estimated or tuned to the play area otherwise (Lake of the Woods uses
+the Big Traverse Bay basin, Okanagan and Champlain are tuned to their sections).
+They teach how structure works; they are not a navigation chart, and public
+copy must not say the depths come from published figures.
 
 Usage: python3 build_lakes.py OUT_DIR [slug ...]
 """
@@ -18,9 +21,8 @@ from lakes_cfg import CROPS
 
 FT = 3.28084
 
-# Model parameters. maxD/meanD in metres. meanD is a calibration target for
-# the play area (published averages are whole-lake; flagged 'est' when none
-# is published).
+# Model parameters. maxD/meanD in metres: calibration targets for the play
+# area, not published whole-lake figures (see the module docstring).
 P = {
  'lake-simcoe': dict(maxD=41, meanD=15, shelf=3.5, Ls=120, Ws=700, Wvar=0.7, reefs=10, reefTop=(4, 9), flats=4,
      weedMax=6, weedDen=0.55, rock=0.45, rockSlope=0.08, thermo=9, clarity=6, seed=11,
@@ -329,7 +331,7 @@ def build(slug, out_dir):
         'model': {'p': round(p, 3), 'meanTarget': prm['meanD']},
         'thermo': prm['thermo'], 'clarity': prm['clarity'], 'weedMax': prm['weedMax'],
         'shore': rings, 'contours': contours, 'launches': launches, 'labels': labels,
-        'attribution': 'Shoreline, islands, launches and names: OpenStreetMap contributors (ODbL). Depths modelled by RigMe from published maximum and average depths; not for navigation.',
+        'attribution': 'Shoreline, islands, launches and names: OpenStreetMap contributors (ODbL). Depths modelled by RigMe, not surveyed; not for navigation.',
     }
     json.dump(data, open(f'{out_dir}/{slug}.json', 'w'), separators=(',', ':'))
     rgba = np.zeros((gh, gw, 4), np.uint8)

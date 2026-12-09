@@ -124,7 +124,7 @@ export function openLearn(lakeCfg, cond, lake) {
         h('dt', null, 'Points'), h('dd', null, 'Where contours bulge out from shore in a V, a point runs underwater. Fish travel along points from deep to shallow.'),
         h('dt', null, 'Weed lines'), h('dd', null, 'The green tint on this chart marks weeds. The outside edge of a weed bed, where it meets deeper water, is one of the best spots in any lake.'),
         h('dt', null, 'Wind'), h('dd', null, 'Wind pushes plankton and baitfish onto the downwind shore. Walleye and bass follow.'),
-        h('dt', null, 'About these maps'), h('dd', null, 'Shorelines, islands, launches and names come from OpenStreetMap. Depths are modelled from each lake\'s published maximum and average depth to teach structure; they are not a navigation chart.')));
+        h('dt', null, 'About these maps'), h('dd', null, 'Shorelines, islands, launches and names come from OpenStreetMap. Depths are modelled, not surveyed, to teach structure; they are not a navigation chart.')));
     }
     if (tab === 'species') {
       const ids = lakeCfg ? lakeCfg.species.map((s) => s.id) : Object.keys(SPECIES);

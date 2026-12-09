@@ -5,11 +5,13 @@ const {
   description = 'Step-by-step fishing rig diagrams, species and region guides, and pre-built rig kits for Canadian freshwater anglers.',
   current = '',
   jsonLd = null,
+  image = null,
 } = Astro.props;
+const imageUrl = image ? new URL(image, Astro.site).href : null;
 const fullTitle = title ? `${title} | RigMe` : 'RigMe — Fishing Rig Diagrams, Guides & Kits';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nav = [
-  ['play', '/play/', 'Play'],
+  ['play', '/play/', 'Play free'],
   ['lakes', '/lakes/', 'Lakes'],
   ['rigs', '/rigs/', 'Rigs'],
   ['species', '/species/', 'Species'],
@@ -31,6 +33,10 @@ const nav = [
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="RigMe" />
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
+    {imageUrl && <meta property="og:image:width" content="1200" />}
+    {imageUrl && <meta property="og:image:height" content="630" />}
+    <meta name="twitter:card" content={imageUrl ? 'summary_large_image' : 'summary'} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,7 +57,7 @@ const nav = [
         </a>
         <nav class="nav" aria-label="Primary">
           {nav.map(([key, href, label]) => (
-            <a href={href} aria-current={current === key ? 'page' : undefined}>{label}</a>
+            <a href={href} class={key === 'play' ? 'nav-play' : undefined} aria-current={current === key ? 'page' : undefined}>{label}</a>
           ))}
         </nav>
       </div>
@@ -66,7 +72,7 @@ const nav = [
         <div class="cols">
           <div>
             <h4>RigMe</h4>
-            <p>Clear, step-by-step fishing rig diagrams and guides, written for Canadian freshwater anglers. Tie it right the first time.</p>
+            <p>Clear, step-by-step fishing rig diagrams and guides, written for Canadian freshwater anglers, and a free fishing game on ten real lakes to practise them on.</p>
           </div>
           <div>
             <h4>Learn</h4>

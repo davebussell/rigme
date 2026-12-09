@@ -1,7 +1,9 @@
 ---
 import RigDiagram from './RigDiagram.astro';
 import { speciesName } from '../data/species.js';
+import { RIG } from '../game/data/tackle.js';
 const { rig, showDiagram = true } = Astro.props;
+const inGame = Boolean(RIG[rig.slug]);
 ---
 <a class="card" href={`/rigs/${rig.slug}/`}>
   {showDiagram && <div class="diagram" style="max-height:170px;overflow:hidden;display:flex;justify-content:center"><div style="width:180px"><RigDiagram rig={rig} /></div></div>}
@@ -11,5 +13,6 @@ const { rig, showDiagram = true } = Astro.props;
     <span class={`tag ${rig.category === 'bass' ? 'moss' : 'lake'}`}>{rig.category}</span>
     <span class="tag">{rig.difficultyShort || rig.difficulty}</span>
     {rig.species.slice(0, 2).map((s) => <span class="tag">{speciesName(s)}</span>)}
+    {inGame && <span class="tag lure plain">In the game</span>}
   </div>
 </a>

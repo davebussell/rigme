@@ -1,5 +1,5 @@
 import { getStore } from '@netlify/blobs';
-import { handle } from './leaderboard-core.mjs';
+import { handle } from '../lib/leaderboard-core.mjs';
 
 // Previews and branch deploys write to their own store, never the live boards.
 export default async (req, context) => {

@@ -6,6 +6,7 @@ import { lakes, SOURCES } from '../../data/lakes.js';
 import { SPECIES } from '../../game/data/species.js';
 import maps from '../../data/lakeMaps.json';
 import { regions } from '../../data/regions.js';
+import { listings } from '../../data/directory.js';
 
 export function getStaticPaths() {
   return lakes.map((l) => ({ params: { slug: l.slug }, props: { l } }));
@@ -13,6 +14,7 @@ export function getStaticPaths() {
 const { l } = Astro.props;
 const m = maps[l.slug];
 const regs = (l.regions || []).map((r) => regions.find((x) => x.slug === r)).filter(Boolean);
+const lakeGuides = listings.filter((g) => g.water.includes(l.name));
 const used = [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, ...(l.ice ? [] : []), 'osm'])];
 const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
 const title = `${l.name} Fishing Guide: Facts, Species and How to Fish It`;
@@ -53,9 +55,9 @@ const jsonLd = [
       {l.ice && <><h2>Winter</h2><p>{l.ice.note} Before you walk out, check the ice yourself: the Minnesota DNR's guideline is at least 4 inches of new, clear ice on foot, and double that for white ice. <sup><a href="#src-ice">ice</a></sup></p></>}
       <h2>Launches in the game</h2>
       <ul>{m.launches.map((x) => <li>{x.name}{x.town && !x.name.includes(x.town) ? `, ${x.town}` : ''}</li>)}</ul>
-      <p class="small muted">Public boat ramps as mapped in OpenStreetMap. Check access, fees and hours locally.</p>
+      <p class="small muted">Boat ramps and launches as mapped in OpenStreetMap. Check access, fees and hours locally.</p>
       <h2>About the chart</h2>
-      <p>The shoreline, islands, launches and place names come from OpenStreetMap. The depths in the game and on the chart here are modelled from the lake's published maximum and average depth, with drop-offs, humps, flats and weed lines placed to teach how fish use structure. They are not a navigation chart: carry a real one on the water.</p>
+      <p>The shoreline, islands, launches and place names come from OpenStreetMap. The depths in the game and on the chart here are modelled, not surveyed, with drop-offs, humps, flats and weed lines placed to teach how fish use structure. They are not a navigation chart: carry a real one on the water.</p>
       <div class="callout"><p>Seasons, limits and slot sizes change. Check the current regulations for the waters you fish before you keep anything.</p></div>
       <h2 id="sources">Sources</h2>
       <ol class="small">
@@ -74,6 +76,13 @@ const jsonLd = [
           <h3>Regional guide</h3>
           <p>Licences, seasons, bait rules and other waters nearby.</p>
           <ul style="padding-left:1.1rem;margin:0">{regs.map((r) => <li><a href={`/regions/${r.slug}/`}>{r.name}</a></li>)}</ul>
+        </div>
+      )}
+      {lakeGuides.length > 0 && (
+        <div class="card">
+          <h3>Guides on {l.name}</h3>
+          <ul style="padding-left:1.1rem;margin:0">{lakeGuides.map((g) => <li><a href={g.url} rel="nofollow noopener" target="_blank">{g.name}</a></li>)}</ul>
+          <a href="/guides/" class="small">All guides &amp; charters →</a>
         </div>
       )}
       <div class="card">
