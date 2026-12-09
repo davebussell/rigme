@@ -197,3 +197,11 @@ tr:last-child td { border-bottom: none; }
 .filter-bar { display: flex; gap: 0.4rem; flex-wrap: wrap; margin: 0 0 1.5rem; }
 .filter-bar a { font-size: 0.85rem; font-weight: 600; padding: 0.35rem 0.8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); }
 .filter-bar a:hover, .filter-bar a.active { background: var(--lake); border-color: var(--lake); color: #fff; text-decoration: none; }
+
+/* Lakes */
+.lake-chart { width: 100%; height: auto; display: block; border-radius: 8px; }
+.lake-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
+.lake-card .lake-chart { max-height: 180px; object-fit: contain; background: #e6dcc0; margin-bottom: 0.6rem; }
+.lake-card h3 { margin-bottom: 0.1rem; }
+.hero .hero-lakes { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-top: 1.1rem; font-size: 0.95rem; }
+.hero .hero-lakes a { color: #fff; opacity: 0.9; text-decoration: underline; text-underline-offset: 3px; }

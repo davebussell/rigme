@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import LakeChart from '../../components/LakeChart.astro';
+import { lakes, SOURCES } from '../../data/lakes.js';
+import { SPECIES } from '../../game/data/species.js';
+import maps from '../../data/lakeMaps.json';
+
+export function getStaticPaths() {
+  return lakes.map((l) => ({ params: { slug: l.slug }, props: { l } }));
+}
+const { l } = Astro.props;
+const m = maps[l.slug];
+const used = [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, ...(l.ice ? [] : []), 'osm'])];
+const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
+const title = `${l.name} Fishing Guide: Facts, Species and How to Fish It`;
+const description = `${l.blurb} Sourced facts, the fish, how to fish ${l.name} by species, real launches, and a free game to practise on the lake.`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'LakeBodyOfWater', name: l.name, geo: { '@type': 'GeoCoordinates', latitude: l.lat, longitude: l.lon }, url: `https://rigme.com/lakes/${l.slug}/` },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Lakes', item: 'https://rigme.com/lakes/' },
+    { '@type': 'ListItem', position: 2, name: l.name, item: `https://rigme.com/lakes/${l.slug}/` },
+  ] },
+];
+---
+<Base title={title} description={description} current="lakes" jsonLd={jsonLd}>
+  <Crumbs items={[['Lakes', '/lakes/'], [l.name]]} />
+  <div class="wrap page-title">
+    <h1>{l.name}</h1>
+    <p class="small muted">{l.region}</p>
+    <p>{l.blurb}</p>
+    <a class="btn" href={`/play/?lake=${l.slug}`}>Fish {l.name} free in the game</a>
+  </div>
+  <div class="wrap two-col" style="padding-top:0">
+    <article class="prose">
+      <h2>At a glance</h2>
+      <div class="table-wrap"><table>
+        <tbody>{l.facts.map(([k, v, src]) => <tr><th scope="row">{k}</th><td>{v} <sup><a href={`#src-${num[src]}`}>{num[src]}</a></sup></td></tr>)}</tbody>
+      </table></div>
+      <h2>About the lake</h2>
+      {l.about.map((p) => <p>{p}</p>)}
+      <p class="small muted">Sources: {l.aboutSrc.map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>
+      <h2>What you can catch</h2>
+      <ul>{l.species.map((s) => { const sp = SPECIES[s.id]; return <li>{sp.page ? <a href={sp.page}>{sp.name}</a> : sp.name} <span class="small muted">({sp.latin})</span></li>; })}</ul>
+      <p class="small muted">Species sources: {l.speciesSrc.map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>
+      <h2>How to fish {l.name}</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Target</th><th>Where and what to tie</th></tr></thead>
+        <tbody>{l.howTo.map(([k, v]) => <tr><td><strong>{k}</strong></td><td>{v}</td></tr>)}</tbody>
+      </table></div>
+      {l.ice && <><h2>Winter</h2><p>{l.ice.note} Before you walk out, check the ice yourself: the Minnesota DNR's guideline is at least 4 inches of new, clear ice on foot, and double that for white ice. <sup><a href="#src-ice">ice</a></sup></p></>}
+      <h2>Launches in the game</h2>
+      <ul>{m.launches.map((x) => <li>{x.name}{x.town && !x.name.includes(x.town) ? `, ${x.town}` : ''}</li>)}</ul>
+      <p class="small muted">Public boat ramps as mapped in OpenStreetMap. Check access, fees and hours locally.</p>
+      <h2>About the chart</h2>
+      <p>The shoreline, islands, launches and place names come from OpenStreetMap. The depths in the game and on the chart here are modelled from the lake's published maximum and average depth, with drop-offs, humps, flats and weed lines placed to teach how fish use structure. They are not a navigation chart: carry a real one on the water.</p>
+      <div class="callout"><p>Seasons, limits and slot sizes change. Check the current regulations for the waters you fish before you keep anything.</p></div>
+      <h2 id="sources">Sources</h2>
+      <ol class="small">
+        {used.map((k) => <li id={`src-${num[k]}`}><a href={SOURCES[k].url} rel="noopener" target="_blank">{SOURCES[k].title}</a></li>)}
+        {l.ice && <li id="src-ice" value={used.length + 1}><a href={SOURCES.mnIce.url} rel="noopener" target="_blank">{SOURCES.mnIce.title}</a></li>}
+      </ol>
+    </article>
+    <aside class="side">
+      <div class="card">
+        <LakeChart slug={l.slug} label={`Chart of the ${l.name} play area with modelled depth contours and launches`} />
+        <p class="small muted" style="margin-top:0.5rem">{l.playArea}. Orange dots are launches; lines are modelled depth contours.</p>
+        <a class="btn" href={`/play/?lake=${l.slug}`}>Play this lake</a>
+      </div>
+      <div class="card">
+        <h3>Learn the rigs first</h3>
+        <p>Every rig in the game has a diagram and step-by-step tying on RigMe.</p>
+        <a href="/rigs/">All rigs</a>
+      </div>
+    </aside>
+  </div>
+</Base>

@@ -21,3 +21,16 @@
   to = "https://rigme.com/:splat"
   status = 301
   force = true
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/game/lakes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/game-sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

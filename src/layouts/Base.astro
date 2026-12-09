@@ -9,6 +9,8 @@ const {
 const fullTitle = title ? `${title} | RigMe` : 'RigMe — Fishing Rig Diagrams, Guides & Kits';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const nav = [
+  ['play', '/play/', 'Play'],
+  ['lakes', '/lakes/', 'Lakes'],
   ['rigs', '/rigs/', 'Rigs'],
   ['species', '/species/', 'Species'],
   ['regions', '/regions/', 'Regions'],
@@ -69,6 +71,8 @@ const nav = [
           <div>
             <h4>Learn</h4>
             <ul>
+              <li><a href="/play/">Fishing game</a></li>
+              <li><a href="/lakes/">Lake guides</a></li>
               <li><a href="/rigs/">All rigs</a></li>
               <li><a href="/species/">By species</a></li>
               <li><a href="/regions/">By region</a></li>
