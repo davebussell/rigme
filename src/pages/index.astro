@@ -4,25 +4,26 @@ import RigCard from '../components/RigCard.astro';
 import { rigs, categories } from '../data/rigs/index.js';
 import { species } from '../data/species.js';
 import { regions } from '../data/regions.js';
+import { lakes } from '../data/lakes.js';
 const featured = ['drop-shot-rig', 'slip-bobber-rig', 'texas-rig', 'jig-and-minnow', 'steelhead-float-rig', 'wire-leader-spoon-rig'].map((s) => rigs.find((r) => r.slug === s));
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'RigMe',
   url: 'https://rigme.com/',
-  description: 'Step-by-step fishing rig diagrams, species and region guides, and rig kits for Canadian freshwater anglers.',
+  description: 'A free fishing game on ten real lakes, plus step-by-step fishing rig diagrams, species and region guides, and rig kits.',
 };
 ---
-<Base current="" jsonLd={jsonLd}>
+<Base title="Free Fishing Game on Real Lakes, Plus Rig Diagrams" description="Fish ten real North American lakes free in your browser and learn why every fish bites. Plus step-by-step diagrams for every rig, species and region guides, and rig kits." current="" jsonLd={jsonLd}>
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">Fishing rigs, explained</div>
-      <h1>Tie the right rig. Catch more fish.</h1>
-      <p>Clear diagrams and step-by-step instructions for {rigs.length} freshwater fishing rigs, written for Canadian lakes and rivers — from the drop shot to the slip bobber to the steelhead float rig.</p>
+      <h1>Fish real lakes. Tie the right rig.</h1>
+      <p>A free fishing game on ten real North American lakes, rebuilt from the map, plus step-by-step diagrams for {rigs.length} rigs. Back the boat in, read the fish finder, pick your rig and depth, and learn why every fish bites.</p>
       <div class="hero-actions">
-        <a class="btn" href="/rigs/">Browse all rigs</a>
-        <a class="btn ghost" href="/species/">Find rigs by species</a>
+        <a class="btn" href="/play/">Play free</a>
+        <a class="btn ghost" href="/rigs/">Browse all rigs</a>
       </div>
+      <div class="hero-lakes">{lakes.map((l) => <a href={`/lakes/${l.slug}/`}>{l.name}</a>)}</div>
     </div>
     <svg class="wave" viewBox="0 0 600 300" aria-hidden="true"><path d="M0 150 C100 50 200 250 300 150 S500 50 600 150 V300 H0 Z" fill="#fff"/></svg>
   </section>

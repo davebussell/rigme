@@ -5,6 +5,8 @@ import RigCard from '../../components/RigCard.astro';
 import { species, speciesAlias } from '../../data/species.js';
 import { rigs } from '../../data/rigs/index.js';
 import { listings } from '../../data/directory.js';
+import { lakes } from '../../data/lakes.js';
+const GAME = { walleye: ['walleye', 'sauger'], 'smallmouth-bass': ['smallmouth-bass'], 'largemouth-bass': ['largemouth-bass'], 'northern-pike': ['northern-pike', 'muskellunge'], trout: ['lake-trout', 'rainbow-trout', 'brown-trout', 'kokanee'], perch: ['yellow-perch'], crappie: ['black-crappie'], 'channel-catfish': ['channel-catfish'], sunfish: ['bluegill'] };
 
 export function getStaticPaths() {
   return species.map((s) => ({ params: { slug: s.slug }, props: { s } }));
@@ -12,6 +14,8 @@ export function getStaticPaths() {
 const { s } = Astro.props;
 const aliasSlugs = Object.entries(speciesAlias).filter(([, v]) => v === s.slug).map(([k]) => k);
 const matches = rigs.filter((r) => r.species.includes(s.slug) || r.species.some((x) => aliasSlugs.includes(x)));
+const gameIds = GAME[s.slug] || [];
+const gameLakes = lakes.filter((l) => l.species.some((x) => gameIds.includes(x.id)));
 const guides = listings.filter((l) => l.species.includes(s.slug) || l.species.some((x) => aliasSlugs.includes(x)));
 const title = `${s.name} Fishing Rigs, Seasons & Tips (Canada)`;
 ---
@@ -40,6 +44,13 @@ const title = `${s.name} Fishing Rigs, Seasons & Tips (Canada)`;
     </article>
     <aside class="side">
       <div class="callout warm"><p><strong>Regulations.</strong> {s.regs}</p></div>
+      {gameLakes.length > 0 && (
+        <div class="card">
+          <h3>Practise on a real lake</h3>
+          <p>Fish for {s.name.toLowerCase()} free in the RigMe game:</p>
+          <ul style="padding-left:1.1rem;margin:0 0 0.6rem">{gameLakes.map((l) => <li><a href={`/play/?lake=${l.slug}&species=${l.species.find((x) => gameIds.includes(x.id)).id}`}>{l.name}</a></li>)}</ul>
+        </div>
+      )}
       {guides.length > 0 && (
         <div class="card">
           <h3>Guides for {s.name.toLowerCase()}</h3>

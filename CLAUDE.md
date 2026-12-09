@@ -1,0 +1,28 @@
+# CLAUDE.md: rigme.com
+
+Static Astro site (rig diagrams, species and region guides, kits, guides directory) plus a free, education-first fishing game at `/play/` and lake guides at `/lakes/`. Owner: David Bussell. Portfolio rules: `davebussell/portfolio-hq` CLAUDE.md.
+
+## Netlify
+
+- Project `rigme` (site ID `a0398676-ed59-49d6-afe9-05f864bcd312`), linked to this repo: a push to `main` builds and deploys. Pull requests get deploy previews.
+- Build `npm run build`, publish `dist`, functions in `netlify/functions` (esbuild).
+- Last deploy: see the bottom of this file.
+
+## The fishing game (added 2026-12-09, Dave's request)
+
+- Entry: `src/pages/play/index.astro` loads `src/game/main.js`. Pure canvas and DOM, no framework.
+- `src/data/lakes.js`: the ten lakes. Every published fact carries a source key from `SOURCES`; the lake pages print the sources. Do not add a number without a source.
+- `src/game/data/species.js` (fish behaviour), `tackle.js` (rigs, baits, rods, lines, leaders, gear). Rig ids match `/rigs/<slug>/` pages; kit ids match `/kits/<slug>/`.
+- `src/game/core/`: `lake.js` (grid, structure, A* boating), `conditions.js` (sun, season, water temperature, live weather from Open-Meteo), `fishsim.js` (habitat, bites, hookset, fight), `coach.js` (the teaching text), `store.js` (save in localStorage, this browser only), `alerts.js` (sounds, vibration, notifications via `/game-sw.js`), `api.js`.
+- `src/game/ui/`: map, sonar and flasher, underwater view, trailer launch, panels.
+- Lake maps: `public/game/lakes/<slug>.json` + `.png`, built by `tools/lakes/` (see its README). Shorelines, launches and names are OpenStreetMap (ODbL, credited in the game and on the lake pages). Depths are modelled, never presented as a chart.
+- Leaderboards: `netlify/functions/leaderboard.mjs` + `leaderboard-core.mjs`, Netlify Blobs. Production writes the `leaderboards` store; previews and branch deploys write `leaderboards-preview`. Server checks: species must live in that lake, weight at most the species cap, length within 15% of the standard length for the weight, 12 s between posts and 150 a day per player, name filter. Client-side game, so a determined cheat can still post a plausible fish.
+- Test hook: `/play/?test=1` exposes `window.__rig` (boat, sessions, `best(species)`, `setCourse`, `startFishing`) for browser tests. Harmless in production.
+- Decisions: free, no accounts, coins are in-game only (no real money anywhere); the ice kit is free so December players can fish iced lakes; bite alerts work while the tab is open (true background push would need VAPID keys and a scheduled function, which is a Netlify setting and needs Dave's OK).
+
+## Checks before a deploy
+
+`npm run build`, then from portfolio-hq: `python3 tools/check_html_attrs.py <repo>/dist` and the drift check. Load `/play/`, pick a lake, launch, drive, fish; no console errors at 375 and 1280 px.
+
+## Deploy log
+

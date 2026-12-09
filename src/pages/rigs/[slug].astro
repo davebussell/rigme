@@ -6,6 +6,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import { rigs, bySlug } from '../../data/rigs/index.js';
 import { speciesName, speciesHref } from '../../data/species.js';
 import { kitBySlug } from '../../data/kits.js';
+import { RIGS } from '../../game/data/tackle.js';
 
 export function getStaticPaths() {
   return rigs.map((rig) => ({ params: { slug: rig.slug }, props: { rig } }));
@@ -13,6 +14,7 @@ export function getStaticPaths() {
 const { rig } = Astro.props;
 const related = (rig.related || []).map((s) => bySlug[s]).filter(Boolean);
 const kit = kitBySlug[rig.kit];
+const inGame = RIGS.some((r) => r.id === rig.slug);
 const title = `${rig.name}: How to Tie It, Diagram & How to Fish It`;
 const description = `${rig.summary} Parts list, step-by-step tying instructions, when to use it and common mistakes.`;
 const jsonLd = [
@@ -92,6 +94,13 @@ const jsonLd = [
       <div class="callout warm">
         <p><strong>Regulations note.</strong> {rig.regulations}</p>
       </div>
+      {inGame && (
+        <div class="card">
+          <h3>Practise it on a real lake</h3>
+          <p>Fish the {rig.name.toLowerCase()} in the free RigMe game: set your depth, watch fish come to it on the underwater view, and learn when to set the hook.</p>
+          <a class="btn" href="/play/">Play free</a>
+        </div>
+      )}
       <div class="card">
         <h3>Species</h3>
         <div class="tags">{rig.species.map((s) => <a class="tag lake" href={speciesHref(s)}>{speciesName(s)}</a>)}</div>

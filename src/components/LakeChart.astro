@@ -1,0 +1,14 @@
+---
+// Static chart of a lake's play area: OpenStreetMap shoreline + modelled contours.
+import maps from '../data/lakeMaps.json';
+const { slug, contours = true, label } = Astro.props;
+const m = maps[slug];
+---
+{m && (
+  <svg class="lake-chart" viewBox={`0 0 ${m.w} ${m.h}`} role="img" aria-label={label || 'Lake chart'}>
+    <rect width={m.w} height={m.h} fill="#e6dcc0" />
+    <path d={m.outline} fill="#a8d6e4" fill-rule="evenodd" stroke="#6f6a55" stroke-width={Math.max(m.w, m.h) / 400} />
+    {contours && m.contours.map((c) => <path d={c.d} fill="none" stroke="#0f4c5c" stroke-opacity="0.35" stroke-width={Math.max(m.w, m.h) / 700} />)}
+    {m.launches.map((l) => <circle cx={l.x} cy={l.y} r={Math.max(m.w, m.h) / 110} fill="#e0642a" stroke="#fff" stroke-width={Math.max(m.w, m.h) / 400} />)}
+  </svg>
+)}

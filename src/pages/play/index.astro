@@ -1,0 +1,63 @@
+---
+import '../../game/game.css';
+import { lakes } from '../../data/lakes.js';
+const title = 'Free Fishing Game on 10 Real Lakes | RigMe';
+const description = 'Fish real lakes free in your browser: back the boat in, read the fish finder, pick your rig and depth, and learn why every fish bites. Lake leaderboards, tackle shop and bite alerts.';
+const canonical = new URL('/play/', Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoGame',
+  name: 'RigMe Fishing',
+  url: canonical,
+  description,
+  genre: ['Fishing', 'Educational', 'Simulation'],
+  gamePlatform: 'Web browser',
+  applicationCategory: 'Game',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: 'RigMe', url: 'https://rigme.com/' },
+};
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="RigMe" />
+    <meta name="theme-color" content="#0f4c5c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body class="game">
+    <div id="game">
+      <header class="g-bar"><a class="g-brand" href="/">rig<span>me</span></a></header>
+      <main class="g-stage">
+        <section class="pick">
+          <div class="pick-head">
+            <h1>Pick a lake. Learn to fish it.</h1>
+            <p>A free fishing game on ten real North American lakes, rebuilt from the map. Back the boat in, run to a spot, read the fish finder, choose your rig and depth, and learn why every fish bites. The game needs JavaScript; the lake guides below work without it.</p>
+          </div>
+          <ol class="lake-list">
+            {lakes.map((l) => (
+              <li><a class="lake-row" href={`/lakes/${l.slug}/`}><span class="lake-txt"><strong>{l.name}</strong><span class="muted">{l.region}</span><span class="lake-sp">{l.blurb}</span></span></a></li>
+            ))}
+          </ol>
+        </section>
+      </main>
+    </div>
+    <script>
+      import '../../game/main.js';
+    </script>
+  </body>
+</html>
