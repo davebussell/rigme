@@ -1,0 +1,157 @@
+{
+  "slug": "lake-nipissing",
+  "name": "Lake Nipissing",
+  "region": "North Bay and West Nipissing, Ontario",
+  "country": "Canada",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 46.27,
+  "lon": -79.79,
+  "blurb": "A big, shallow lake by North Bay with one of Ontario's busiest inland fisheries, famous for walleye, bass, pike and muskie, and a huge winter ice fishery.",
+  "facts": [
+    [
+      "Surface area",
+      "873.3 km² (337.2 sq mi)",
+      "wiki"
+    ],
+    [
+      "Length and width",
+      "65 km (40 mi) by 25 km (16 mi)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "4.5 m (15 ft)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "64 m (210 ft)",
+      "wiki"
+    ],
+    [
+      "Fish species",
+      "44",
+      "onmgmt"
+    ],
+    [
+      "Watershed",
+      "13,100 km² (5,060 sq mi), drained by 12 major rivers",
+      "ce"
+    ],
+    [
+      "Outflow",
+      "French River to Georgian Bay",
+      "ce"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Whitefish",
+      "slug": null
+    },
+    {
+      "name": "Cisco (lake herring)",
+      "slug": null
+    },
+    {
+      "name": "Burbot",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "onmgmt",
+    "destont",
+    "wiki"
+  ],
+  "about": [
+    "Lake Nipissing is the third largest lake entirely within Ontario. It stretches about 65 km (40 mi) east to west and 25 km (16 mi) north to south, yet its average depth is only 4.5 m (15 ft), so depth can change quickly. The lake drains into Georgian Bay through the French River. North Bay is the largest community on the lake, followed by West Nipissing, and Callander and Sturgeon Falls are nearby. Lake resources support members of Nipissing First Nation and Dokis First Nation.",
+    "The Ontario government describes Lake Nipissing as one of the most intensive inland fisheries in the province, with 44 fish species. Bass, yellow perch, northern pike and walleye lead the sport fish community, and muskie draw anglers late in the year. The Canadian Encyclopedia notes it was Ontario's seventh most fished lake in 2010, and that walleye have declined sharply since the 1980s through overfishing and ecosystem change. The lake has its own fisheries management plan within Fisheries Management Zone 11.",
+    "Destination Ontario points anglers to the lake's many bays, including the West Arm, South Bay, West Bay, Northwest Bay, Cache Bay, Callander Bay and Deep Bay. South Bay is full of islands and island clusters, and mid-lake islands hold fish too. The French River outflow is productive for walleye in mid-summer, and the north shore near North Bay is a spring walleye hotspot. A fishfinder or GPS with good charts helps, because the bottom can change abruptly."
+  ],
+  "aboutSrc": [
+    "ce",
+    "wiki",
+    "onmgmt",
+    "destont"
+  ],
+  "howTo": [
+    [
+      "Walleye",
+      "Try the north shore around North Bay in spring after the season opens on the third Saturday of May, then the French River and mid-lake islands in mid-summer. Live minnows, worms or leeches work well on a jig and minnow, slip bobber or bottom bouncer and harness. Crankbait trolling and soft plastics also catch fish."
+    ],
+    [
+      "Smallmouth bass",
+      "Smallmouth are spread across the lake. Work rocky shoals and the island clusters of South Bay with dark tubes, shallow crankbaits, spinners or topwater poppers. A Ned rig or drop shot is a good backup when fish are fussy."
+    ],
+    [
+      "Largemouth bass",
+      "Largemouth live in dense vegetation in the bays. Fish weedless topwater and subsurface lures over the thick weeds, and use crankbaits, jigs and soft plastics such as a Texas rig or wacky rig near weedy points."
+    ],
+    [
+      "Northern pike",
+      "Pike take spoons, soft plastic jerkbaits, live bait and jig combinations. Use a spoon on wire leader or a quick-strike rig with live bait so sharp teeth do not cut you off."
+    ],
+    [
+      "Muskellunge",
+      "Muskie season opens on the third Saturday of June, but the best fishing runs from August through late November. Cast large glide baits or troll big crankbaits up to 30 cm (12 in) long, always on a heavy wire leader."
+    ]
+  ],
+  "howToSrc": [
+    "destont",
+    "onmgmt"
+  ],
+  "seasons": "Lake Nipissing is one of Canada's top ice fishing destinations, with hundreds of shacks on the ice and outfitters usually ready from mid-January to early March for walleye, perch and pike. Whitefish, cisco and burbot can be targeted until shacks come off at the end of March, and ice access points include Callander Bay, the North Bay waterfront, Sturgeon Falls and Cache Bay.",
+  "seasonsSrc": [
+    "destont",
+    "destice",
+    "onmgmt"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Nipissing, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Nipissing"
+    },
+    "onmgmt": {
+      "title": "Lake Nipissing management, Government of Ontario",
+      "url": "https://www.ontario.ca/page/lake-nipissing-management"
+    },
+    "destont": {
+      "title": "Fishing Lake Nipissing, Destination Ontario",
+      "url": "https://www.destinationontario.com/en-ca/things-to-do/outdoor-adventures/fishing/fishing-lake-nipissing"
+    },
+    "destice": {
+      "title": "Best spots for ice fishing in Ontario, Destination Ontario",
+      "url": "https://www.destinationontario.com/en-ca/articles/best-spots-for-ice-fishing-ontario"
+    },
+    "ce": {
+      "title": "Lake Nipissing, The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/index.php/en/article/lake-nipissing"
+    }
+  }
+}

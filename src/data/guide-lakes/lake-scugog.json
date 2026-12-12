@@ -1,0 +1,144 @@
+{
+  "slug": "lake-scugog",
+  "name": "Lake Scugog",
+  "region": "Township of Scugog (Port Perry), Ontario",
+  "country": "Canada",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 44.183,
+  "lon": -78.857,
+  "blurb": "A very shallow, weedy lake at Port Perry in southern Ontario, best known for largemouth bass, crappie and muskie. Walleye are closed all year.",
+  "facts": [
+    [
+      "Surface area",
+      "68 km² (26 sq mi)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "1.4 m (4.6 ft)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "7.6 m (25 ft)",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "172 km (107 mi)",
+      "wiki"
+    ],
+    [
+      "Elevation",
+      "249.9 m (820 ft)",
+      "wiki"
+    ],
+    [
+      "Outflow",
+      "Scugog River to Sturgeon Lake (Trent-Severn Waterway)",
+      "wiki"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Black crappie",
+      "slug": "crappie"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Walleye (closed all year)",
+      "slug": "walleye"
+    },
+    {
+      "name": "Catfish",
+      "slug": null
+    },
+    {
+      "name": "Rock bass",
+      "slug": null
+    },
+    {
+      "name": "Carp",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "scugog",
+    "wiki",
+    "outcan",
+    "fmz17"
+  ],
+  "about": [
+    "Lake Scugog covers about 68 km² (26 sq mi) but averages only 1.4 m (4.6 ft) deep, with a weedy bottom and 172 km (107 mi) of shoreline. Port Perry sits on its shore, Scugog Island lies in the middle, and the lake drains north through the Scugog River at Lindsay into Sturgeon Lake as part of the Trent-Severn Waterway. The Nonquon River, Blackstock Creek and Cawkers Creek flow into it.",
+    "The lake as we know it was made by people. In 1834 William Purdy dammed the Scugog River at Lindsay for his grist mill, raising the lake about 3 m (10 ft) and creating several islands. Before the flooding, the marshes held wild rice and cranberries harvested by the Mississaugas. Angry settlers tore that first dam apart in 1838, and the Board of Works built a new dam and navigation lock that was finished in 1844.",
+    "Today Lake Scugog is a well-known southern Ontario fishing lake. The Township of Scugog lists largemouth and smallmouth bass, perch, black crappie and catfish, and muskie hunt the weedlines too. Walleye numbers have dropped, and Ontario's Zone 17 rules list walleye as closed all year on the lake and the Scugog River. The waters 100 m on both sides of the Highway 7A causeways are a fish sanctuary for much of the year, so check the current regulations before you go."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "scugog",
+    "outcan",
+    "fmz17"
+  ],
+  "howTo": [
+    [
+      "Largemouth bass",
+      "Largemouth are the main event and the action holds up all season. Fish shallow early, then move to deeper weeds and docks. Throw frogs over slop mats, flip a jig or Texas rig into heavy cover, and roll spinnerbaits over weed flats, especially on cloudy days."
+    ],
+    [
+      "Black crappie",
+      "The first few weeks of the season are best. Look for crappie in canals, bays, creek mouths and sheltered weed flats. A small tube jig under a slip bobber is the classic Scugog setup."
+    ],
+    [
+      "Muskellunge",
+      "Fall is the time for big muskie. Work weedlines in about 0.9 to 1.8 m (3 to 6 ft) of water, casting spinnerbaits or jerkbaits along the weed edges on a wire leader."
+    ],
+    [
+      "Yellow perch",
+      "Perch are a common winter catch. Ice jigging with a small spoon or a jig tipped with a minnow near the bottom works well. Ice hut rentals are available at the Port Perry Marina."
+    ]
+  ],
+  "howToSrc": [
+    "outcan",
+    "scugog"
+  ],
+  "seasons": "Perch are caught through the ice in winter, and ice hut rentals are available at the Port Perry Marina. Note that walleye are closed all year on Lake Scugog, and the Highway 7A causeway sanctuary is closed to fishing from January 1 to the Friday before the second Saturday in May and from November 16 to December 31.",
+  "seasonsSrc": [
+    "scugog",
+    "fmz17"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Scugog, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Scugog"
+    },
+    "scugog": {
+      "title": "Fishing, Township of Scugog",
+      "url": "https://www.scugog.ca/parks-recreation-culture/boating-and-marinas/fishing/"
+    },
+    "outcan": {
+      "title": "Lake Scugog, Outdoor Canada",
+      "url": "https://www.outdoorcanada.ca/lake-scugog/"
+    },
+    "fmz17": {
+      "title": "Fisheries Management Zone 17, Ontario Fishing Regulations Summary, Government of Ontario",
+      "url": "https://ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-17"
+    }
+  }
+}

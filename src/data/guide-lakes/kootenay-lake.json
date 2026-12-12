@@ -1,0 +1,162 @@
+{
+  "slug": "kootenay-lake",
+  "name": "Kootenay Lake",
+  "region": "Nelson and the West Kootenay, British Columbia",
+  "country": "Canada",
+  "regions": [
+    "british-columbia"
+  ],
+  "lat": 49.633,
+  "lon": -116.917,
+  "blurb": "A long, deep mountain lake near Nelson, home of the Gerrard rainbow trout, one of the largest rainbows anywhere, plus bull trout and fishing all year.",
+  "facts": [
+    [
+      "Surface area",
+      "407 km² (157 sq mi)",
+      "ce"
+    ],
+    [
+      "Length",
+      "104 km (65 mi)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "150 m (490 ft)",
+      "wiki"
+    ],
+    [
+      "Elevation",
+      "532 m (1,745 ft)",
+      "wiki"
+    ],
+    [
+      "West Arm",
+      "About 35 km (22 mi) long, from mid-lake to Nelson",
+      "wiki"
+    ],
+    [
+      "Outflow",
+      "Kootenay River, west to the Columbia River",
+      "ce"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Rainbow trout (Gerrard strain)",
+      "slug": "trout"
+    },
+    {
+      "name": "Bull trout",
+      "slug": null
+    },
+    {
+      "name": "Kokanee",
+      "slug": null
+    },
+    {
+      "name": "Burbot",
+      "slug": null
+    },
+    {
+      "name": "Mountain whitefish",
+      "slug": null
+    },
+    {
+      "name": "White sturgeon",
+      "slug": null
+    },
+    {
+      "name": "Brook trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Pumpkinseed",
+      "slug": "sunfish"
+    }
+  ],
+  "speciesSrc": [
+    "wiki",
+    "gofish",
+    "fbcdest"
+  ],
+  "about": [
+    "Kootenay Lake is a long, narrow lake squeezed between the Selkirk and Purcell mountains in southeastern British Columbia. It is a widening of the Kootenay River, runs about 104 km (65 mi) long and reaches 150 m (490 ft) deep, then drains west to the Columbia River. The West Arm runs about 35 km (22 mi) from the middle of the lake to the city of Nelson, and smaller communities such as Balfour and Kaslo sit along the shore.",
+    "The lake is best known for the Gerrard rainbow trout, which Fishing BC calls one of the largest rainbow trout subspecies found anywhere. Gerrards feed on kokanee, a landlocked sockeye salmon, and young Gerrards spend one to two years in the Lardeau River before moving into the lake. Go Fish BC notes that the trophy rainbows have recently shrunk to more typical sizes, because rainbow and bull trout outgrew their main food supply, the kokanee.",
+    "The province and its partners are working to rebuild kokanee and bring the lake back into balance. About 156,000 kokanee spawners returned in fall 2023, up from very low numbers a few years earlier. Bull trout stocks in the North Arm remain strong while southern stocks are at record lows. The province has asked anglers to keep fishing and harvest rainbow and bull trout up to their quota, and to release kokanee."
+  ],
+  "aboutSrc": [
+    "ce",
+    "wiki",
+    "fbcdest",
+    "fbcidea",
+    "gofish",
+    "bc2021",
+    "bc2024"
+  ],
+  "howTo": [
+    [
+      "Rainbow trout",
+      "Trolling is the most effective way to fish Kootenay Lake. From autumn to late spring, rainbows are often right near the surface, so you can troll without downriggers. Run bucktails, spoons such as the Krocodile, or four-inch plugs that look like young kokanee at about 3 to 7 km/h (2 to 4 mph)."
+    ],
+    [
+      "Bull trout",
+      "Bull trout usually sit deeper, around 30 m (100 ft), so downrigger trolling is the way to reach them. A fishfinder helps you find the right depth in summer. Bigger lures trolled a little faster help you avoid kokanee."
+    ],
+    [
+      "Kokanee",
+      "Kokanee are the food fish behind the whole system and should be released. They are growing larger and can look a lot like a bright silver rainbow, so learn to tell them apart before you keep a fish."
+    ],
+    [
+      "Shore fishing",
+      "Shore fishing is less effective than trolling, but casting spoons from creek mouths can work. Go Fish BC lists spots such as Coffee Creek, the Kaslo River, the Duncan River and Queens Bay in the north, and Lockhart and Sanca creek mouths in the south."
+    ]
+  ],
+  "howToSrc": [
+    "gofish",
+    "fbcidea"
+  ],
+  "seasons": "Kootenay Lake offers fishing all year. Rainbow trout stay shallow from autumn to late spring and move deeper in summer.",
+  "seasonsSrc": [
+    "fbcdest",
+    "gofish"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Kootenay Lake, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kootenay_Lake"
+    },
+    "ce": {
+      "title": "Kootenay Lake, The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/kootenay-lake"
+    },
+    "gofish": {
+      "title": "Fishing for Gerrard Rainbows and Bull Trout on Kootenay Lake, Go Fish BC",
+      "url": "https://www.gofishbc.com/?p=1566"
+    },
+    "fbcdest": {
+      "title": "Fishing Kootenay Lake, Fishing BC",
+      "url": "https://fishingbc.com/destination/nelson-kootenay-lake/"
+    },
+    "fbcidea": {
+      "title": "Bucktailing for Gerard Rainbows on Kootenay Lake, Fishing BC",
+      "url": "https://fishingbc.com/ideas/kootenay-lake/"
+    },
+    "bc2021": {
+      "title": "Kootenay Lake Kokanee Recovery Update, January 2021, Government of British Columbia",
+      "url": "https://www.env.gov.bc.ca/kootenay/fsh/main/pdf/Kootenay_Lake_Kokanee_Recovery_Update_Jan_2021.pdf"
+    },
+    "bc2024": {
+      "title": "Kootenay Lake Recovery Update, Balfour public meeting, February 2024, Government of British Columbia",
+      "url": "https://www2.gov.bc.ca/assets/gov/environment/plants-animals-and-ecosystems/fish-fish-habitat/fishery-resources/region-4-kootenay-boundary/kl_public_meeting_balfour_february_2024_final.pdf"
+    }
+  }
+}

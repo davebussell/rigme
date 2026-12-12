@@ -1,0 +1,10 @@
+---
+import { existsSync } from 'node:fs';
+const { item, kind } = Astro.props;
+const img = existsSync(`public/img/tackle/${item.slug}.webp`) ? `/img/tackle/${item.slug}.webp` : null;
+---
+<a class="card tackle-card" href={`/tackle/${kind}/${item.slug}/`}>
+  {img && <img src={img} alt="" width="320" height="240" loading="lazy" decoding="async" />}
+  <h3>{item.name}</h3>
+  <p>{item.short}</p>
+</a>

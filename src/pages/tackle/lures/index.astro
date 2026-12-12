@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import TackleCard from '../../../components/TackleCard.astro';
+import { lures } from '../../../data/tackle.js';
+---
+<Base title="Fishing lure types: how to fish each lure" description="Fourteen freshwater lures explained with pictures: jigs, spoons, spinners, spinnerbaits, crankbaits, jerkbaits, topwater and soft plastics. What each does and how to fish it." current="tackle">
+  <Crumbs items={[['Hooks & lures', '/tackle/'], ['Fishing lures']]} />
+  <div class="wrap page-title">
+    <h1>Fishing lures</h1>
+    <p>Fourteen lure types, what each one imitates and how to fish it, with sources.</p>
+  </div>
+  <div class="wrap grid tackle-grid" style="padding-bottom:3rem">
+    {lures.map((i) => <TackleCard item={i} kind="lures" />)}
+  </div>
+</Base>

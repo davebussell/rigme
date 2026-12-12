@@ -1,0 +1,78 @@
+---
+// A lake guide page for a lake that is not in the game (src/data/guideLakes.js).
+import Crumbs from './Crumbs.astro';
+import { species as siteSpecies } from '../data/species.js';
+import { regions } from '../data/regions.js';
+import { listings } from '../data/directory.js';
+const { l } = Astro.props;
+const regs = (l.regions || []).map((r) => regions.find((x) => x.slug === r)).filter(Boolean);
+const lakeGuides = listings.filter((g) => g.water.includes(l.name));
+const used = Object.keys(l.sources);
+const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
+const refs = (keys = []) => [...new Set(keys)].filter((k) => num[k]);
+const spPage = (slug) => slug && siteSpecies.find((s) => s.slug === slug) ? `/species/${slug}/` : null;
+---
+<Crumbs items={[['Lakes', '/lakes/'], [l.name]]} />
+<header class="page-title wrap">
+  <p class="eyebrow">Lake guide · {l.country}</p>
+  <h1>{l.name} fishing guide</h1>
+  <p class="small muted">{l.region}</p>
+  <p>{l.blurb}</p>
+</header>
+<div class="wrap two-col" style="padding-top:0">
+  <article class="prose">
+    <h2>At a glance</h2>
+    <div class="table-wrap"><table>
+      <tbody>{l.facts.map(([k, v, src]) => <tr><th scope="row">{k}</th><td>{v} {num[src] && <sup><a href={`#src-${num[src]}`}>{num[src]}</a></sup>}</td></tr>)}</tbody>
+    </table></div>
+    <h2>About the lake</h2>
+    {l.about.map((p) => <p>{p}</p>)}
+    <p class="small muted">Sources: {refs(l.aboutSrc).map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>
+    <h2>What you can catch</h2>
+    <ul class="species-list">{l.species.map((s) => { const p = spPage(s.slug); return <li>{p ? <a href={p}>{s.name}</a> : s.name}</li>; })}</ul>
+    <p class="small muted">Species sources: {refs(l.speciesSrc).map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>
+    <h2>How to fish {l.name}</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Target</th><th>Where and what to tie</th></tr></thead>
+      <tbody>{l.howTo.map(([k, v]) => <tr><td><strong>{k}</strong></td><td>{v}</td></tr>)}</tbody>
+    </table></div>
+    {refs(l.howToSrc).length > 0 && <p class="small muted">Where-to-fish sources: {refs(l.howToSrc).map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>}
+    {l.seasons && <><h2>Seasons</h2><p>{l.seasons} {refs(l.seasonsSrc).map((s) => <sup><a href={`#src-${num[s]}`}>{num[s]}</a></sup>)}</p></>}
+    <div class="callout"><p>Seasons, limits and slot sizes change and differ by zone, province and state. Check the current regulations for the water you fish before you keep anything, and check ice yourself before you walk out.</p></div>
+    <h2 id="sources">Sources</h2>
+    <ol class="small">
+      {used.map((k) => <li id={`src-${num[k]}`}><a href={l.sources[k].url} rel="noopener" target="_blank">{l.sources[k].title}</a></li>)}
+    </ol>
+    <p class="small muted">Researched December 2026. Spotted something out of date? <a href="/contact/">Tell us</a>.</p>
+  </article>
+  <aside class="side">
+    <div class="card">
+      <h3>Practise before you go</h3>
+      <p>{l.name} isn't in the game yet. The nearest game lake is <a href={`/lakes/${l.practise.slug}/`}>{l.practise.name}</a>, about {l.practise.km.toLocaleString('en-CA')} km away. Learn to read the fish finder and pick a depth there first.</p>
+      <a class="btn" href={`/play/?lake=${l.practise.slug}`}>Play {l.practise.name}</a>
+    </div>
+    {regs.length > 0 && (
+      <div class="card">
+        <h3>Regional guide</h3>
+        <p>Licences, seasons, bait rules and other waters nearby.</p>
+        <ul style="padding-left:1.1rem;margin:0">{regs.map((r) => <li><a href={`/regions/${r.slug}/`}>{r.name}</a></li>)}</ul>
+      </div>
+    )}
+    {lakeGuides.length > 0 && (
+      <div class="card">
+        <h3>Guides on {l.name}</h3>
+        <ul style="padding-left:1.1rem;margin:0">{lakeGuides.map((g) => <li><a href={g.url} rel="nofollow noopener" target="_blank">{g.name}</a></li>)}</ul>
+        <a href="/guides/" class="small">All guides &amp; charters</a>
+      </div>
+    )}
+    <div class="card">
+      <h3>Hooks, lures and knots</h3>
+      <p>What each hook and lure in the table above is for, and how to tie it on.</p>
+      <ul style="padding-left:1.1rem;margin:0">
+        <li><a href="/tackle/hooks/">Fishing hooks</a></li>
+        <li><a href="/tackle/lures/">Fishing lures</a></li>
+        <li><a href="/knots/">Essential knots</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>

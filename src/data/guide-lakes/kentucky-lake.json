@@ -1,0 +1,169 @@
+{
+  "slug": "kentucky-lake",
+  "name": "Kentucky Lake",
+  "region": "Kentucky and Tennessee",
+  "country": "United States",
+  "regions": [],
+  "lat": 36.6,
+  "lon": -88.08,
+  "blurb": "The largest man-made lake east of the Mississippi, famous for spring slab crappie, ledge and gravel-bank bass, and big catfish on the Tennessee River.",
+  "facts": [
+    [
+      "Surface area",
+      "About 160,300 acres (649 km²): 52,083 acres in Kentucky and 108,217 in Tennessee",
+      "twra"
+    ],
+    [
+      "Maximum depth",
+      "75 ft (23 m)",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "2,064 mi (3,322 km)",
+      "wiki"
+    ],
+    [
+      "Created",
+      "1944, when the TVA impounded the Tennessee River behind Kentucky Dam",
+      "wiki"
+    ],
+    [
+      "Water levels",
+      "359 ft (109 m) at full pool, 354 ft (108 m) at winter pool",
+      "twra"
+    ],
+    [
+      "Connection",
+      "Navigation canal to Lake Barkley at Tennessee River mile 25.3",
+      "twra"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Spotted bass",
+      "slug": null
+    },
+    {
+      "name": "White and black crappie",
+      "slug": "crappie"
+    },
+    {
+      "name": "Bluegill",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Redear sunfish",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Sauger",
+      "slug": null
+    },
+    {
+      "name": "White bass",
+      "slug": null
+    },
+    {
+      "name": "Striped bass",
+      "slug": null
+    },
+    {
+      "name": "Blue catfish",
+      "slug": null
+    },
+    {
+      "name": "Channel catfish",
+      "slug": "channel-catfish"
+    },
+    {
+      "name": "Flathead catfish",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "twra",
+    "kdfwrWater",
+    "fws"
+  ],
+  "about": [
+    "Kentucky Lake is a Tennessee Valley Authority reservoir on the Tennessee River, created in 1944 when Kentucky Dam closed. At about 160,000 acres it is the largest man-made lake by surface area in the United States east of the Mississippi River. Roughly a third of it lies in Kentucky and two thirds in Tennessee, where it borders nine counties and takes in the Duck, Beech and Big Sandy river embayments. A navigation canal links it to Lake Barkley, and the land between the two forms the Land Between the Lakes National Recreation Area.",
+    "Crappie are the headline fish. The Tennessee National Wildlife Refuge calls its early spring crappie fishing some of the best in the nation, and Kentucky's fisheries agency says crappie over 12 inches are not uncommon in late winter. The lake also holds largemouth, smallmouth and spotted bass, bluegill, redear sunfish, sauger, white bass and three kinds of catfish. It hosts professional bass tournaments, and state records for white bass and yellow perch were set here.",
+    "The lake is full of man-made fish habitat. TWRA places Christmas trees, stake beds and deep-water treetops, with shallow sites marked by PVC pipe and deep sites marked by buoys, and Kentucky's fisheries agency publishes fish attractor locations on a map. Water drops about 5 feet from summer full pool to winter pool. Invasive bighead carp were first reported here in 2002, and silver carp are present too."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "twra",
+    "fws",
+    "kdfwrForecast",
+    "kdfwrWater",
+    "kdfwrFall"
+  ],
+  "howTo": [
+    [
+      "Crappie",
+      "Fish the TWRA brush piles and stake beds. In cold water crappie hold on structure deeper than 10 feet, then slide shallower as it warms, and black crappie push shallow in early March. Vertical jig a minnow on a #1 or #2 hook, or try spider rigging. Orange, red and chartreuse jigs are local favourites."
+    ],
+    [
+      "Largemouth bass",
+      "Work ledges near the overbank, rock banks and channel drops with deep-diving shad crankbaits or a half-ounce jig. In fall, try the shallow pockets and gravel bars of Blockhouse, Rushing, Ginger and Clay bays on the Land Between the Lakes side. After the spawn, a Carolina rig with a worm or lizard around cover works well."
+    ],
+    [
+      "Smallmouth bass",
+      "The eastern, Land Between the Lakes shore holds more smallmouth than the west. Fish the pea gravel banks at the mouths of Pisgah, Duncan and Sugar bays with a hula grub or a 4 to 5 inch tube on a quarter-ounce head, using a pull-and-drop retrieve. Late winter and early spring is the time for a big one."
+    ],
+    [
+      "Sauger",
+      "Sauger are best from December through March, below TVA dams and in the main river channel near the Duck River at low flows. Use a jig and minnow style setup: a larger jig head with a white or chartreuse curly-tail grub, let it settle, then lift it about a foot."
+    ],
+    [
+      "Catfish",
+      "Blue catfish are the most harvested. Fish the main channel when the current is running, at about 15 to 60 feet depending on flow and water temperature, with cut shad, skipjack or chicken liver on a slip sinker rig or three-way rig. Jug fishing over mudflats off the channel is popular too."
+    ]
+  ],
+  "howToSrc": [
+    "twra",
+    "kdfwrFall",
+    "kdfwrForecast"
+  ],
+  "seasons": "Crappie and big bass shine in late winter and early spring, sunfish peak from April through June, and sauger bite best from December through March. Several Tennessee National Wildlife Refuge areas on the lake close from November 15 to March 15.",
+  "seasonsSrc": [
+    "kdfwrForecast",
+    "twra",
+    "fws"
+  ],
+  "sources": {
+    "twra": {
+      "title": "Kentucky Reservoir, Tennessee Wildlife Resources Agency",
+      "url": "https://www.tn.gov/twra/fishing/where-to-fish/west-tennessee-r1/kentucky-reservoir.html"
+    },
+    "wiki": {
+      "title": "Kentucky Lake, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kentucky_Lake"
+    },
+    "kdfwrWater": {
+      "title": "Kentucky Lake waterbody detail, Kentucky Department of Fish and Wildlife Resources",
+      "url": "https://app.fw.ky.gov/fisheries/WaterbodyDetail.aspx?wid=64"
+    },
+    "kdfwrForecast": {
+      "title": "Fishing Forecast, Kentucky Department of Fish and Wildlife Resources",
+      "url": "https://fw.ky.gov/Fish/Pages/Fishing-Forecast.aspx"
+    },
+    "kdfwrFall": {
+      "title": "Fall is a great time for bass fishing on western Kentucky's big lakes, Kentucky Department of Fish and Wildlife Resources",
+      "url": "https://fw.ky.gov/Fish/Pages/Fall-Fishing-Festival--Bass-Fishing-Improving-on-Kentucky-Lake.aspx"
+    },
+    "fws": {
+      "title": "Fishing, Tennessee National Wildlife Refuge, US Fish and Wildlife Service",
+      "url": "https://fws.gov/refuge/tennessee/visit-us/activities/fishing"
+    }
+  }
+}

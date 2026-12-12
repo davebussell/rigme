@@ -1,0 +1,60 @@
+---
+// One hook or lure page. Data: src/data/tackle.js.
+import { existsSync } from 'node:fs';
+import Crumbs from './Crumbs.astro';
+import RigCard from './RigCard.astro';
+import { TACKLE_SOURCES } from '../data/tackle.js';
+import { bySlug } from '../data/rigs/index.js';
+import { speciesName, speciesHref } from '../data/species.js';
+const { item, kind, siblings } = Astro.props;
+const kindLabel = kind === 'hooks' ? 'Hooks' : 'Lures';
+const img = existsSync(`public/img/tackle/${item.slug}.webp`) ? `/img/tackle/${item.slug}.webp` : null;
+const rigs = (item.rigs || []).map((r) => bySlug[r]).filter(Boolean);
+const others = siblings.filter((s) => s.slug !== item.slug);
+---
+<Crumbs items={[['Hooks & lures', '/tackle/'], [kindLabel, `/tackle/${kind}/`], [item.name]]} />
+<div class="wrap two-col tackle-item">
+  <article class="prose">
+    <p class="eyebrow">{kind === 'hooks' ? 'Fishing hook' : item.family}</p>
+    <h1>{item.name}</h1>
+    <p class="lede">{item.short}</p>
+    {img && <figure class="tackle-figure"><img src={img} alt={`Illustration of a ${item.name.toLowerCase()}`} width="960" height="720" decoding="async" /></figure>}
+    <h2>What it is</h2>
+    <p>{item.what}</p>
+    <h2>How to fish it</h2>
+    <ol class="steps">{item.how.map((s) => <li>{s}</li>)}</ol>
+    {item.sizes && (
+      <>
+        <h2>Reading hook sizes</h2>
+        <p>Hook sizes run two ways. From size 32 up to size 1, the bigger the number, the smaller the hook. From 1/0 (one aught) up to 19/0, the bigger the number, the bigger the hook.</p>
+      </>
+    )}
+    <h2>Good for</h2>
+    <ul class="species-list">{item.species.map((s) => <li><a href={speciesHref(s)}>{speciesName(s)}</a></li>)}</ul>
+    {rigs.length > 0 && (
+      <>
+        <h2>Rigs that use it</h2>
+        <div class="grid">{rigs.map((r) => <RigCard rig={r} showDiagram={false} />)}</div>
+      </>
+    )}
+    <h2 id="sources">Sources</h2>
+    <ol class="small">{item.src.map((k) => <li><a href={TACKLE_SOURCES[k].url} rel="noopener" target="_blank">{TACKLE_SOURCES[k].title}</a></li>)}</ol>
+    <p class="small muted">Illustration made for RigMe with Higgsfield. Researched December 2026.</p>
+  </article>
+  <aside class="side">
+    <div class="card">
+      <h3>Try it in the game</h3>
+      <p>Pick your rig and bait, read the fish finder and fish ten real lakes for free.</p>
+      <a class="btn" href="/play/">Play the fishing game</a>
+    </div>
+    <div class="card">
+      <h3>Tie it on</h3>
+      <p>The Palomar and improved clinch tie on most hooks and lures. A loop knot gives lures more action.</p>
+      <a href="/knots/" class="small">Essential knots →</a>
+    </div>
+    <div class="card">
+      <h3>More {kindLabel.toLowerCase()}</h3>
+      <ul style="padding-left:1.1rem;margin:0">{others.map((o) => <li><a href={`/tackle/${kind}/${o.slug}/`}>{o.name}</a></li>)}</ul>
+    </div>
+  </aside>
+</div>

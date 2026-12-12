@@ -1,0 +1,143 @@
+{
+  "slug": "lake-travis",
+  "name": "Lake Travis",
+  "region": "Texas",
+  "country": "United States",
+  "regions": [],
+  "lat": 30.392,
+  "lon": -97.907,
+  "blurb": "A deep, clear Hill Country reservoir near Austin known for largemouth and Guadalupe bass, a spring white bass run and catfish.",
+  "facts": [
+    [
+      "Surface area",
+      "18,622 acres (75 km²)",
+      "tpwd"
+    ],
+    [
+      "Maximum depth",
+      "190 ft (58 m)",
+      "tpwd"
+    ],
+    [
+      "Length",
+      "About 65 mi (105 km) up the Colorado River",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "270 mi (434 km)",
+      "wiki"
+    ],
+    [
+      "Impounded",
+      "1942, behind Mansfield Dam, run by the Lower Colorado River Authority",
+      "wiki"
+    ],
+    [
+      "Water level",
+      "Typically swings 10 to 20 ft (3 to 6 m)",
+      "tpwd"
+    ],
+    [
+      "Location",
+      "Colorado River, northwest of Austin, in Travis and Burnet counties",
+      "tpwd"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Guadalupe bass",
+      "slug": null
+    },
+    {
+      "name": "White bass",
+      "slug": null
+    },
+    {
+      "name": "Striped bass",
+      "slug": null
+    },
+    {
+      "name": "Blue catfish",
+      "slug": null
+    },
+    {
+      "name": "Channel catfish",
+      "slug": "channel-catfish"
+    },
+    {
+      "name": "Flathead catfish",
+      "slug": null
+    },
+    {
+      "name": "Bluegill",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Redbreast sunfish",
+      "slug": "sunfish"
+    },
+    {
+      "name": "White and black crappie",
+      "slug": "crappie"
+    }
+  ],
+  "speciesSrc": [
+    "tpwd",
+    "tpwdSurvey",
+    "wiki"
+  ],
+  "about": [
+    "Lake Travis is a highland reservoir on the Colorado River, formed in 1942 by Mansfield Dam on the western edge of Austin. Its main job is flood control, which is why its level swings so much: 10 to 20 feet in a normal stretch, and close to 100 feet between the record high and record low. The lower lake is a basin of rocky banks, steep cliffs and clear water, while the upper end gets more stained and starts to look like a flatland lake.",
+    "Texas Parks and Wildlife rates largemouth and Guadalupe bass, catfish, white bass and sunfish as good here, striped bass as fair and crappie as poor. Largemouth are plentiful but tend to run small, and Guadalupe bass of 12 to 15 inches are available. Striped bass are now a small fishery in the far lower lake, since stocking ended after 2017. Blue, channel and flathead catfish live throughout the reservoir.",
+    "The lake has no significant aquatic vegetation, so fish relate to rock. Marinas, floating docks, rockpiles, ledges and steep drop-offs in the lower lake hold game fish, and many big creeks hold fish all year. When the water is high, flooded land plants along the banks become key bass cover. Zebra mussels arrived in 2017, so clean, drain and dry your boat before moving to another lake."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "tpwd",
+    "tpwdSurvey"
+  ],
+  "howTo": [
+    [
+      "Largemouth and Guadalupe bass",
+      "Spring and fall are best; June through August is tough. Bass often suspend off points and drop-offs, so try suspending jerkbaits, double willowleaf spinnerbaits and topwater walking baits. In spring, work a jerkbait along the shoreline for big females. In fall, throw a big topwater on windy main-lake points. A minnow under a slip bobber works in the same spots."
+    ],
+    [
+      "White bass",
+      "From late February or early March into May, white bass run up the major creek arms, the Pedernales River and the upper Colorado River arm to spawn. Small spinners, jigs and little crankbaits all work, and a split shot with a small jig is an easy shore setup."
+    ],
+    [
+      "Striped bass",
+      "Look in the lower lake, from the dam to the mouth of Sandy Creek. In April and May they school on shad and hit topwater baits. In summer, downrigger trolling with bucktail jigs over submerged humps and deep points is the go-to, and in winter anglers fish at night around lighted docks."
+    ],
+    [
+      "Catfish",
+      "Blue and channel catfish take stinkbait or cut bait fished on the bottom with a slip sinker rig. Big flatheads want live bait. All three are spread throughout the reservoir."
+    ]
+  ],
+  "howToSrc": [
+    "tpwd"
+  ],
+  "seasons": "Bass fishing is best in spring and fall and slow from June through August. White bass run upriver from late February or early March into May, and winter is the time for night fishing for striped bass around lighted docks in the lower lake.",
+  "seasonsSrc": [
+    "tpwd"
+  ],
+  "sources": {
+    "tpwd": {
+      "title": "Lake Travis, Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/travis"
+    },
+    "tpwdSurvey": {
+      "title": "Lake Travis 2022 Survey Report, Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/publications/pwdpubs/lake_survey/pwd_rp_t3200_1387/index.phtml"
+    },
+    "wiki": {
+      "title": "Lake Travis, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Travis"
+    }
+  }
+}

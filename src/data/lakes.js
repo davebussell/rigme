@@ -1,4 +1,4 @@
-// The ten lakes in the RigMe fishing game, and the guide pages at /lakes/<slug>/.
+// The ten lakes in the RigMe fishing game (more guide-only lakes live in guideLakes.js), and the guide pages at /lakes/<slug>/.
 // Every published number or claim carries a source key from SOURCES below.
 // Shorelines, islands, launches and place names come from OpenStreetMap.
 // Depth maps in the game are modelled, not surveyed; they are not charts.
