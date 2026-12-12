@@ -1,0 +1,165 @@
+{
+  "slug": "lake-michigan",
+  "name": "Lake Michigan",
+  "region": "Michigan, Wisconsin, Illinois and Indiana",
+  "country": "United States",
+  "regions": [],
+  "lat": 44.0,
+  "lon": -87.0,
+  "blurb": "A huge, deep Great Lake stocked with chinook and coho salmon, steelhead and brown trout, plus lake trout, yellow perch and smallmouth bass.",
+  "facts": [
+    [
+      "Surface area",
+      "22,300 sq mi (57,757 km²)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "923 ft (281 m)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "279 ft (85 m)",
+      "wiki"
+    ],
+    [
+      "Length",
+      "307 mi (494 km)",
+      "wiki"
+    ],
+    [
+      "Maximum width",
+      "118 mi (190 km)",
+      "wiki"
+    ],
+    [
+      "Volume",
+      "1,183 cu mi (4,930 km³)",
+      "wiki"
+    ],
+    [
+      "Bordering states",
+      "Wisconsin, Illinois, Indiana and Michigan",
+      "wiki"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Chinook (king) salmon",
+      "slug": null
+    },
+    {
+      "name": "Coho salmon",
+      "slug": null
+    },
+    {
+      "name": "Lake trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Brown trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Steelhead (rainbow trout)",
+      "slug": "steelhead"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Lake whitefish",
+      "slug": null
+    },
+    {
+      "name": "Cisco",
+      "slug": null
+    },
+    {
+      "name": "Freshwater drum",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "wiki",
+    "miroad",
+    "indnr",
+    "mibfw"
+  ],
+  "about": [
+    "Lake Michigan is bordered by Wisconsin, Illinois, Indiana and Michigan. It reaches 923 ft (281 m) at its deepest and averages 279 ft (85 m). The lake was originally home to lake whitefish, lake trout, yellow perch, walleye, largemouth and smallmouth bass, bowfin and some catfish. Sea lampreys, overharvest and changes to the Welland Canal cut native lake trout numbers, which let alewives boom. Salmon and trout were then brought in as predators.",
+    "Today the lake is stocked every year with steelhead, brown trout, and coho and chinook salmon, and some now reproduce naturally in tributaries. That stocking grew into a charter fishing industry in the late 1960s. In Wisconsin, Lake Michigan is the most frequently visited fishing water in the state, with millions of fish stocked each year. Major sport catches include salmon, whitefish, smelt, lake trout and walleye, while lake whitefish is the main commercial species."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "widnr"
+  ],
+  "howTo": [
+    [
+      "Coho salmon",
+      "In Indiana waters, coho make up close to 90% of the boat catch from March to mid-May, mostly within about two miles of shore. Troll body baits, small spoons, or dodgers and flies. Shore anglers do best from March through April, casting lures or suspending nightcrawlers, spawn or shrimp 4 to 6 ft under a float."
+    ],
+    [
+      "Chinook salmon and lake trout",
+      "As near-shore water warms in summer, trout and salmon move offshore. Indiana boat anglers usually fish 70 to 200 ft deep and 6 to 20 miles out, using downrigger trolling to reach the right temperature. In Michigan, ports such as Frankfort and Arcadia/Onekama are listed for chinook in summer and fall."
+    ],
+    [
+      "Yellow perch",
+      "In Indiana waters, the best perch catches come from May through September in water under 40 ft. A hi-lo rig baited with minnows, crayfish tails or frozen shrimp works well. Michigan lists yellow perch at Muskegon and Grand Haven in spring and summer, and at Saugatuck and South Haven in summer and fall."
+    ],
+    [
+      "Steelhead",
+      "Skamania summer steelhead run Indiana streams from mid-July to mid-October and again January through March. Winter-run steelhead run from mid-November to mid-March. Spawn bags, nightcrawlers and small spoons are proven baits, and a slip bobber or split shot rig suits stream drifts."
+    ],
+    [
+      "Smallmouth bass",
+      "Look on reefs and shoals and in sheltered spots like the land side of breakwaters and marina basins. In Indiana, fish crawlers or minnows, and smallmouth are especially catchable after dark. Michigan lists Waugoshance Point and the East and West arms of Grand Traverse Bay for smallmouth."
+    ]
+  ],
+  "howToSrc": [
+    "indnr",
+    "miroad",
+    "mibfw"
+  ],
+  "seasons": "In winter (January to March), Michigan's roadmap lists walleye, yellow perch and lake whitefish in the Bays de Noc, and cisco, lake trout, steelhead and perch in Grand Traverse Bay. In Indiana, winter fishing is mostly limited to streams and warmwater discharges along the shore.",
+  "seasonsSrc": [
+    "miroad",
+    "indnr"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Michigan, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Michigan"
+    },
+    "miroad": {
+      "title": "Lake Michigan Roadmap to Fishing, Michigan Department of Natural Resources",
+      "url": "https://www.michigan.gov/documents/dnr/2018LakeMichigan-FishingRoadmap-FINAL-web_618822_7.pdf"
+    },
+    "indnr": {
+      "title": "Lake Michigan Fishing, Indiana Department of Natural Resources",
+      "url": "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/"
+    },
+    "mibfw": {
+      "title": "Better Fishing Waters, Michigan Department of Natural Resources",
+      "url": "https://www.michigan.gov/dnr/things-to-do/fishing/where/better-fishing-waters"
+    },
+    "widnr": {
+      "title": "Lake Michigan, Fishing Wisconsin, Wisconsin DNR",
+      "url": "https://dnr.wisconsin.gov/topic/Fishing/LakeMichigan"
+    }
+  }
+}

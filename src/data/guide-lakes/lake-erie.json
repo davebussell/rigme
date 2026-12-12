@@ -1,0 +1,157 @@
+{
+  "slug": "lake-erie",
+  "name": "Lake Erie",
+  "region": "Ontario, Ohio, Michigan, Pennsylvania and New York",
+  "country": "Canada and the United States",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 42.2,
+  "lon": -81.2,
+  "blurb": "The shallowest and most productive Great Lake, famous for walleye and yellow perch, with strong smallmouth bass and steelhead fishing too.",
+  "facts": [
+    [
+      "Surface area",
+      "25,667 km² (9,910 sq mi)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "64 m (210 ft)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "19 m (62 ft)",
+      "wiki"
+    ],
+    [
+      "Length",
+      "388 km (241 mi)",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "1,286 km (799 mi), plus 116 km (72 mi) of islands",
+      "wiki"
+    ],
+    [
+      "Main commercial catch",
+      "Walleye and yellow perch",
+      "fmz19"
+    ],
+    [
+      "Ontario zone",
+      "Fisheries Management Zone 19 (Canadian waters)",
+      "fmz19"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Steelhead (rainbow trout)",
+      "slug": "steelhead"
+    },
+    {
+      "name": "Lake trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Brown trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "White bass",
+      "slug": null
+    },
+    {
+      "name": "Lake whitefish",
+      "slug": null
+    },
+    {
+      "name": "Chinook (king) salmon",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "wiki",
+    "fmz19",
+    "ohio",
+    "osw"
+  ],
+  "about": [
+    "Lake Erie is shared by Ontario and four US states: Michigan, Ohio, Pennsylvania and New York. Ontario's fisheries ministry calls it the shallowest and most productive Great Lake. It is only 64 m (210 ft) deep at its deepest and averages about 19 m (62 ft). The western basin is the shallowest part and is rich in nutrients and fish. The lake holds an estimated half of all the fish in the Great Lakes and supports one of the world's largest freshwater commercial fisheries.",
+    "Walleye and yellow perch dominate the commercial catch and are also key sport fish, along with rainbow trout and bass. Walleye have a comeback story here. The blue walleye, once more than half the commercial catch, was lost to overfishing and pollution, but walleye catches rose from 112,000 in 1975 to 4.1 million in 1985. Rainbow and brown trout are stocked for anglers, and non-native fish such as rainbow smelt, alewife and white perch are now established."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "fmz19"
+  ],
+  "howTo": [
+    [
+      "Walleye",
+      "In spring, drift and vertically jig 3/8 to 1 oz hair jigs or blade baits near the western basin reef complex. In summer, troll crankbaits or a bottom bouncer and harness once the water reaches 60°F, often in 45 to 75 ft of water between West Sister and Kelleys islands. Bigger fish move east toward Cleveland as the lake warms."
+    ],
+    [
+      "Yellow perch",
+      "Use a hi-lo rig or perch spreader baited with minnows, fished near the bottom. In Ohio waters, look off Catawba, Marblehead and the Bass and Kelleys islands in the western basin, or offshore from Huron to Conneaut in the central basin. In late summer perch can suspend off bottom before the thermocline breaks down."
+    ],
+    [
+      "Smallmouth bass",
+      "Spring is the peak. In New York waters, fish move from creeks to harbours to open-lake reefs from April to June, then hold on rocky structure in 15 to 20 ft. In summer the bite is usually best in 20 to 40 ft. A tube on a 1/4 to 1/2 oz jig head and a drop shot rig are local favourites."
+    ],
+    [
+      "Steelhead",
+      "In summer, troll spoons or crankbaits offshore in the central basin with divers or downriggers. From November to May, fish off piers and breakwalls from Avon eastward, or in Ohio tributaries such as the Vermilion, Rocky, Chagrin and Grand rivers, with spawn sacs, maggot-tipped jigs, spoons or spinners."
+    ]
+  ],
+  "howToSrc": [
+    "ohio",
+    "nydecbass"
+  ],
+  "seasons": "Ice fishing depends on the year. In Ohio waters, walleye anglers start near Catawba Island and later fish the reefs west of the Bass Islands with minnow-tipped jigs, while perch anglers jig near the bottom around Catawba, the Bass Islands, Sandusky Bay and the harbours.",
+  "seasonsSrc": [
+    "ohio"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Erie, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+    },
+    "fmz19": {
+      "title": "Fisheries Management Zone 19 (FMZ 19), Government of Ontario",
+      "url": "https://www.ontario.ca/page/fisheries-management-zone-19-fmz-19"
+    },
+    "ohio": {
+      "title": "Lake Erie Fishing Guide (Publication 5276), Ohio Department of Natural Resources, Division of Wildlife",
+      "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/fishing/Pub5276_LakeErieFishingGuide_Web.pdf"
+    },
+    "nydecbass": {
+      "title": "Smallmouth Bass Fishing On Lake Erie, New York State Department of Environmental Conservation",
+      "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/lake-erie-smallmouth-bass-fishing"
+    },
+    "osw": {
+      "title": "Fishing, Ontario's Southwest Tourism",
+      "url": "https://ontariossouthwest.com/on-the-water/fishing"
+    }
+  }
+}

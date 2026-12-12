@@ -7,18 +7,25 @@ import { SPECIES } from '../../game/data/species.js';
 import maps from '../../data/lakeMaps.json';
 import { regions } from '../../data/regions.js';
 import { listings } from '../../data/directory.js';
+import { guideLakes } from '../../data/guideLakes.js';
+import GuideLake from '../../components/GuideLake.astro';
 
 export function getStaticPaths() {
-  return lakes.map((l) => ({ params: { slug: l.slug }, props: { l } }));
+  return [
+    ...lakes.map((l) => ({ params: { slug: l.slug }, props: { l, guide: false } })),
+    ...guideLakes.map((l) => ({ params: { slug: l.slug }, props: { l, guide: true } })),
+  ];
 }
-const { l } = Astro.props;
-const m = maps[l.slug];
+const { l, guide } = Astro.props;
+const m = guide ? null : maps[l.slug];
 const regs = (l.regions || []).map((r) => regions.find((x) => x.slug === r)).filter(Boolean);
 const lakeGuides = listings.filter((g) => g.water.includes(l.name));
-const used = [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, ...(l.ice ? [] : []), 'osm'])];
+const used = guide ? [] : [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, 'osm'])];
 const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
 const title = `${l.name} Fishing Guide: Facts, Species and How to Fish It`;
-const description = `${l.blurb} Sourced facts, the fish, how to fish ${l.name} by species, real launches, and a free game to practise on the lake.`;
+const description = guide
+  ? `${l.blurb} Sourced facts, the fish and how to fish ${l.name} by species, with sources.`
+  : `${l.blurb} Sourced facts, the fish, how to fish ${l.name} by species, real launches, and a free game to practise on the lake.`;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'LakeBodyOfWater', name: l.name, geo: { '@type': 'GeoCoordinates', latitude: l.lat, longitude: l.lon }, url: `https://rigme.com/lakes/${l.slug}/` },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -28,6 +35,7 @@ const jsonLd = [
 ];
 ---
 <Base title={title} description={description} current="lakes" jsonLd={jsonLd}>
+  {guide ? <GuideLake l={l} /> : <>
   <Crumbs items={[['Lakes', '/lakes/'], [l.name]]} />
   <div class="wrap page-title">
     <h1>{l.name}</h1>
@@ -92,4 +100,5 @@ const jsonLd = [
       </div>
     </aside>
   </div>
+  </>}
 </Base>

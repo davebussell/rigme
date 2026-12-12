@@ -1,0 +1,186 @@
+{
+  "slug": "lake-huron",
+  "name": "Lake Huron",
+  "region": "Ontario and Michigan, including Georgian Bay and the North Channel",
+  "country": "Canada and the United States",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 44.8,
+  "lon": -82.4,
+  "blurb": "The second-largest Great Lake by area, with Saginaw Bay walleye, Georgian Bay smallmouth and pike, and chinook salmon and rainbow trout offshore.",
+  "facts": [
+    [
+      "Surface area",
+      "59,570 km² (23,000 sq mi)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "229 m (750 ft)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "59 m (195 ft)",
+      "wiki"
+    ],
+    [
+      "Length",
+      "332 km (206 mi)",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "2,980 km (1,850 mi), plus 3,190 km (1,980 mi) around islands",
+      "wiki"
+    ],
+    [
+      "Ontario zones",
+      "FMZ 13 (main basin) and FMZ 14 (Georgian Bay and North Channel)",
+      "fmz13"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Chinook (king) salmon",
+      "slug": null
+    },
+    {
+      "name": "Coho salmon",
+      "slug": null
+    },
+    {
+      "name": "Rainbow trout and steelhead",
+      "slug": "steelhead"
+    },
+    {
+      "name": "Lake trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Lake whitefish",
+      "slug": null
+    },
+    {
+      "name": "Atlantic salmon",
+      "slug": null
+    },
+    {
+      "name": "Channel catfish",
+      "slug": "channel-catfish"
+    }
+  ],
+  "speciesSrc": [
+    "fmz13",
+    "fmz14",
+    "hroad",
+    "destont"
+  ],
+  "about": [
+    "Lake Huron is shared by Ontario and Michigan and is the second-largest Great Lake by area. Its northern region takes in Georgian Bay and the North Channel, with Manitoulin Island separating Georgian Bay from the main basin. Saginaw Bay sits in the southwest corner on the Michigan side. Ontario manages its waters as two zones: FMZ 13 for the main basin, which has one of the province's most popular sport fisheries for chinook salmon and rainbow trout, and FMZ 14 for Georgian Bay and the North Channel.",
+    "The lake's food web has changed a lot. Lake trout, the original top predator, were nearly wiped out by 1950, and Pacific salmon stocked since the 1960s have been less abundant since a major food web change in 2003, with chinook catches greatly reduced. Native walleye have bounced back, helped in part by the near disappearance of alewife, and Saginaw Bay walleye reached recovery targets in 2009. Walleye is now the most harvested species in Michigan's Great Lakes waters, followed by yellow perch.",
+    "Georgian Bay has its own character. Ontario lists near-shore fisheries for walleye, bass, northern pike, muskellunge and yellow perch, and offshore fisheries for chinook salmon, rainbow trout and lake trout. Destination Ontario points anglers to trophy northern pike and smallmouth bass around its thousands of rocky islands. The local State of the Bay report says smallmouth bass in eastern Georgian Bay appear healthy and lake trout indicators are improving, while walleye have declined over the long term."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "fmz13",
+    "fmz14",
+    "midnr",
+    "sotb",
+    "destont"
+  ],
+  "howTo": [
+    [
+      "Walleye",
+      "On Saginaw Bay, fish hold near river mouths for a few weeks after spawning, sit around 12 ft by Memorial Day and about 24 ft by June and early July. Larger fish leave for deeper, colder water when it gets very hot. A bottom bouncer and harness with nightcrawlers is the most common bait, and crankbait trolling behind planer boards also works."
+    ],
+    [
+      "Chinook salmon and rainbow trout",
+      "Ontario's main basin is one of the province's most popular sport fisheries for both. Destination Ontario notes the fishing is good all summer but the salmon really start biting in the fall. Downrigger trolling with spoons is the usual way to reach these open-water fish."
+    ],
+    [
+      "Smallmouth bass",
+      "In Georgian Bay, target the rocky islands, where Destination Ontario points anglers to trophy smallmouth. On the Michigan side, Lower Saginaw Bay is listed for smallmouth in summer. A tube, drop shot or Ned rig fished along rock and drop-offs suits these fish."
+    ],
+    [
+      "Yellow perch",
+      "Michigan lists Lower Saginaw Bay for perch in winter, summer and fall, and Port Austin in winter. Use a hi-lo rig or slip bobber with minnows near bottom in open water, and ice jigging with small jigs tipped with minnows in winter."
+    ],
+    [
+      "Lake trout",
+      "Lake trout are part of Georgian Bay's offshore recreational fishery and are improving there. Fish spoons slowly near bottom over deep structure with downrigger trolling, or jig vertically once you find fish."
+    ]
+  ],
+  "howToSrc": [
+    "gogreat",
+    "fmz13",
+    "fmz14",
+    "destont",
+    "hroad",
+    "sotb"
+  ],
+  "seasons": "Michigan's Lake Huron roadmap lists walleye and yellow perch in Lower Saginaw Bay in winter, and brown trout, burbot, northern pike and walleye at Tawas. On the Ontario side, fishing is good all summer and the salmon bite picks up in the fall.",
+  "seasonsSrc": [
+    "hroad",
+    "destont"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Huron, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Huron"
+    },
+    "fmz13": {
+      "title": "Fisheries Management Zone 13 (FMZ 13), Government of Ontario",
+      "url": "https://www.ontario.ca/page/fisheries-management-zone-13-fmz-13"
+    },
+    "fmz14": {
+      "title": "Fisheries Management Zone 14 (FMZ 14), Government of Ontario",
+      "url": "https://www.ontario.ca/page/fisheries-management-zone-14-fmz-14"
+    },
+    "hroad": {
+      "title": "Lake Huron Roadmap to Fishing, Michigan Department of Natural Resources",
+      "url": "https://www.michigan.gov/documents/dnr/Roadmap_to_fish_Lake_Huron_-_2019_653092_7.pdf"
+    },
+    "midnr": {
+      "title": "Showcasing the DNR: Lake Huron walleye, Michigan Department of Natural Resources",
+      "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/06/04/showcasing-the-dnr-lake-huron-walleye"
+    },
+    "gogreat": {
+      "title": "Pro Tips for Saginaw Bay Walleye Fishing, Go Great Lakes Bay",
+      "url": "https://gogreat.com/blog/pro-tips-for-saginaw-bay-walleye-fishing"
+    },
+    "destont": {
+      "title": "14 top fishing destinations in Ontario, Destination Ontario",
+      "url": "https://destinationontario.com/en-ca/articles/top-fishing-destinations-ontario"
+    },
+    "sotb": {
+      "title": "Fish Communities, State of the Bay (Georgian Bay Mnidoo Gamii Biosphere)",
+      "url": "https://stateofthebay.ca/2023-state-of-the-bay-report/fish-communities/"
+    }
+  }
+}

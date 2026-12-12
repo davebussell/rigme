@@ -215,3 +215,15 @@ tr:last-child td { border-bottom: none; }
 .lake-card h3 { margin-bottom: 0.1rem; }
 .hero .hero-lakes { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-top: 1.1rem; font-size: 0.95rem; }
 .hero .hero-lakes a { color: #fff; opacity: 0.9; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Knot illustrations */
+.knot-figure { margin: 0.75rem 0 1rem; border-radius: 10px; overflow: hidden; background: #f4f1e8; }
+.knot-figure img { display: block; width: 100%; height: auto; }
+
+/* Hooks and lures */
+.tackle-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; margin-bottom: 0.75rem; background: #f4f1e8; }
+.tackle-figure { margin: 1rem 0 1.5rem; border-radius: 10px; overflow: hidden; background: #f4f1e8; }
+.tackle-figure img { display: block; width: 100%; height: auto; }
+.tackle-item .lede { font-size: 1.15rem; color: var(--ink-2); }
+.eyebrow { color: var(--lake-2); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.78rem; margin: 0 0 0.35rem; }
+.species-list { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; padding-left: 1.1rem; }

@@ -4,12 +4,14 @@ import Crumbs from '../../components/Crumbs.astro';
 import LakeChart from '../../components/LakeChart.astro';
 import { lakes } from '../../data/lakes.js';
 import { SPECIES } from '../../game/data/species.js';
+import { guideLakes } from '../../data/guideLakes.js';
+const byCountry = [['Shared by Canada and the US', 'Canada and the United States'], ['Canada', 'Canada'], ['United States', 'United States']].map(([h, c]) => [h, guideLakes.filter((l) => l.country === c)]).filter(([, ls]) => ls.length);
 ---
-<Base title="Lake Fishing Guides: 10 Real Lakes You Can Fish Free" description="Fishing guides for Lake Simcoe, Lake of the Woods, Lac Saint-Jean, Okanagan, Lake St. Clair, Mille Lacs, Champlain, Lake Fork, Okeechobee and Tahoe, with sourced facts and a free game to practise on each lake." current="lakes">
+<Base title="Lake Fishing Guides: 22 Lakes, 10 You Can Fish Free" description="Sourced fishing guides for 22 lakes in Canada and the US, from Lake Simcoe and Rice Lake to Lake Erie and Kentucky Lake. Ten of them are in the free RigMe fishing game." current="lakes">
   <Crumbs items={[['Lakes']]} />
   <div class="wrap page-title">
-    <h1>Ten lakes to learn on</h1>
-    <p>Each guide has the lake's sourced facts, what lives there and how to fish it. Then practise it in the free RigMe fishing game, on a chart rebuilt from the real shoreline.</p>
+    <h1>Lake fishing guides</h1>
+    <p>Ten lakes are in the free RigMe fishing game, and twelve more have guides below. Each guide has the lake's sourced facts, what lives there and how to fish it. Then practise it in the free RigMe fishing game, on a chart rebuilt from the real shoreline.</p>
     <a class="btn" href="/play/">Play the fishing game</a>
   </div>
   <div class="wrap lake-grid" style="padding-bottom:3rem">
@@ -23,4 +25,21 @@ import { SPECIES } from '../../game/data/species.js';
       </a>
     ))}
   </div>
+  <section class="wrap" style="padding-bottom:3rem">
+    <div class="section-head"><h2>More lake guides</h2><p class="muted">Popular lakes that aren't in the game yet. Same sourced facts, species and how-to, plus the nearest game lake to practise on.</p></div>
+    {byCountry.map(([c, ls]) => (
+      <>
+        <h3>{c}</h3>
+        <div class="grid">
+          {ls.map((l) => (
+            <a class="card" href={`/lakes/${l.slug}/`}>
+              <h3>{l.name}</h3>
+              <p class="small muted">{l.region}</p>
+              <p>{l.blurb}</p>
+            </a>
+          ))}
+        </div>
+      </>
+    ))}
+  </section>
 </Base>

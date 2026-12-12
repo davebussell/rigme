@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TackleItem from '../../../components/TackleItem.astro';
+import { hooks } from '../../../data/tackle.js';
+export function getStaticPaths() {
+  return hooks.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+const { item } = Astro.props;
+const title = `${item.name}: What It Is and How to Fish It`;
+const description = `${item.short} What a ${item.name.toLowerCase()} is, how to fish it, which fish it catches and which rigs use it, with sources.`;
+---
+<Base title={title} description={description} current="tackle">
+  <TackleItem item={item} kind="hooks" siblings={hooks} />
+</Base>

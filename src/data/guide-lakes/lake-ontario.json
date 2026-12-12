@@ -1,0 +1,171 @@
+{
+  "slug": "lake-ontario",
+  "name": "Lake Ontario",
+  "region": "Ontario and New York",
+  "country": "Canada and the United States",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 43.7,
+  "lon": -77.9,
+  "blurb": "A deep, cold Great Lake known for trolling chinook salmon, brown trout and steelhead, with walleye in the Bay of Quinte and smallmouth bass in the east.",
+  "facts": [
+    [
+      "Surface area",
+      "19,011 km² (7,340 sq mi)",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "244 m (802 ft), in the Rochester Basin",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "86 m (283 ft)",
+      "wiki"
+    ],
+    [
+      "Length",
+      "311 km (193 mi)",
+      "wiki"
+    ],
+    [
+      "Ontario recreational fishery",
+      "Worth more than $100 million a year to Ontario's economy",
+      "fmz20"
+    ],
+    [
+      "Ontario zone",
+      "Fisheries Management Zone 20 (Canadian waters, St. Lawrence and Lower Niagara rivers)",
+      "fmz20"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Chinook (king) salmon",
+      "slug": null
+    },
+    {
+      "name": "Coho salmon",
+      "slug": null
+    },
+    {
+      "name": "Brown trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Lake trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Steelhead (rainbow trout)",
+      "slug": "steelhead"
+    },
+    {
+      "name": "Atlantic salmon",
+      "slug": null
+    },
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Lake whitefish",
+      "slug": null
+    },
+    {
+      "name": "Sunfish",
+      "slug": "sunfish"
+    }
+  ],
+  "speciesSrc": [
+    "fmz20",
+    "nydectroll",
+    "nydecgl"
+  ],
+  "about": [
+    "Lake Ontario is shared by Ontario and New York. It is a deep lake, reaching 244 m (802 ft) in the Rochester Basin, with an average depth of 86 m (283 ft). That cold, deep water supports a salmon and trout fishery, while warmer and shallower water holds bass, northern pike, walleye, yellow perch and muskellunge. On the Canadian side, the recreational fishery is worth more than $100 million a year, and a commercial fishery harvests sunfish, yellow perch and lake whitefish.",
+    "The lake's fishery has been hurt over the years by overfishing, pollution and invasive species, and its native salmon died out. Ontario now has a stocking plan for its Canadian waters. Some areas stand out. The shallow, protected Bay of Quinte is well known for walleye and bass and is a major spawning area for Lake Ontario walleye. On the New York side, eastern Lake Ontario and the Niagara and St. Lawrence rivers are known as great smallmouth bass waters, and the Niagara Bar is very productive from spring through fall."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "fmz20",
+    "ood",
+    "nydecgl"
+  ],
+  "howTo": [
+    [
+      "Chinook salmon",
+      "Lake fishing is productive from April to September, starting at the western end and moving east through summer, with the Niagara Bar strong in May. Summer fish can be 100 ft or more down over 500 ft of water, so downrigger trolling with spoons or a flasher and fly is the standard. Aim for water around 50 to 55°F."
+    ],
+    [
+      "Brown trout",
+      "In early spring, browns move inshore to warm water near shore and tributary mouths. Troll stickbaits on planer boards in water under 15 ft. In summer, fish 60 to 100 ft down with downriggers, divers or wire, where the thermocline meets the bottom. Sodus Bay and Oswego Harbor are named spots on the New York side."
+    ],
+    [
+      "Steelhead",
+      "Steelhead usually sit above the thermocline, often 20 to 40 ft down over 300 to 500 ft of water. Troll small spoons, often red or orange, around thermal bars. From mid-May to mid-June, work the warm shoreline side of the thermal bar where warm inshore water meets cold offshore water."
+    ],
+    [
+      "Walleye",
+      "The Bay of Quinte fall bite runs from mid to late October until ice-up. Crankbait trolling with deep-running minnow baits behind planer boards works around Adolphus Reach, Hay Bay and Picton Bay. In spring, jig plastics or troll spinner rigs near river mouths and flats around Trenton and Belleville."
+    ],
+    [
+      "Smallmouth bass",
+      "Eastern Lake Ontario is the hot zone, with Henderson Harbor well known for smallmouth and Chaumont Bay good for trolling or casting in the shallows. A tube, drop shot or Ned rig on rocky structure suits these fish."
+    ]
+  ],
+  "howToSrc": [
+    "nydecgl",
+    "nydectroll",
+    "ood"
+  ],
+  "seasons": "Ice fishing for yellow perch runs from December through March in protected New York bays such as Sodus Bay, Chaumont Bay and the North and South Sandy Ponds, with trophy walleye in Mud Bay in late winter. The Bay of Quinte open-water walleye bite runs into December until the bay freezes.",
+  "seasonsSrc": [
+    "nydecgl",
+    "ood"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake Ontario, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Ontario"
+    },
+    "fmz20": {
+      "title": "Fisheries Management Zone 20 (FMZ 20), Government of Ontario",
+      "url": "https://www.ontario.ca/page/fisheries-management-zone-20-fmz-20"
+    },
+    "nydectroll": {
+      "title": "Trolling For Lake Ontario Trout And Salmon, New York State Department of Environmental Conservation",
+      "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon"
+    },
+    "nydecgl": {
+      "title": "Great Lakes Fishing Guide, New York State Department of Environmental Conservation",
+      "url": "https://extapps.dec.ny.gov/docs/fish_marine_pdf/glfishing.pdf"
+    },
+    "ood": {
+      "title": "Three Ontario walleye waters, Ontario OUT of DOORS (OFAH)",
+      "url": "https://www.ofah.org/oodonline/travel/three-ontario-walleye-waters/"
+    }
+  }
+}

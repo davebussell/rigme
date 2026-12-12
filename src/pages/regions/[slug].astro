@@ -6,12 +6,14 @@ import { regions } from '../../data/regions.js';
 import { bySlug } from '../../data/rigs/index.js';
 import { listings } from '../../data/directory.js';
 import { lakes } from '../../data/lakes.js';
+import { guideLakes } from '../../data/guideLakes.js';
 
 export function getStaticPaths() {
   return regions.map((r) => ({ params: { slug: r.slug }, props: { r } }));
 }
 const { r } = Astro.props;
 const regionLakes = lakes.filter((l) => l.regions?.includes(r.slug));
+const regionGuideLakes = guideLakes.filter((l) => l.regions?.includes(r.slug));
 const highlights = r.highlights.map((s) => bySlug[s]).filter(Boolean);
 const guides = listings.filter((l) => r.directoryRegions.includes(l.province));
 ---
@@ -45,7 +47,13 @@ const guides = listings.filter((l) => r.directoryRegions.includes(l.province));
           <h3>Practise on a real lake</h3>
           <p>Read the lake guide, then fish it free in the RigMe game:</p>
           <ul style="padding-left:1.1rem;margin:0 0 0.6rem">{regionLakes.map((l) => <li><a href={`/lakes/${l.slug}/`}>{l.name}</a> <span class="small muted">(<a href={`/play/?lake=${l.slug}`}>play it</a>)</span></li>)}</ul>
-          <a href="/lakes/" class="small">All ten lakes →</a>
+          <a href="/lakes/" class="small">All lake guides →</a>
+        </div>
+      )}
+      {regionGuideLakes.length > 0 && (
+        <div class="card">
+          <h3>More lake guides in {r.name}</h3>
+          <ul style="padding-left:1.1rem;margin:0">{regionGuideLakes.map((l) => <li><a href={`/lakes/${l.slug}/`}>{l.name}</a></li>)}</ul>
         </div>
       )}
       {guides.length > 0 && (

@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import TackleCard from '../../../components/TackleCard.astro';
+import { hooks } from '../../../data/tackle.js';
+---
+<Base title="Fishing hook types: what each hook is for" description="Nine common fishing hooks explained with pictures: J, Aberdeen, baitholder, worm, circle, treble, weedless, jig head and barbless. What each is for and how to fish it." current="tackle">
+  <Crumbs items={[['Hooks & lures', '/tackle/'], ['Fishing hooks']]} />
+  <div class="wrap page-title">
+    <h1>Fishing hooks</h1>
+    <p>Nine hooks cover nearly every freshwater rig. Here is what each one is for, how to fish it and which rigs on RigMe use it.</p>
+  </div>
+  <div class="wrap grid tackle-grid" style="padding-bottom:3rem">
+    {hooks.map((i) => <TackleCard item={i} kind="hooks" />)}
+  </div>
+</Base>

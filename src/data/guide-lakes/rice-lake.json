@@ -1,0 +1,166 @@
+{
+  "slug": "rice-lake",
+  "name": "Rice Lake",
+  "region": "Peterborough and Northumberland counties, Ontario",
+  "country": "Canada",
+  "regions": [
+    "ontario"
+  ],
+  "lat": 44.183,
+  "lon": -78.167,
+  "blurb": "A shallow, weedy Trent-Severn lake south of Peterborough, known for walleye, bass, muskie and spring crappie, with a busy winter panfish scene.",
+  "facts": [
+    [
+      "Length",
+      "32 km (20 mi)",
+      "wiki"
+    ],
+    [
+      "Width",
+      "5 km (3.1 mi)",
+      "wiki"
+    ],
+    [
+      "Surface area",
+      "100.2 km² (38.7 sq mi)",
+      "fishn"
+    ],
+    [
+      "Maximum depth",
+      "8.2 m (27 ft)",
+      "wiki"
+    ],
+    [
+      "Elevation",
+      "187 m (614 ft)",
+      "wiki"
+    ],
+    [
+      "Inflow and outflow",
+      "Otonabee River in, Trent River out (Trent-Severn Waterway)",
+      "wiki"
+    ],
+    [
+      "Shore communities",
+      "Bewdley, Gores Landing, Hastings, Bailieboro, Roseneath",
+      "wiki"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Black crappie",
+      "slug": "crappie"
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Bluegill",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Pumpkinseed",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Rock bass",
+      "slug": null
+    },
+    {
+      "name": "Common carp",
+      "slug": null
+    },
+    {
+      "name": "Catfish",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "fishn",
+    "wiki",
+    "outcan",
+    "hamilton"
+  ],
+  "about": [
+    "Rice Lake sits in Peterborough and Northumberland counties in southeastern Ontario, close to Highway 401. It is part of the Trent-Severn Waterway, with the Otonabee River flowing in and the Trent River flowing out. The lake runs about 32 km (20 mi) long and 5 km (3.1 mi) wide, and it is shallow, with a maximum depth of about 8.2 m (27 ft). Around 20 islands dot the lake, including Cow, Grape, Sugar, Foley and Harris islands, and towns such as Bewdley, Gores Landing and Hastings sit on its shores.",
+    "The lake takes its name from the wild rice that once grew here and was harvested by Indigenous people. Most of those rice stands were lost when the Hastings Dam raised the water to its present level as part of the canal system. Prehistoric burial mounds can still be seen at Serpent Mounds Park on the north shore. Even without the old rice beds, Outdoor Canada notes there is still plenty of cover for fish, including weeds and cottage docks.",
+    "The Township of Hamilton calls Rice Lake one of Ontario's largest and most productive inland fisheries, and Destination Ontario says it holds more fish per acre than any other Ontario lake. Anglers come for walleye, muskie, smallmouth and largemouth bass, black crappie and other panfish, and the lake hosts several fishing contests each year. Muskie are found from Bewdley to Hastings and up the Otonabee, Ouse and Indian rivers, as well as down the Trent River."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "fishn",
+    "outcan",
+    "hamilton",
+    "destont"
+  ],
+  "howTo": [
+    [
+      "Black crappie",
+      "Early in the season, crappie gather in shallow, protected bays on the north shore where the water warms first. Small jigs tipped with a tiny split-tail or tube work well, either cast or hung under a slip bobber. In-line spinners also catch them, and some anglers keep at it into the fall."
+    ],
+    [
+      "Largemouth bass",
+      "From opening day through August, look for green weedbeds in 0.9 to 1.8 m (3 to 6 ft) of water, plus island edges and thick matted weeds. White spinnerbaits with gold blades find numbers of fish. For bigger bass, flip a Texas rig or a black-and-blue weedless jig into the heaviest cover."
+    ],
+    [
+      "Walleye",
+      "Walleye hold along weed edges and inside the weeds. Fall is a strong time for big fish, working weedlines in 3 to 3.7 m (10 to 12 ft) of water with bucktail jigs or a jig and minnow. Crankbait trolling along those same weed edges is another good way to cover water."
+    ],
+    [
+      "Smallmouth bass",
+      "Smallmouth are the main bass in Rice Lake. Look for hard bottom near the weeds and open water around the islands. Fall is when the bigger smallies show up. A tube, Ned rig or drop shot fished slowly over hard bottom suits them."
+    ],
+    [
+      "Muskellunge",
+      "Muskie roam the whole lake from Bewdley to Hastings and also use the Otonabee, Ouse and Indian rivers and the Trent River outflow. Cast big spinnerbaits, bucktails or jerkbaits along weed edges, always on a wire leader, and have a quick-strike rig ready if you fish live bait."
+    ]
+  ],
+  "howToSrc": [
+    "outcan",
+    "fishn"
+  ],
+  "seasons": "Ice fishing is popular on Rice Lake, with jumbo perch, crappie and bluegill the common winter catches, and local outfitters offering heated ice huts and gear rentals. Spring is crappie time on the north shore, summer belongs to largemouth, and fall is best for smallmouth and walleye.",
+  "seasonsSrc": [
+    "hamilton",
+    "outcan"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Rice Lake (Ontario), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rice_Lake_(Ontario)"
+    },
+    "fishn": {
+      "title": "What Kind of Fish are in Rice Lake?, Fish'n Canada",
+      "url": "https://fishncanada.com/what-kind-of-fish-are-in-rice-lake/"
+    },
+    "outcan": {
+      "title": "Rice Lake, Outdoor Canada",
+      "url": "https://www.outdoorcanada.ca/?p=4597"
+    },
+    "hamilton": {
+      "title": "Fishing and Hunting, Township of Hamilton",
+      "url": "https://www.hamiltontownship.ca/parks-and-recreation/outdoor-recreation/fishing-and-hunting/"
+    },
+    "destont": {
+      "title": "Best spots for ice fishing in Ontario, Destination Ontario",
+      "url": "https://www.destinationontario.com/en-ca/articles/best-spots-for-ice-fishing-ontario"
+    }
+  }
+}

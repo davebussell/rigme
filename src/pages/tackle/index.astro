@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import TackleCard from '../../components/TackleCard.astro';
+import { hooks, lures } from '../../data/tackle.js';
+const families = [...new Set(lures.map((l) => l.family))];
+---
+<Base title="Fishing Hooks and Lures Explained, With Pictures" description="A plain guide to freshwater fishing hooks and lures: nine hook types and fourteen lures, what each is for, how to fish it and which rigs use it." current="tackle">
+  <Crumbs items={[['Hooks & lures']]} />
+  <div class="wrap page-title">
+    <h1>Hooks and lures</h1>
+    <p>What's in the tackle box and what each piece is for. Every page shows the hook or lure, how to fish it, the fish it suits and the RigMe rigs that use it, with sources.</p>
+    <div class="filter-bar"><a href="#hooks">Hooks</a>{families.map((f) => <a href={`#${f.toLowerCase().replace(/\s+/g, '-')}`}>{f}</a>)}<a href="/knots/">Knots</a></div>
+  </div>
+  <section class="wrap" id="hooks" style="padding-bottom:2rem">
+    <div class="section-head"><h2>Hooks</h2><a href="/tackle/hooks/" class="small">All hooks →</a></div>
+    <div class="grid tackle-grid">{hooks.map((h) => <TackleCard item={h} kind="hooks" />)}</div>
+  </section>
+  {families.map((f) => (
+    <section class="wrap" id={f.toLowerCase().replace(/\s+/g, '-')} style="padding-bottom:2rem">
+      <div class="section-head"><h2>{f}</h2><a href="/tackle/lures/" class="small">All lures →</a></div>
+      <div class="grid tackle-grid">{lures.filter((l) => l.family === f).map((l) => <TackleCard item={l} kind="lures" />)}</div>
+    </section>
+  ))}
+</Base>

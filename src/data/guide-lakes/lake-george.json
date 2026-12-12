@@ -1,0 +1,171 @@
+{
+  "slug": "lake-george",
+  "name": "Lake George",
+  "region": "New York",
+  "country": "United States",
+  "regions": [],
+  "lat": 43.622,
+  "lon": -73.547,
+  "blurb": "A deep, clean Adirondack lake known for wild lake trout, stocked landlocked salmon, strong smallmouth and largemouth bass fishing and perch through the ice.",
+  "facts": [
+    [
+      "Surface area",
+      "45 sq mi (120 km²)",
+      "wiki"
+    ],
+    [
+      "Length",
+      "32.2 mi (51.8 km), 1 to 3 mi (1.6 to 4.8 km) wide",
+      "wiki"
+    ],
+    [
+      "Maximum depth",
+      "196 ft (60 m)",
+      "wiki"
+    ],
+    [
+      "Average depth",
+      "70 ft (21 m)",
+      "wiki"
+    ],
+    [
+      "Islands",
+      "More than 170, most of them state owned",
+      "wiki"
+    ],
+    [
+      "Location",
+      "Warren and Essex counties; drains north through the La Chute River to Lake Champlain",
+      "wiki"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Lake trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Landlocked Atlantic salmon",
+      "slug": null
+    },
+    {
+      "name": "Rainbow trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Brown trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Brook trout",
+      "slug": "trout"
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Chain pickerel",
+      "slug": null
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "Black crappie",
+      "slug": "crappie"
+    },
+    {
+      "name": "Pumpkinseed",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Rock bass",
+      "slug": null
+    },
+    {
+      "name": "Brown bullhead",
+      "slug": null
+    },
+    {
+      "name": "Rainbow smelt",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "decIce",
+    "visitLG",
+    "decPlan"
+  ],
+  "about": [
+    "Lake George runs 32 miles north to south through Warren and Essex counties in upstate New York, and it is only 1 to 3 miles wide. It is deep and cold, averaging 70 feet and reaching close to 200 feet, with the deepest water toward the northern basin. The lake is low in nutrients and very clean, rated for drinking water, and dotted with more than 170 islands. It drains north through the La Chute River into Lake Champlain.",
+    "It is a classic two-story fishery. Lake trout have kept their numbers up through natural reproduction since the mid-1980s, and rainbow smelt were stocked as forage after the native cisco declined in the 1950s. Atlantic salmon have been stocked every year since 1966, and NYSDEC is now testing net-pen rearing against direct stocking to get catch rates up. Yellow perch are a popular target, especially through the ice, and may be key food for the lake trout.",
+    "Bass are a huge draw. In a 2017 survey, 46 percent of angler trips were for black bass, and in 2023 bass anglers caught about one fish per hour, with smallmouth outnumbering largemouth almost two to one. Local hotspots include the bays on the east side of the southern basin, the water around Long Island and The Narrows. Northern pike, chain pickerel, black crappie and brook trout near tributary mouths round things out."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "decPlan",
+    "visitLG",
+    "lgTips"
+  ],
+  "howTo": [
+    [
+      "Lake trout",
+      "Lake trout live in deep, cold water, especially in summer, and the deepest spots are toward the northern basin. Use live bait or lures that look like 2 to 8 inch baitfish. Downrigger trolling with spoons or minnow baits gets you to them in open water, and ice jigging works once the lake freezes."
+    ],
+    [
+      "Landlocked salmon",
+      "Salmon cruise near the surface hunting smelt, so troll light tackle just below the surface with smelt-imitating spoons or minnow baits in the 2 to 8 inch range. Long-line or planer-board trolling keeps lures away from the boat in this clear water."
+    ],
+    [
+      "Smallmouth and largemouth bass",
+      "Look for bass in warmer, shallow water around underwater structure and weeds. Try the east-side bays of the southern basin, around Long Island and The Narrows. A drop shot or Ned rig suits the clear water for smallmouth, and a Texas rig or wacky rig works for largemouth around weeds."
+    ],
+    [
+      "Yellow perch",
+      "Perch move with the seasons, sometimes near shore and sometimes in open water, and in summer they head for deep, open water. They school, so once you catch one, stay put. Small minnows on a split shot rig or small jigs work, and ice jigging for perch is a winter favourite."
+    ]
+  ],
+  "howToSrc": [
+    "lgTips",
+    "visitLG",
+    "decPlan"
+  ],
+  "seasons": "Lake trout and landlocked salmon can be caught all year, and yellow perch draw a crowd once the ice comes in, with NYSDEC listing spots such as Million Dollar Beach, Rogers Park and Mossy Point for ice access. Bass have their own season and catch-and-release rules, so check current NYSDEC regulations before you go.",
+  "seasonsSrc": [
+    "lgTips",
+    "decPlan",
+    "decIce"
+  ],
+  "sources": {
+    "wiki": {
+      "title": "Lake George (New York), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_George_(New_York)"
+    },
+    "decPlan": {
+      "title": "Lake George Fisheries Management Plan 2025 to 2029, New York State Department of Environmental Conservation",
+      "url": "https://dec.ny.gov/sites/default/files/2026-01/lakegeorgefishmngplan.pdf"
+    },
+    "decIce": {
+      "title": "Ice fishing waters, New York State Department of Environmental Conservation",
+      "url": "https://www.dec.ny.gov/outdoor/41765.html"
+    },
+    "lgTips": {
+      "title": "Tips to Catch Lake George Lake Trout and Other Popular Fish Species, LakeGeorge.com",
+      "url": "https://lakegeorge.com/guides/fishing/tips-popular-fish"
+    },
+    "visitLG": {
+      "title": "Fishing hotspots in the Lake George area, Visit Lake George",
+      "url": "https://www.visitlakegeorge.com/blog/post/fishing-hotspots-in-the-lake-george-area"
+    }
+  }
+}

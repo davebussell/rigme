@@ -1,0 +1,183 @@
+{
+  "slug": "lake-winnebago",
+  "name": "Lake Winnebago",
+  "region": "Wisconsin",
+  "country": "United States",
+  "regions": [],
+  "lat": 44.0125,
+  "lon": -88.4175,
+  "blurb": "The largest lake entirely in Wisconsin, a shallow walleye, perch and white bass factory that hosts North America's largest winter sturgeon spearing season.",
+  "facts": [
+    [
+      "Surface area",
+      "131,939 acres (534 km²)",
+      "dnrLake"
+    ],
+    [
+      "Maximum depth",
+      "21 ft (6.4 m)",
+      "dnrLake"
+    ],
+    [
+      "Average depth",
+      "15.5 ft (4.7 m)",
+      "wiki"
+    ],
+    [
+      "Size",
+      "About 30 mi (48 km) long and 10 mi (16 km) wide",
+      "wiki"
+    ],
+    [
+      "Shoreline",
+      "88 mi (142 km)",
+      "wiki"
+    ],
+    [
+      "Counties",
+      "Fond du Lac, Winnebago and Calumet",
+      "dnrLake"
+    ],
+    [
+      "Rivers",
+      "Fed by the Wolf and Fox rivers, drains out through the Fox River",
+      "wiki"
+    ]
+  ],
+  "species": [
+    {
+      "name": "Walleye",
+      "slug": "walleye"
+    },
+    {
+      "name": "Sauger",
+      "slug": null
+    },
+    {
+      "name": "Lake sturgeon",
+      "slug": null
+    },
+    {
+      "name": "Yellow perch",
+      "slug": "perch"
+    },
+    {
+      "name": "White bass",
+      "slug": null
+    },
+    {
+      "name": "Smallmouth bass",
+      "slug": "smallmouth-bass"
+    },
+    {
+      "name": "Largemouth bass",
+      "slug": "largemouth-bass"
+    },
+    {
+      "name": "Northern pike",
+      "slug": "northern-pike"
+    },
+    {
+      "name": "Muskellunge",
+      "slug": null
+    },
+    {
+      "name": "Catfish",
+      "slug": null
+    },
+    {
+      "name": "Black crappie",
+      "slug": "crappie"
+    },
+    {
+      "name": "Bluegill",
+      "slug": "sunfish"
+    },
+    {
+      "name": "Freshwater drum",
+      "slug": null
+    }
+  ],
+  "speciesSrc": [
+    "dnrLake",
+    "dnrWalleye",
+    "wiki",
+    "visitOsh"
+  ],
+  "about": [
+    "Lake Winnebago is the largest lake entirely within Wisconsin, about 30 miles long and 10 miles wide, with Oshkosh, Neenah and Menasha on its shores and Fond du Lac at the south end. For its size it is very shallow, averaging about 15 feet and only 21 feet at the deepest, and the water is murky. The Wolf and Fox rivers feed it and the Fox River carries it out. Wisconsin DNR lists panfish, walleye, sturgeon and catfish as abundant.",
+    "The lake is best known for lake sturgeon. There is no open hook-and-line season for them on Winnebago, only a short spearing season through the ice in February. Wisconsin DNR calls it North America's largest winter spear fishery, with an average harvest of about 1,400 sturgeon a year from the Winnebago system and more than $3 million a year in economic impact. Fond du Lac holds a Sturgeon Spectacular festival each winter.",
+    "Walleye are the other big draw. They spawn in marshes on the Wolf and upper Fox rivers, and the fry drift down into Lake Winnebago each spring. The system hosts more than 40 walleye tournaments a year. Winter is huge here too: as many as 10,000 cars have been reported parked on the ice during the season, as anglers chase walleye, perch, white bass and panfish."
+  ],
+  "aboutSrc": [
+    "wiki",
+    "dnrLake",
+    "dnrYear",
+    "visitOsh",
+    "dnrWalleye",
+    "twIce"
+  ],
+  "howTo": [
+    [
+      "Walleye",
+      "In May and June, troll deep-running crankbaits around the rock reefs on the western shore, or use a bottom bouncer and harness along the east shore break. From mid-July, walleye suspend in the main basin, so troll crankbaits 8 to 12 feet down at 1 to 3 mph with planer boards. Reefs and gravel bars near Oshkosh are classic spots."
+    ],
+    [
+      "Walleye through the ice",
+      "Fish the east shore break, reefs and rock humps. Right after freeze-up the shorelines produce, and later in winter the fish roam the flat main basin, often 2 to 3 miles off the east or west shore. Ice jigging with spoons or jigging raps works well. Move often and use a flasher to find schools."
+    ],
+    [
+      "Yellow perch",
+      "Early in the year, the shorelines and shallow reefs in the southern third of the lake are best. In summer, anchor over a school on the reefs and fish a slip sinker rig or slip bobber with a wax worm or piece of nightcrawler. The edges of weedbeds are reliable, and perch are a winter favourite too."
+    ],
+    [
+      "White bass",
+      "White bass roam the lake in big schools through spring and summer, with June as the peak. Once you find a school, small jigs, spinners and crankbaits all catch fish fast."
+    ],
+    [
+      "Pike, largemouth bass and bluegill",
+      "Fish the shallow bays and boating channels in spring, before boat traffic and weeds get heavy. Spinnerbaits are good for active pike and bass, and a slip bobber with live bait suits bluegill."
+    ]
+  ],
+  "howToSrc": [
+    "twFish",
+    "twIce",
+    "visitOsh",
+    "wiki"
+  ],
+  "seasons": "Ice fishing is a big deal on Winnebago: early ice is good for panfish in the west shore bays, fish move into the main basin as winter goes on, and sturgeon spearing runs in February. Use extreme caution near and out from the mouth of the Fox River at Oshkosh.",
+  "seasonsSrc": [
+    "twIce",
+    "dnrYear"
+  ],
+  "sources": {
+    "dnrLake": {
+      "title": "Lake Winnebago lake detail, Wisconsin Department of Natural Resources",
+      "url": "https://apps.dnr.wi.gov/lakes/lakepages/LakeDetail.aspx?wbic=131100"
+    },
+    "dnrYear": {
+      "title": "A year of fishing in Wisconsin, Wisconsin Department of Natural Resources",
+      "url": "https://dnr.wisconsin.gov/topic/fishing/outreach/yearoffishing.html"
+    },
+    "dnrWalleye": {
+      "title": "Winnebago System Walleye Management Plan 2018, Wisconsin Department of Natural Resources",
+      "url": "https://dnr.Wisconsin.gov/sites/default/files/topic/Fishing/Outreach_WinnebagoWalleyeManagementPlan2018.pdf"
+    },
+    "wiki": {
+      "title": "Lake Winnebago, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lake_Winnebago"
+    },
+    "twFish": {
+      "title": "Best Places to Fish in Wisconsin: Lake Winnebago, Travel Wisconsin",
+      "url": "https://www.travelwisconsin.com/article/fishing/best-places-to-fish-in-wisconsin-lake-winnebago"
+    },
+    "twIce": {
+      "title": "Best Places to Ice Fish in Wisconsin: Lake Winnebago, Travel Wisconsin",
+      "url": "https://travelwisconsin.com/article/ice-fishing/best-places-to-ice-fish-in-wisconsin-lake-winnebago"
+    },
+    "visitOsh": {
+      "title": "Fishing Oshkosh: Bago Basics, Visit Oshkosh",
+      "url": "https://www.visitoshkosh.com/blog/stories/post/fishing-oshkosh-bago-basics/"
+    }
+  }
+}
