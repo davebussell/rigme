@@ -38,7 +38,7 @@ export const hooks = [
   },
   {
     slug: 'baitholder', name: 'Baitholder hook', short: 'Small barbs on the shank keep bait on.',
-    what: 'A live-bait hook, usually with a long shank and small barbs cut into it. Those slices act as extra barbs that grip a worm or piece of bait so it doesn\'t slide down or fly off on the cast.',
+    what: 'A live-bait hook, usually with a long shank and small barbs cut into it. Those slices act as extra barbs that help keep slippery bait securely on the hook.',
     how: ['Thread a worm up over the shank barbs so it stays bunched on the hook.', 'Good for dead or cut bait as well as worms.', 'Fish it on the bottom or under a float.'],
     species: ['perch', 'channel-catfish', 'sunfish', 'trout'],
     rigs: ['hi-lo-rig', 'slip-sinker-rig', 'fixed-bobber-rig'],
@@ -46,7 +46,7 @@ export const hooks = [
   },
   {
     slug: 'worm-hook', name: 'Worm hook', short: 'Wide gap for Texas-rigged soft plastics.',
-    what: 'A sturdy, wide-gap hook made for soft plastic worms and creature baits. Rigged Texas style, the point is buried back in the plastic so it slides through weeds and wood without snagging.',
+    what: 'A sturdy, wide-gap hook made for soft plastic worms. Rigged Texas style, the point is buried in the worm\'s body so you can work it through heavy vegetation without snagging.',
     how: ['Push the point into the head of the worm, bring it out, slide the worm up and turn the hook.', 'Bury the point back into the worm\'s body so it sits weedless.', 'When a fish bites, set hard so the point drives through the plastic.'],
     species: ['largemouth-bass', 'smallmouth-bass'],
     rigs: ['texas-rig', 'carolina-rig', 'wacky-rig'],
@@ -63,7 +63,7 @@ export const hooks = [
   {
     slug: 'treble-hook', name: 'Treble hook', short: 'Three points for lures and bait.',
     what: 'Three barbed points forged together at one eye. Bass Pro says multiple points give better hooking and holding power, which is why they hang from crankbaits and bucktail jigs. Take Me Fishing notes they turn up on all sorts of artificial lures.',
-    how: ['Most anglers meet trebles already on a lure.', 'Swap a damaged treble rather than fishing a bent point.', 'Use pliers or a release tool to unhook fish, since three points can catch you too.'],
+    how: ['Most anglers meet trebles already on a lure.', 'Their extra points help a fish stay hooked once it bites.'],
     species: ['walleye', 'northern-pike', 'smallmouth-bass', 'largemouth-bass', 'trout'],
     rigs: ['quick-strike-rig', 'wire-leader-spoon-rig', 'flatline-trolling-rig'],
     src: ['bpHooks', 'tmfFwHooks'],
@@ -71,7 +71,7 @@ export const hooks = [
   {
     slug: 'weedless-hook', name: 'Weedless hook', short: 'Built to come through cover without snagging.',
     what: 'A hook made to come through logs, weeds and rocks without snagging. Bass Pro\'s hook guide says there are several ways to build one, and warns that weedless doesn\'t mean weedproof, so you still need to work it carefully.',
-    how: ['Use it where an open hook would snag every cast.', 'Work it slowly over and through cover.', 'Set the hook firmly so the guard folds and the point catches.'],
+    how: ['Use it where an open hook would snag every cast.', 'Work it slowly over and through cover.', 'Set the hook firmly when a fish takes it.'],
     species: ['largemouth-bass', 'northern-pike', 'sunfish'],
     rigs: ['wacky-rig', 'texas-rig'],
     src: ['bpHooks'],
@@ -105,7 +105,7 @@ export const lures = [
   },
   {
     slug: 'spoon', name: 'Casting spoon', short: 'A curved metal blade that wobbles.', family: 'Spoons',
-    what: 'A single curved metal blade, shiny on one side, that wobbles like a fleeing baitfish when you pull it through the water. Minnesota DNR names spoons as good for bigger predators such as pike, muskie, walleye and bass.',
+    what: 'A single curved metal blade that wobbles and flashes like a small fish as you pull it through the water. Minnesota DNR names spoons as good for bigger predators such as pike, muskie, walleye and bass.',
     how: ['Cast and reel back at a speed that makes it wobble without spinning.', 'Spoons can also be jigged up and down or trolled behind a boat.'],
     species: ['northern-pike', 'walleye', 'trout', 'smallmouth-bass'],
     rigs: ['wire-leader-spoon-rig', 'flatline-trolling-rig'],
@@ -121,7 +121,7 @@ export const lures = [
   },
   {
     slug: 'inline-spinner', name: 'Inline spinner', short: 'A spinning blade on a wire shaft.', family: 'Spinners',
-    what: 'A metal blade that spins around a straight wire shaft, often with a hair skirt over the hook. The flash and vibration look like a fleeing minnow. Missouri\'s guide uses small spinners for panfish and bigger ones for trout and bass.',
+    what: 'A metal blade that spins around a straight wire shaft, often with a hair skirt over the hook. The blade makes flashes and vibrations that fish can see, feel and hear. Missouri\'s guide uses small spinners for panfish and bigger ones for trout and bass.',
     how: ['Reel just fast enough to keep the blade turning.', 'In rivers, cast across and slightly upstream and let the current swing it down.', 'Retrieve speed changes how deep it runs.'],
     species: ['trout', 'smallmouth-bass', 'sunfish', 'perch'],
     rigs: [],
@@ -129,8 +129,8 @@ export const lures = [
   },
   {
     slug: 'spinnerbait', name: 'Spinnerbait', short: 'A safety-pin wire with blades and a skirt.', family: 'Spinners',
-    what: 'A bent wire with one or more blades on the top arm and a skirted, weighted hook on the bottom. The blades spin and flash like a school of small fish. Willow leaf blades suit clear water; round Colorado blades thump harder for muddy water.',
-    how: ['Fish it shallow on windy, cloudy days.', 'On clear, calm days, slow down and fish it deeper.', 'Bump it into stumps and rock piles; the wire arm helps it bounce off.'],
+    what: 'A bent wire with one or more blades on the top arm and a skirted, weighted hook on the bottom. The blades spin and flash like small baitfish. Willow leaf blades suit clear water; round Colorado blades thump harder for muddy water.',
+    how: ['Fish it shallow on windy, cloudy days.', 'On clear, calm days, try deeper water.', 'Cast it across flats or bump it against stumps and rock piles.'],
     species: ['largemouth-bass', 'smallmouth-bass', 'northern-pike'],
     rigs: [],
     src: ['tmfBass', 'dbLures', 'inLures'],
@@ -138,15 +138,15 @@ export const lures = [
   {
     slug: 'crankbait', name: 'Crankbait', short: 'A lipped plug that dives and wobbles.', family: 'Hard baits',
     what: 'A hard body shaped like a minnow or crayfish, with a plastic lip that makes it dive and wobble. The longer the lip, the deeper it runs. Good for covering a lot of water around wood and rocks, less so in thick weeds.',
-    how: ['Cast and reel; it dives as you wind.', 'Reel slowly on one cast and faster on the next.', 'Cast it close to boulders and fallen trees.'],
+    how: ['Cast and reel; it dives as you wind.', 'Vary your retrieve from one cast to the next.', 'Cast it close to boulders and fallen trees.'],
     species: ['largemouth-bass', 'smallmouth-bass', 'walleye', 'northern-pike'],
     rigs: ['flatline-trolling-rig'],
     src: ['tmfBass', 'moLures', 'dbLures', 'mnLures'],
   },
   {
     slug: 'jerkbait', name: 'Jerkbait', short: 'A slim minnow you twitch and pause.', family: 'Hard baits',
-    what: 'A long, slim, minnow-shaped hard bait with a lip. You snap it forward and pause it, and In-Fisherman says the best ones shimmy on the pause like a dying baitfish. Some hold their depth, some sink slowly and some rise slowly.',
-    how: ['Snap the rod tip, pause, and change the rhythm until fish respond.', 'In cold water, In-Fisherman suggests keeping it nearly still.', 'In summer, work it faster and rarely stop it.'],
+    what: 'A lipped hard bait that you rip forward and pause, and In-Fisherman says the best ones shimmy on the pause like a dying baitfish. Some hold their depth, some sink slowly and some rise slowly.',
+    how: ['Rip it, pause, and vary the cadence until fish respond.', 'In cold water, In-Fisherman suggests keeping it nearly still.', 'In summer, work it faster and rarely stop it.'],
     species: ['smallmouth-bass', 'largemouth-bass'],
     rigs: [],
     src: ['ifJerk'],
@@ -170,7 +170,7 @@ export const lures = [
   {
     slug: 'plastic-worm', name: 'Plastic worm', short: 'The soft bait every tackle box needs.', family: 'Soft plastics',
     what: 'A soft plastic or rubber worm, often scented. Take Me Fishing calls soft plastics good all-around lures, and suggests a Texas-rigged worm with a bullet weight as a first bass setup.',
-    how: ['Rig it Texas style on a worm hook to fish it through weeds.', 'Drag or hop it slowly along the bottom.', 'Try it wacky style, hooked through the middle, for a slow, wiggling fall.'],
+    how: ['Rig it Texas style on a worm hook to fish it through weeds.', 'Drag or hop it slowly along the bottom.', 'Or slide it onto a jig head.'],
     species: ['largemouth-bass', 'smallmouth-bass', 'walleye'],
     rigs: ['texas-rig', 'wacky-rig', 'carolina-rig', 'drop-shot-rig', 'shaky-head-rig'],
     src: ['tmfBass', 'mnLures', 'moLures'],
@@ -178,15 +178,15 @@ export const lures = [
   {
     slug: 'creature-bait', name: 'Creature bait', short: 'A soft plastic crayfish or craw.', family: 'Soft plastics',
     what: 'A soft plastic shaped like a crayfish or other bottom creature, with claws and legs. Take Me Fishing lists creature baits with worms as good all-around soft plastics.',
-    how: ['Rig it Texas style or on a jig.', 'Hop it along rocky bottom and around wood.', 'Let it sit between hops; fish often take it when it stops.'],
+    how: ['Rig it Texas style or on a jig.', 'Hop it along rocky bottom and around wood.', 'Run the hook through the bait so it won\'t snag vegetation.'],
     species: ['largemouth-bass', 'smallmouth-bass'],
     rigs: ['texas-rig', 'tokyo-rig', 'free-rig'],
     src: ['tmfBass', 'moLures', 'inLures'],
   },
   {
     slug: 'tube', name: 'Tube', short: 'A hollow plastic with a tentacle skirt.', family: 'Soft plastics',
-    what: 'A hollow soft plastic with a split, tentacled tail. Discover Boating says tubes are often used for slow, inactive fish in clear water, from small sizes for panfish up to larger ones for bass.',
-    how: ['Slip a jig head inside the tube so the eye pokes out the nose.', 'Let it spiral down, then hop it along the bottom.'],
+    what: 'A hollow, tube-shaped soft plastic fished with a weighted hook inside the body. Discover Boating says tubes are often used for slow, inactive fish in clear water, from small sizes for panfish up to larger ones for bass.',
+    how: ['Slip a jig head inside the tube so the eye pokes out the nose.', 'Let it sink, then work it along the bottom.'],
     species: ['smallmouth-bass', 'largemouth-bass', 'perch', 'crappie'],
     rigs: [],
     src: ['dbLures', 'inLures', 'tmfLures'],
