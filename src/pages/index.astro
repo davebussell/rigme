@@ -5,6 +5,10 @@ import { rigs, categories } from '../data/rigs/index.js';
 import { species } from '../data/species.js';
 import { regions } from '../data/regions.js';
 import { lakes } from '../data/lakes.js';
+import { guideLakes } from '../data/guideLakes.js';
+import { hookBySlug, lureBySlug } from '../data/tackle.js';
+import TackleCard from '../components/TackleCard.astro';
+const tackleFeature = [['hooks', hookBySlug['circle-hook']], ['lures', lureBySlug['jig']], ['lures', lureBySlug['crankbait']], ['lures', lureBySlug['spinner-harness']]];
 const featured = ['drop-shot-rig', 'slip-bobber-rig', 'texas-rig', 'jig-and-minnow', 'steelhead-float-rig', 'wire-leader-spoon-rig'].map((s) => rigs.find((r) => r.slug === s));
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -34,7 +38,7 @@ const jsonLd = {
     <svg class="wave" viewBox="0 0 600 300" aria-hidden="true"><path d="M0 150 C100 50 200 250 300 150 S500 50 600 150 V300 H0 Z" fill="#fff"/></svg>
   </section>
 
-  <section class="block">
+  <section class="block tone-paper">
     <div class="wrap">
       <div class="section-head">
         <h2>Start with these</h2>
@@ -46,11 +50,11 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="block" style="background:var(--bg-2)">
+  <section class="block tone-mist">
     <div class="wrap">
       <div class="section-head">
         <h2>By species</h2>
-        <p>What to tie for the fish you\'re after.</p>
+        <p>What to tie for the fish you're after.</p>
       </div>
       <div class="grid tight">
         {species.map((s) => (
@@ -63,7 +67,20 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="block">
+  <section class="block tone-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Hooks, lures and knots</h2>
+        <a href="/tackle/">All hooks and lures &rarr;</a>
+      </div>
+      <div class="tackle-strip">
+        {tackleFeature.map(([kind, item]) => <TackleCard kind={kind} item={item} />)}
+      </div>
+      <p class="muted" style="margin-top:1.5rem">Every piece is drawn, explained and linked to the rigs that use it. Then learn the <a href="/knots/">ten knots</a> that tie them all on.</p>
+    </div>
+  </section>
+
+  <section class="block tone-mist">
     <div class="wrap">
       <div class="section-head">
         <h2>By region</h2>
@@ -80,23 +97,35 @@ const jsonLd = {
     </div>
   </section>
 
-  <section class="block" style="background:var(--lake);color:#fff">
-    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center">
+  <section class="block tone-navy">
+    <div class="wrap duo">
       <div>
-        <h2 style="color:#fff">Rig kits: everything in one order</h2>
-        <p style="color:rgba(255,255,255,0.85)">Each rig has a matching kit — the exact hooks, weights, floats and plastics — with links to buy in Canada or the US. No guessing at the tackle wall.</p>
+        <h2>Rig kits: everything in one order</h2>
+        <p>Each rig has a matching kit with the exact hooks, weights, floats and plastics, and links to buy in Canada or the US. No guessing at the tackle wall.</p>
         <a class="btn" href="/kits/">See the kits</a>
       </div>
       <div>
-        <h2 style="color:#fff">Guides &amp; charters</h2>
-        <p style="color:rgba(255,255,255,0.85)">A directory of Ontario and Quebec fishing guides, charters and outfitters, organized by water and species. More provinces coming.</p>
+        <h2>Guides &amp; charters</h2>
+        <p>A directory of Ontario and Quebec fishing guides, charters and outfitters, organized by water and species. More provinces coming.</p>
         <a class="btn ghost" href="/guides/">Find a guide</a>
       </div>
     </div>
-    <style>@media (max-width: 720px) { .wrap[style*="grid"] { grid-template-columns: 1fr !important; } }</style>
   </section>
 
-  <section class="block">
+  <section class="block tone-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Lake guides</h2>
+        <a href="/lakes/">All {lakes.length + guideLakes.length} lakes &rarr;</a>
+      </div>
+      <p class="muted">Ten lakes you can fish in the game, and {guideLakes.length} more with sourced facts, species and how to fish them.</p>
+      <div class="filter-bar">
+        {guideLakes.map((l) => <a href={`/lakes/${l.slug}/`}>{l.name}</a>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="block tone-mist">
     <div class="wrap">
       <div class="section-head"><h2>Browse by category</h2></div>
       <div class="filter-bar">
