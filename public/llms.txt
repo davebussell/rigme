@@ -1,0 +1,81 @@
+# RigMe
+
+> Step-by-step fishing rig diagrams and guides written for Canadian freshwater anglers, sourced fishing guides for 22 lakes in Canada and the US, and a free fishing game on ten real North American lakes to practise them on.
+
+The fishing game is free and runs in the browser. There are no accounts and no real money: progress saves in the player's own browser and coins only buy gear inside the game. Shorelines, launches and place names in the game come from OpenStreetMap; depths are modelled, not surveyed, so they teach how a lake is shaped and are not a chart to navigate by. Each rig page has a diagram, a parts list, numbered tying steps, how to fish it, common mistakes and the regulation notes that matter in Canada. Lake guides list their sources. Rig kits link to Amazon and other retailers, and RigMe earns a commission on purchases made through those links. Corrections, rig requests and directory listings go to hello@rigme.com.
+
+## Play free
+- [Free fishing game on 10 real lakes](https://rigme.com/play/): back the boat in, read the fish finder, pick a rig and depth, and learn why every fish bites, with lake leaderboards, a tackle shop and bite alerts
+
+## Lakes in the fishing game
+- [Lake fishing guides](https://rigme.com/lakes/): all 22 lake guides, ten of them lakes you can fish free in the game
+- [Lake Simcoe](https://rigme.com/lakes/lake-simcoe/): Ontario. Southern Ontario's big four-season lake: jumbo perch, smallmouth, lake trout and whitefish, and one of the busiest ice fisheries in the country
+- [Lake of the Woods](https://rigme.com/lakes/lake-of-the-woods/): Minnesota, Ontario and Manitoba. Walleye and sauger on Big Traverse Bay, with a flat mud basin and rock reefs near shore
+- [Lac Saint-Jean](https://rigme.com/lakes/lac-saint-jean/): Québec. The home of the ouananiche, Québec's landlocked salmon, with walleye (doré), pike and a smelt-driven food web in a big, shallow lake
+- [Okanagan Lake](https://rigme.com/lakes/okanagan-lake/): British Columbia. A deep, cold fjord lake in BC's interior: rainbow trout, kokanee, whitefish and burbot
+- [Lake St. Clair](https://rigme.com/lakes/lake-st-clair/): Michigan and Ontario. A shallow, weedy lake between Lake Huron and Lake Erie with perch, walleye, smallmouth and muskie
+- [Mille Lacs Lake](https://rigme.com/lakes/mille-lacs-lake/): Minnesota. A walleye lake of mud flats and rock reefs, with big smallmouth, jumbo perch and ice houses in winter
+- [Lake Champlain](https://rigme.com/lakes/lake-champlain/): Vermont, New York and Québec. Bass, pike, perch and walleye on the shores, lake trout and landlocked salmon in the deep main lake
+- [Lake Fork](https://rigme.com/lakes/lake-fork/): Texas. The trophy bass lake of Texas: flooded timber, creek channels and 12 of the state's 20 heaviest largemouth on record
+- [Lake Okeechobee](https://rigme.com/lakes/lake-okeechobee/): Florida. A 730-square-mile saucer that averages nine feet deep, known for largemouth and crappie
+- [Lake Tahoe](https://rigme.com/lakes/lake-tahoe/): California and Nevada. Deep, very clear alpine water: lake trout (mackinaw), plus rainbows, browns and kokanee
+
+## More lake guides
+- [Lake Erie](https://rigme.com/lakes/lake-erie/): the shallowest and most productive Great Lake, famous for walleye and yellow perch, with smallmouth bass and steelhead
+- [Lake Ontario](https://rigme.com/lakes/lake-ontario/): trolling for chinook salmon, brown trout and steelhead, walleye in the Bay of Quinte and smallmouth bass in the east
+- [Lake Huron](https://rigme.com/lakes/lake-huron/): Saginaw Bay walleye, Georgian Bay smallmouth and pike, and chinook salmon and rainbow trout offshore
+- [Rice Lake](https://rigme.com/lakes/rice-lake/): a shallow, weedy Trent-Severn lake south of Peterborough, Ontario, known for walleye, bass, muskie and spring crappie
+- [Lake Nipissing](https://rigme.com/lakes/lake-nipissing/): a big, shallow lake by North Bay, Ontario, famous for walleye, bass, pike and muskie, and a huge winter ice fishery
+- [Lake Scugog](https://rigme.com/lakes/lake-scugog/): a very shallow, weedy lake at Port Perry, Ontario, best known for largemouth bass, crappie and muskie; walleye are closed all year
+- [Kootenay Lake](https://rigme.com/lakes/kootenay-lake/): a long, deep mountain lake near Nelson, BC, home of the Gerrard rainbow trout, plus bull trout
+- [Lake Michigan](https://rigme.com/lakes/lake-michigan/): chinook and coho salmon, steelhead and brown trout, plus lake trout, yellow perch and smallmouth bass
+- [Kentucky Lake](https://rigme.com/lakes/kentucky-lake/): Kentucky and Tennessee, famous for spring slab crappie, ledge and gravel-bank bass, and big catfish
+- [Lake Travis](https://rigme.com/lakes/lake-travis/): a deep, clear Hill Country reservoir near Austin, Texas, known for largemouth and Guadalupe bass, a spring white bass run and catfish
+- [Lake George](https://rigme.com/lakes/lake-george/): a deep, clean Adirondack lake in New York known for wild lake trout, landlocked salmon, bass and perch through the ice
+- [Lake Winnebago](https://rigme.com/lakes/lake-winnebago/): the largest lake entirely in Wisconsin, a shallow walleye, perch and white bass lake with a winter sturgeon spearing season
+
+## Rigs
+- [All fishing rigs](https://rigme.com/rigs/): diagrams and step-by-step instructions for 26 freshwater rigs for bass, walleye, pike, trout, steelhead, panfish, catfish and ice fishing
+- [Drop-Shot Rig](https://rigme.com/rigs/drop-shot-rig/): the hook is tied above the weight so the bait hovers where suspended fish feed; a finesse rig for smallmouth
+- [Slip Bobber Rig](https://rigme.com/rigs/slip-bobber-rig/): a bobber stop, bead and sliding float to fish live bait at an exact depth and still cast easily
+- [Texas Rig](https://rigme.com/rigs/texas-rig/): the weedless soft-plastic rig that slips through weeds and wood without hanging up
+- [Jig and Minnow](https://rigme.com/rigs/jig-and-minnow/): a lead-head jig with a live minnow hooked through the lips, for spring and fall walleye
+- [Steelhead Float Rig](https://rigme.com/rigs/steelhead-float-rig/): a fixed float, a tapered shot pattern and a light fluoro leader for Great Lakes tributaries
+- [Wire Leader and Spoon Rig](https://rigme.com/rigs/wire-leader-spoon-rig/): a snap swivel, a short wire or heavy fluoro leader and a red-and-white spoon, the rig for pike
+
+## Hooks, lures and knots
+- [Fishing hooks](https://rigme.com/tackle/hooks/): nine common hooks explained with pictures, from J and circle hooks to jig heads and barbless hooks
+- [Fishing lures](https://rigme.com/tackle/lures/): fourteen freshwater lures explained with pictures, what each does and how to fish it
+- [Essential knots](https://rigme.com/knots/): the ten knots that tie every rig on RigMe, from the Palomar and improved clinch to the FG and bobber stop
+
+## Species
+- [Rigs by species](https://rigme.com/species/): which rig to use for each fish in Canada, with seasons, gear and bait
+- [Walleye](https://rigme.com/species/walleye/): the best rigs for walleye in Canada by season, with gear, bait and regulation notes
+- [Smallmouth Bass](https://rigme.com/species/smallmouth-bass/): rigs for rock, current and clear water, by season
+- [Largemouth Bass](https://rigme.com/species/largemouth-bass/): weed-and-wood fish and the weedless rigs that suit them
+- [Northern Pike](https://rigme.com/species/northern-pike/): rigs, seasons and gear for pike, and why you carry wire
+- [Trout (Brook, Brown, Rainbow, Lake)](https://rigme.com/species/trout/): from brook trout in a beaver pond to lake trout in deep water
+- [Steelhead & Salmon](https://rigme.com/species/steelhead/): float fishing, drift fishing and fly fishing for migratory fish in rivers
+- [Yellow Perch](https://rigme.com/species/perch/): rigs for schooling perch on light tackle
+- [Black Crappie](https://rigme.com/species/crappie/): tiny jigs under floats in spring, deeper brush and timber the rest of the year
+- [Channel Catfish](https://rigme.com/species/channel-catfish/): rigs and bait for big river catfish
+- [Sunfish & Rock Bass](https://rigme.com/species/sunfish/): docks, weeds and a worm under a bobber
+
+## Regions
+- [Fishing by region](https://rigme.com/regions/): the waters, seasons, bait rules and rigs for each part of Canada
+- [Ontario](https://rigme.com/regions/ontario/): key waters, what to tie, licence and bait rules for Ontario
+- [Quebec](https://rigme.com/regions/quebec/): key waters, what to tie, licence and bait rules across Quebec's fishing zones
+- [British Columbia](https://rigme.com/regions/british-columbia/): steelhead and salmon rivers, interior rainbow lakes, licence and bait rules
+- [Prairies (Manitoba, Saskatchewan, Alberta)](https://rigme.com/regions/prairies/): walleye, pike, Red River catfish, mountain trout, licence and bait rules
+- [Atlantic Canada](https://rigme.com/regions/atlantic-canada/): Atlantic salmon, sea-run brook trout and striped bass, licence and bait rules
+- [Northern Canada (Yukon, NWT, Nunavut)](https://rigme.com/regions/northern-canada/): lake trout, Arctic grayling, Arctic char and pike, licence and bait rules
+
+## Gear
+- [Rig kits](https://rigme.com/kits/): shopping lists for every rig on RigMe, with the hooks, weights, floats and plastics and links to buy in Canada and the US
+- [Guides & charters](https://rigme.com/guides/): a directory of fishing guides, charters and outfitters in Ontario and Quebec by water and species
+
+## Optional
+- [About RigMe](https://rigme.com/about/): why the site exists, how the rig guides are written and how the fishing game works
+- [List your service](https://rigme.com/guides/list-your-service/): how a fishing guide, charter or outfitter can be added to the directory
+- [Affiliate disclosure](https://rigme.com/disclosure/): how RigMe uses affiliate links
+- [Sitemap](https://rigme.com/sitemap.xml): every public page
