@@ -20,7 +20,7 @@ const { l, guide } = Astro.props;
 const m = guide ? null : maps[l.slug];
 const regs = (l.regions || []).map((r) => regions.find((x) => x.slug === r)).filter(Boolean);
 const lakeGuides = listings.filter((g) => g.water.includes(l.name));
-const used = guide ? [] : [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, 'osm'])];
+const used = guide ? [] : [...new Set([...l.facts.map((f) => f[2]), ...l.speciesSrc, ...l.aboutSrc, ...(l.rules || []).map((r) => r[1]), 'osm'])];
 const num = Object.fromEntries(used.map((k, i) => [k, i + 1]));
 const title = `${l.name} Fishing Guide: Facts, Species and How to Fish It`;
 const description = guide
@@ -66,6 +66,7 @@ const jsonLd = [
       <p class="small muted">Boat ramps and launches as mapped in OpenStreetMap. Check access, fees and hours locally.</p>
       <h2>About the chart</h2>
       <p>The shoreline, islands, launches and place names come from OpenStreetMap. The depths in the game and on the chart here are modelled, not surveyed, with drop-offs, humps, flats and weed lines placed to teach how fish use structure. They are not a navigation chart: carry a real one on the water.</p>
+      {l.rules && l.rules.length > 0 && <><h2>Rules to know</h2><ul>{l.rules.map(([t, src]) => <li>{t} <sup><a href={`#src-${num[src]}`}>{num[src]}</a></sup></li>)}</ul></>}
       <div class="callout"><p>Seasons, limits and slot sizes change. Check the current regulations for the waters you fish before you keep anything.</p></div>
       <h2 id="sources">Sources</h2>
       <ol class="small">

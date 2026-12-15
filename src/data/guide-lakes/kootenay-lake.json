@@ -55,7 +55,7 @@
       "slug": null
     },
     {
-      "name": "Burbot",
+      "name": "Burbot (catch and release)",
       "slug": null
     },
     {
@@ -63,7 +63,7 @@
       "slug": null
     },
     {
-      "name": "White sturgeon",
+      "name": "White sturgeon (closed to fishing)",
       "slug": null
     },
     {
@@ -157,6 +157,28 @@
     "bc2024": {
       "title": "Kootenay Lake Recovery Update, Balfour public meeting, February 2024, Government of British Columbia",
       "url": "https://www2.gov.bc.ca/assets/gov/environment/plants-animals-and-ecosystems/fish-fish-habitat/fishery-resources/region-4-kootenay-boundary/kl_public_meeting_balfour_february_2024_final.pdf"
+    },
+    "bcR4": {
+      "title": "Freshwater Fishing Regulations Synopsis 2025-2027, Region 4 Kootenay, Government of British Columbia",
+      "url": "https://www2.gov.bc.ca/assets/gov/sports-recreation-arts-and-culture/outdoor-recreation/fishing-and-hunting/freshwater-fishing/region_4_kootenay.pdf"
     }
-  }
+  },
+  "rules": [
+    [
+      "White sturgeon are closed to fishing throughout Region 4, with no exceptions.",
+      "bcR4"
+    ],
+    [
+      "Burbot are catch and release in every part of Kootenay Lake.",
+      "bcR4"
+    ],
+    [
+      "Main body: one bull trout and 10 rainbow trout a day, no kokanee. A Conservation Surcharge Stamp is needed to keep rainbows over 50 cm (about 20 in).",
+      "bcR4"
+    ],
+    [
+      "The Upper and Lower West Arms have their own rules for rainbow trout, bull trout and kokanee, including catch-and-release periods. Read the Region 4 synopsis for the arm you fish.",
+      "bcR4"
+    ]
+  ]
 }

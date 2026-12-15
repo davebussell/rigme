@@ -126,11 +126,11 @@
     "destont",
     "onmgmt"
   ],
-  "seasons": "Lake Nipissing is one of Canada's top ice fishing destinations, with hundreds of shacks on the ice and outfitters usually ready from mid-January to early March for walleye, perch and pike. Whitefish, cisco and burbot can be targeted until shacks come off at the end of March, and ice access points include Callander Bay, the North Bay waterfront, Sturgeon Falls and Cache Bay.",
+  "seasons": "Lake Nipissing is one of Canada's top ice fishing destinations, with hundreds of shacks on the ice and outfitters usually ready from mid-January to early March for walleye, perch and pike. Under Ontario's Zone 11 exceptions, the whole lake (with the West Arm and the French and Sturgeon rivers) is closed to all species from March 16 until the Friday before the third Saturday in May, and again from December 1 to 31, so the winter season ends on March 15. Walleye and yellow perch are open January 1 to March 15 and from the third Saturday in May to October 15, with a slot of 40 to 45 cm (about 15.7 to 17.7 in) for walleye. Ice access points include Callander Bay, the North Bay waterfront, Sturgeon Falls and Cache Bay. Check the current Zone 11 rules before you go.",
   "seasonsSrc": [
+    "fmz11",
     "destont",
-    "destice",
-    "onmgmt"
+    "destice"
   ],
   "sources": {
     "wiki": {
@@ -152,6 +152,10 @@
     "ce": {
       "title": "Lake Nipissing, The Canadian Encyclopedia",
       "url": "https://thecanadianencyclopedia.ca/index.php/en/article/lake-nipissing"
+    },
+    "fmz11": {
+      "title": "Fisheries Management Zone 11 exceptions, Ontario Fishing Regulations Summary",
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-11"
     }
   }
 }

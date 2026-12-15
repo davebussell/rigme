@@ -100,7 +100,7 @@
   ],
   "about": [
     "Rice Lake sits in Peterborough and Northumberland counties in southeastern Ontario, close to Highway 401. It is part of the Trent-Severn Waterway, with the Otonabee River flowing in and the Trent River flowing out. The lake runs about 32 km (20 mi) long and 5 km (3.1 mi) wide, and it is shallow, with a maximum depth of about 8.2 m (27 ft). Around 20 islands dot the lake, including Cow, Grape, Sugar, Foley and Harris islands, and towns such as Bewdley, Gores Landing and Hastings sit on its shores.",
-    "The lake takes its name from the wild rice that once grew here and was harvested by Indigenous people. Most of those rice stands were lost when the Hastings Dam raised the water to its present level as part of the canal system. Prehistoric burial mounds can still be seen at Serpent Mounds Park on the north shore. Even without the old rice beds, Outdoor Canada notes there is still plenty of cover for fish, including weeds and cottage docks.",
+    "The lake takes its name from the wild rice that once grew here and was harvested by Indigenous people. Most of those rice stands were lost when the Hastings Dam raised the water to its present level as part of the canal system. Serpent Mounds, the ancient burial mounds on the north shore, are on Hiawatha First Nation land; the park has been closed to the public since 2009, so please don't land or walk there. Even without the old rice beds, Outdoor Canada notes there is still plenty of cover for fish, including weeds and cottage docks.",
     "The Township of Hamilton calls Rice Lake one of Ontario's largest and most productive inland fisheries, and Destination Ontario says it holds more fish per acre than any other Ontario lake. Anglers come for walleye, muskie, smallmouth and largemouth bass, black crappie and other panfish, and the lake hosts several fishing contests each year. Muskie are found from Bewdley to Hastings and up the Otonabee, Ouse and Indian rivers, as well as down the Trent River."
   ],
   "aboutSrc": [
@@ -108,7 +108,8 @@
     "fishn",
     "outcan",
     "hamilton",
-    "destont"
+    "destont",
+    "hiawatha"
   ],
   "howTo": [
     [
@@ -161,6 +162,10 @@
     "destont": {
       "title": "Best spots for ice fishing in Ontario, Destination Ontario",
       "url": "https://www.destinationontario.com/en-ca/articles/best-spots-for-ice-fishing-ontario"
+    },
+    "hiawatha": {
+      "title": "Serpent Mounds, Hiawatha First Nation",
+      "url": "https://hiawathafirstnation.com/serpent-mounds/"
     }
   }
 }

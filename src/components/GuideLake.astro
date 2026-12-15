@@ -38,6 +38,7 @@ const spPage = (slug) => slug && siteSpecies.find((s) => s.slug === slug) ? `/sp
     </table></div>
     {refs(l.howToSrc).length > 0 && <p class="small muted">Where-to-fish sources: {refs(l.howToSrc).map((s, i) => <>{i ? ', ' : ''}<a href={`#src-${num[s]}`}>{num[s]}</a></>)}</p>}
     {l.seasons && <><h2>Seasons</h2><p>{l.seasons} {refs(l.seasonsSrc).map((s) => <sup><a href={`#src-${num[s]}`}>{num[s]}</a></sup>)}</p></>}
+    {l.rules && l.rules.length > 0 && <><h2>Rules to know</h2><ul>{l.rules.map(([t, src]) => <li>{t} {num[src] && <sup><a href={`#src-${num[src]}`}>{num[src]}</a></sup>}</li>)}</ul></>}
     <div class="callout"><p>Seasons, limits and slot sizes change and differ by zone, province and state. Check the current regulations for the water you fish before you keep anything, and check ice yourself before you walk out.</p></div>
     <h2 id="sources">Sources</h2>
     <ol class="small">

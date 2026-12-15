@@ -67,6 +67,8 @@ p { margin: 0 0 1em; }
 .narrow { width: min(760px, 92vw); margin: 0 auto; }
 
 /* Header */
+[id] { scroll-margin-top: 5rem; }
+
 .site-header {
   background: var(--lake);
   color: #fff;

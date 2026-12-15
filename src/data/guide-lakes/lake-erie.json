@@ -152,6 +152,20 @@
     "osw": {
       "title": "Fishing, Ontario's Southwest Tourism",
       "url": "https://ontariossouthwest.com/on-the-water/fishing"
+    },
+    "ohioPerch": {
+      "title": "Lake Erie walleye and yellow perch daily limits, May 1, 2026 to April 30, 2027, Ohio DNR",
+      "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/laws-regs-licenses/perchwalleyedailylimits.pdf"
     }
-  }
+  },
+  "rules": [
+    [
+      "Perch limits differ by state and by zone. In Ohio waters from May 1, 2026 to April 30, 2027 the daily limit is 30 in the western zone, 10 in the central zone and 20 in the eastern zone, with 30 a day at most across zones. Ohio walleye: 6 a day, 15 inch minimum.",
+      "ohioPerch"
+    ],
+    [
+      "Ontario, Michigan, Pennsylvania and New York set their own limits. Check the rules for the side of the lake you fish.",
+      "fmz19"
+    ]
+  ]
 }

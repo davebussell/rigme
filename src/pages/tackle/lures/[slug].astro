@@ -7,7 +7,7 @@ export function getStaticPaths() {
 }
 const { item } = Astro.props;
 const title = `${item.name}: What It Is and How to Fish It`;
-const description = `${item.short} What a ${item.name.toLowerCase()} is, how to fish it, which fish it catches and which rigs use it, with sources.`;
+const description = `${item.short} What a ${item.name.toLowerCase()} is, how to fish it, ${(item.rigs || []).length ? 'which fish it catches and which rigs use it' : 'and which fish it catches'}, with sources.`;
 ---
 <Base title={title} description={description} current="tackle">
   <TackleItem item={item} kind="lures" siblings={lures} />

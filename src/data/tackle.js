@@ -62,7 +62,7 @@ export const hooks = [
   },
   {
     slug: 'treble-hook', name: 'Treble hook', short: 'Three points for lures and bait.',
-    what: 'Three barbed points forged together at one eye. Bass Pro says multiple points give better hooking and holding power, which is why they hang from crankbaits and bucktail jigs. Take Me Fishing notes they turn up on all sorts of artificial lures.',
+    what: 'Three points, usually barbed, joined at one eye. Bass Pro says multiple points give better hooking and holding power, which is why they hang from crankbaits and bucktail jigs. Take Me Fishing notes they turn up on all sorts of artificial lures.',
     how: ['Most anglers meet trebles already on a lure.', 'Their extra points help a fish stay hooked once it bites.'],
     species: ['walleye', 'northern-pike', 'smallmouth-bass', 'largemouth-bass', 'trout'],
     rigs: ['quick-strike-rig', 'wire-leader-spoon-rig', 'flatline-trolling-rig'],
@@ -104,7 +104,7 @@ export const lures = [
     src: ['mnLures', 'moLures', 'dbLures', 'inLures'],
   },
   {
-    slug: 'spoon', name: 'Casting spoon', short: 'A curved metal blade that wobbles.', family: 'Spoons',
+    slug: 'spoon', name: 'Casting spoon', short: 'A curved metal blade that wobbles.', family: 'Spoons and blade baits',
     what: 'A single curved metal blade that wobbles and flashes like a small fish as you pull it through the water. Minnesota DNR names spoons as good for bigger predators such as pike, muskie, walleye and bass.',
     how: ['Cast and reel back at a speed that makes it wobble without spinning.', 'Spoons can also be jigged up and down or trolled behind a boat.'],
     species: ['northern-pike', 'walleye', 'trout', 'smallmouth-bass'],
@@ -112,7 +112,7 @@ export const lures = [
     src: ['mnLures', 'inLures', 'dbLures', 'tmfLures'],
   },
   {
-    slug: 'blade-bait', name: 'Blade bait', short: 'A thin metal lure that vibrates.', family: 'Spoons',
+    slug: 'blade-bait', name: 'Blade bait', short: 'A thin metal lure that vibrates.', family: 'Spoons and blade baits',
     what: 'A thin, weighted metal lure that shimmies hard when pulled. You can cast and retrieve it at different speeds or jig it straight up and down in deeper water. Discover Boating lists it as popular for schooling white bass, walleye and spotted bass.',
     how: ['Jig it under the boat with short lifts of the rod, letting it fall back on a slack line.', 'Or cast it out and reel it back with a steady vibration.'],
     species: ['walleye', 'smallmouth-bass', 'perch'],
@@ -137,7 +137,7 @@ export const lures = [
   },
   {
     slug: 'crankbait', name: 'Crankbait', short: 'A lipped plug that dives and wobbles.', family: 'Hard baits',
-    what: 'A hard body shaped like a minnow or crayfish, with a plastic lip that makes it dive and wobble. The longer the lip, the deeper it runs. Good for covering a lot of water around wood and rocks, less so in thick weeds.',
+    what: 'A hard body shaped like a minnow or crayfish, with a plastic lip that makes it dive and wobble. In general, a longer lip makes it run deeper. Good for covering a lot of water around wood and rocks, less so in thick weeds.',
     how: ['Cast and reel; it dives as you wind.', 'Vary your retrieve from one cast to the next.', 'Cast it close to boulders and fallen trees.'],
     species: ['largemouth-bass', 'smallmouth-bass', 'walleye', 'northern-pike'],
     rigs: ['flatline-trolling-rig'],
@@ -193,7 +193,7 @@ export const lures = [
   },
   {
     slug: 'buzzbait', name: 'Buzzbait', short: 'A surface lure with a spinning cupped blade.', family: 'Topwater',
-    what: 'A wire lure with cupped blades that keep it on the surface and churns out a gurgling buzz as you reel.',
+    what: 'A wire lure whose cupped blades keep it on the surface and churn out a gurgling buzz as you reel.',
     how: ['Start reeling as soon as it lands so it stays on top.', 'Run it along weed edges, docks and shorelines.', 'Keep a steady retrieve; slow down only enough to keep it buzzing.'],
     species: ['largemouth-bass', 'northern-pike'],
     rigs: [],
