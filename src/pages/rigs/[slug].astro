@@ -106,7 +106,7 @@ const jsonLd = [
       {rig.sources?.length > 0 && (
         <>
           <h2>Sources</h2>
-          <p class="small">The depth, shot, leader and rod sections draw on these guides, read on {rig.sourcesRead}.</p>
+          <p class="small">{rig.sourcesFor || 'The depth, shot, leader and rod sections'} draw on these guides, read on {rig.sourcesRead}.</p>
           <ul class="small">{rig.sources.map(([n, u]) => <li><a href={u} rel="noopener" target="_blank">{n}</a></li>)}</ul>
         </>
       )}
