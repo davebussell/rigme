@@ -124,7 +124,7 @@ export default [
       ['Main line', '8–10 lb mono or 10–14 lb float-fishing braid'],
     ],
     steps: [
-      'Fix the float on the main line with silicone caps at a depth slightly greater than the water you\'ll drift (the bait should tick bottom occasionally).',
+      'Fix the float on the main line with silicone caps, then adjust the depth as described below until the bait ticks bottom occasionally.',
       'Below the float, pinch on split shot in a tapered pattern: largest shot nearest the float, smallest just above the swivel. Total weight should sink the float to its coloured tip.',
       'Tie the main line to a micro swivel.',
       'Tie an 18–30 inch fluoro leader to the swivel and the hook (or jig) to the leader.',
@@ -144,8 +144,71 @@ export default [
     regulations: 'Sanctuaries, seasonal closures and barbless/single-hook rules apply on most Ontario Great Lakes tributaries; roe use is restricted on some. The Ontario Fishing Regulations Summary lists each river.',
     related: ['slip-bobber-rig', 'nymph-indicator-rig', 'split-shot-rig'],
     kit: 'steelhead-float-kit',
+    // Page title and extra sections for this rig only (src/pages/rigs/[slug].astro). The depth method is general practice; the shot, leader, rod and line numbers are from the sources listed.
+    seoTitle: 'Steelhead Float Fishing Setup: Rig Diagram, Shot & Depth',
+    seoDescription: 'Set up a float rig for steelhead: labelled diagram, how deep to set the float, shot patterns for clear, average and fast water, and leader length.',
+    sections: [
+      {
+        id: 'depth',
+        h: 'How deep to set the float',
+        p: [
+          'Steelhead often hold close to the bottom, so the bait should drift just above it. Start with the hook a little shallower than you think the run is, then move the float up the line a few inches at a time until it checks or dips on the bottom now and then. Slide it back down an inch or two from there.',
+          'In runs deeper than about 6 feet a slip float with a stop knot is easier to cast than a fixed one. The <a href="/rigs/slip-bobber-rig/">slip bobber rig</a> shows how the stop works.',
+          'Then check the weight. Add shot until the water reaches the line where the float changes colour and only the bright tip shows.',
+        ],
+      },
+      {
+        id: 'shot-pattern',
+        h: 'Which shot pattern for which water',
+        p: ['Put all the shot on the main line between the float and the swivel, biggest at the top and smallest at the bottom. Keep the leader bare. What changes with the water is the spacing.'],
+        table: {
+          head: ['Water', 'Shot pattern', 'Float shape'],
+          rows: [
+            ['Slow and clear', 'All the shot bunched at the top, right below the float, so the bait sinks slowly', 'Slim pencil float'],
+            ['Average flow and colour', 'Shirt button: shot spread evenly down the line, getting smaller toward the swivel', 'Cigar-shaped float'],
+            ['Fast or cloudy', 'All the shot grouped about 2 feet above the bait, to get it down quickly', 'Short, wide pear-shaped float'],
+          ],
+        },
+      },
+      {
+        id: 'leader',
+        h: 'Leader length and strength',
+        p: [
+          'Published advice runs from 8 inches to 5 feet of fluorocarbon, with the longest leaders for clear water. 18 to 30 inches is a good place to start.',
+          'For strength, 6 to 10 pound covers most rivers. Some anglers drop to 4 pound in very clear, small water, and others never go below 6. A leader lighter than the main line means a snag costs you a hook and not the float.',
+        ],
+      },
+      {
+        id: 'rod-and-line',
+        h: 'Rod, reel and main line',
+        p: [
+          'Float rods run about 11 to 14 feet. The length keeps line off the water and cushions a light leader. You can start with a 10-foot spinning rod and move to a centrepin later.',
+          'Use 8 to 12 pound monofilament for the main line. A centrepin needs mono. A spinning reel can use mono or braid.',
+        ],
+      },
+      {
+        id: 'read-the-float',
+        h: 'What the float tells you',
+        p: [
+          'Once the float is downstream of you, hold it back gently and its top should lean upstream, toward you. That means the bait is ahead of the float and the fish sees it first. If the top leans downstream, the float is running ahead of the bait: lift line off the water and slow it down.',
+          'In a slow pool the float stands closer to upright, and that is fine.',
+        ],
+      },
+    ],
+    sources: [
+      ['Game & Fish, Tempt tributary steelheads with a float rig', 'https://www.gameandfishmag.com/editorial/tempt-tributary-steelheads-with-float-rig/460502'],
+      ['Great Lakes Angler, Floating fundamentals by Dan Robson', 'https://www.glangler.com/blogs/articles/floating-fundamentals-by-dan-robson'],
+      ['Outdoor Canada, How to go after Ontario steelhead all season long', 'https://www.outdoorcanada.ca/how-to-go-after-ontario-steelhead-all-season-long-including-winter/4/'],
+      ['Northern Ontario Travel, The fast track to Superior steelhead', 'https://northernontario.travel/fishing/learn-float-fish-fishing-ontario-steelhead-lake-superior-and-lake-huron?page=2'],
+      ['FishUSA, Float fishing for steelhead', 'https://www.fishusa.com/learn/float-fishing-for-steelhead/'],
+      ['FishUSA, Clear water steelhead tactics', 'https://www.fishusa.com/learn/clear-water-steelhead-tactics/'],
+    ],
+    sourcesRead: 'December 23, 2026',
     faq: [
-      ['How do I set up a steelhead float rig?', 'Fix a drift float slightly deeper than the water, taper split shot down the line below it, add a micro swivel and an 18–30 inch fluoro leader to a small hook with a roe bag or bead.'],
+      ['How do I set up a steelhead float rig?', 'Fix a drift float on the main line, taper split shot down the line below it, and tie on a micro swivel. Add an 18 to 30 inch fluoro leader and a small hook with a roe bag or bead. Set the float so the bait drifts just off the bottom.'],
+      ['How deep should I set my float for steelhead?', 'Deep enough that the bait drifts just above the bottom. Start shallow and move the float up a few inches at a time until it touches bottom now and then, then slide it back an inch or two.'],
+      ['How long should a steelhead leader be?', '18 to 30 inches is a good place to start. Use a longer leader in clear water and a shorter one in coloured water.'],
+      ['Do I need a centrepin reel to float fish for steelhead?', 'No. A 10-foot spinning rod and reel is enough to start. A centrepin gives a smoother drift because the current pulls line off the spool.'],
     ],
     diagram: { chain: [
       { el: 'mainline', len: 20, label: 'Main line 8–10 lb' },

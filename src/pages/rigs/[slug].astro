@@ -16,8 +16,8 @@ const { rig } = Astro.props;
 const related = (rig.related || []).map((s) => bySlug[s]).filter(Boolean);
 const kit = kitBySlug[rig.kit];
 const inGame = RIGS.some((r) => r.id === rig.slug);
-const title = `${rig.name}: How to Tie It, Diagram & How to Fish It`;
-const description = `${rig.summary} Parts list, step-by-step tying instructions, when to use it and common mistakes.`;
+const title = rig.seoTitle || `${rig.name}: How to Tie It, Diagram & How to Fish It`;
+const description = rig.seoDescription || `${rig.summary} Parts list, step-by-step tying instructions, when to use it and common mistakes.`;
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -74,6 +74,19 @@ const jsonLd = [
         {rig.steps.map((s) => <li>{s}</li>)}
       </ol>
 
+      {(rig.sections || []).map((s) => (
+        <>
+          <h2 id={s.id}>{s.h}</h2>
+          {s.p.map((t) => <p set:html={t} />)}
+          {s.table && (
+            <div class="table-wrap"><table>
+              <thead><tr>{s.table.head.map((h) => <th>{h}</th>)}</tr></thead>
+              <tbody>{s.table.rows.map(([k, ...rest]) => <tr><td><strong>{k}</strong></td>{rest.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+            </table></div>
+          )}
+        </>
+      ))}
+
       <h2>How to fish it</h2>
       <p>{rig.howToFish}</p>
 
@@ -87,6 +100,14 @@ const jsonLd = [
         <>
           <h2>FAQ</h2>
           {rig.faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+        </>
+      )}
+
+      {rig.sources?.length > 0 && (
+        <>
+          <h2>Sources</h2>
+          <p class="small">The depth, shot, leader and rod sections draw on these guides, read on {rig.sourcesRead}.</p>
+          <ul class="small">{rig.sources.map(([n, u]) => <li><a href={u} rel="noopener" target="_blank">{n}</a></li>)}</ul>
         </>
       )}
     </article>
