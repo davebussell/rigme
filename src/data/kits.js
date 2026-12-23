@@ -1,7 +1,7 @@
-// Affiliate config — replace the placeholders with your Amazon Associates tags.
+// Affiliate config: Dave's Amazon Associates store IDs (Canada and US accounts).
 export const AFFILIATE = {
-  ca: 'AFFILIATE_TAG_CA', // e.g. rigme-20
-  us: 'AFFILIATE_TAG',    // e.g. rigme0a-20
+  ca: 'clickshift05-20', // Amazon.ca Associates store ID
+  us: 'clickshift-20',   // Amazon.com Associates store ID
 };
 
 export const amazonCA = (q) => `https://www.amazon.ca/s?k=${encodeURIComponent(q)}&tag=${AFFILIATE.ca}`;
