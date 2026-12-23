@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import RigDiagram from '../../components/RigDiagram.astro';
+import SignupCard from '../../components/SignupCard.astro';
 import RigCard from '../../components/RigCard.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { rigs, bySlug, rigInSentence } from '../../data/rigs/index.js';
@@ -119,6 +120,8 @@ const jsonLd = [
       </div>
     </aside>
   </div>
+
+  <SignupCard heading="Get new rigs by email" text="We draw new rigs through the year. Leave your email and we’ll send you the diagram when one goes up." />
 
   {related.length > 0 && (
     <section class="block" style="background:var(--bg-2)">

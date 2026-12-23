@@ -6,6 +6,7 @@ const {
   current = '',
   jsonLd = null,
   image = null,
+  noindex = false,
 } = Astro.props;
 const imageUrl = image ? new URL(image, Astro.site).href : null;
 const fullTitle = title ? `${title} | RigMe` : 'RigMe — Fishing Rig Diagrams, Guides & Kits';
@@ -28,6 +29,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonical} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />

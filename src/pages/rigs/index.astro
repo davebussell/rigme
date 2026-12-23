@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import SignupCard from '../../components/SignupCard.astro';
 import RigCard from '../../components/RigCard.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { rigs, categories } from '../../data/rigs/index.js';
@@ -19,6 +20,7 @@ import { rigs, categories } from '../../data/rigs/index.js';
       {rigs.map((rig) => <div data-cat={rig.category}><RigCard rig={rig} /></div>)}
     </div>
   </div>
+  <SignupCard heading="Get new rigs by email" text="We draw new rigs through the year. Leave your email and we’ll send you the diagram when one goes up." />
   <script>
     const bar = document.getElementById('filters');
     const cards = [...document.querySelectorAll('#rig-grid > [data-cat]')];

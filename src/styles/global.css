@@ -361,3 +361,16 @@ main:has(> section.block:last-child) { padding-bottom: 0; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 .duo > div + div { border-left: 1px solid rgba(201,154,46,.35); padding-left: 3rem; }
 @media (max-width: 720px) { .duo { grid-template-columns: 1fr; gap: 2rem; } .duo > div + div { border-left: 0; padding-left: 0; border-top: 1px solid rgba(201,154,46,.35); padding-top: 2rem; } }
+
+/* Email sign-up card (components/SignupCard.astro) */
+.signup { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem 2.5rem; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem 1.8rem; }
+.signup h2 { margin: 0 0 0.4rem; }
+.signup p { margin: 0; color: var(--ink-2); }
+.signup label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+.signup-row { display: flex; gap: 0.6rem; }
+.signup-row input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--ink-3); border-radius: var(--radius); padding: 0.6rem 0.8rem; }
+.signup-row input:focus-visible, .signup-row button:focus-visible { outline: 3px solid var(--lake-2); outline-offset: 2px; }
+.signup-row .btn { font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.signup .small { margin-top: 0.5rem; }
+@media (max-width: 760px) { .signup { grid-template-columns: minmax(0, 1fr); padding: 1.2rem; } }
+@media (max-width: 420px) { .signup-row { flex-direction: column; } }

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
+import SignupCard from '../../components/SignupCard.astro';
 import RigCard from '../../components/RigCard.astro';
 import { species, speciesAlias } from '../../data/species.js';
 import { rigs } from '../../data/rigs/index.js';
@@ -66,4 +67,5 @@ const title = `${s.name} Fishing Rigs, Seasons & Tips (Canada)`;
       <div class="grid">{matches.map((r) => <RigCard rig={r} />)}</div>
     </div>
   </section>
+  <SignupCard heading="Get new guides by email" text="Leave your email and we’ll write when we add a species page, a lake guide or a new rig." />
 </Base>

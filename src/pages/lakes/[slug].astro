@@ -8,6 +8,7 @@ import maps from '../../data/lakeMaps.json';
 import { regions } from '../../data/regions.js';
 import { listings } from '../../data/directory.js';
 import { guideLakes } from '../../data/guideLakes.js';
+import SignupCard from '../../components/SignupCard.astro';
 import GuideLake from '../../components/GuideLake.astro';
 
 export function getStaticPaths() {
@@ -102,4 +103,5 @@ const jsonLd = [
     </aside>
   </div>
   </>}
+  <SignupCard heading="Get new lake guides by email" text="We add lakes through the year. Leave your email and we’ll write when a new lake guide or game lake goes up." />
 </Base>

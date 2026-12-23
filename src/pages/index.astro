@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import SignupCard from '../components/SignupCard.astro';
 import RigCard from '../components/RigCard.astro';
 import { rigs, categories } from '../data/rigs/index.js';
 import { species } from '../data/species.js';
@@ -124,6 +125,8 @@ const jsonLd = {
       </div>
     </div>
   </section>
+
+  <SignupCard />
 
   <section class="block tone-mist">
     <div class="wrap">
