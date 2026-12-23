@@ -1,7 +1,7 @@
 ---
 // Email sign-up card (Netlify Form "updates"). Used on home, /rigs/, rig, species and lake pages.
 // The form is plain HTML so it works without a script. `page` records where it was sent from; nothing else is collected.
-const { heading = 'Get new rigs and lake guides by email', text = 'We add rig diagrams, species pages and lake guides through the year. Leave your email and we’ll write when there’s something new to tie or somewhere new to fish.', tone = '' } = Astro.props;
+const { heading = 'Get new rigs and lake guides by email', text = 'Leave your email and we’ll write when there’s a new rig, species page or lake guide.', tone = '' } = Astro.props;
 ---
 <section class={`block signup-band ${tone}`} aria-labelledby="signup-title">
   <div class="wrap">
@@ -19,7 +19,7 @@ const { heading = 'Get new rigs and lake guides by email', text = 'We add rig di
           <input id="signup-email" type="email" name="email" required autocomplete="email" />
           <button class="btn dark" type="submit">Sign me up</button>
         </div>
-        <p class="small">Only used for RigMe updates, never sold or shared. Unsubscribe any time.</p>
+        <p class="small">Only used for RigMe updates, never sold or shared. Every email will have an unsubscribe link.</p>
       </form>
     </div>
   </div>
