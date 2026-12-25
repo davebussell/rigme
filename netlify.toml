@@ -22,6 +22,12 @@
   status = 301
   force = true
 
+# A visitor landed here looking to list their service (2026-12-25)
+[[redirects]]
+  from = "/list-your-service"
+  to = "/guides/list-your-service/"
+  status = 301
+
 [functions]
   node_bundler = "esbuild"
 
